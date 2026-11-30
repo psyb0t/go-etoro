@@ -13530,6 +13530,8 @@ type ClientInterface interface {
 	//
 	// Returns a complete snapshot of the authenticated user's investment portfolio, organized by asset. The response includes account-level balances and equity, individually held positions grouped by asset, and any copy-trading relationships the user has active. Use the instrumentIds filter to scope results to a specific set of assets, or mirrorIds to isolate specific copy-trading relationships. Account totals always reflect the full portfolio regardless of filters applied.
 	//
+	// Also available as `GET /api/v1/trading/info/real/aggregate-portfolio` (the same operation, permissions and rate limit), matching the `/real/` and `/demo/` naming of the other trading routes.
+	//
 	// Corresponds with GET /api/v1/trading/info/aggregate-portfolio (the `GetAggregatedPortfolio` operationId).
 	GetAggregatedPortfolio(ctx context.Context, params *GetAggregatedPortfolioParams, reqEditors ...RequestEditorFn) (*http.Response, error)
 
@@ -13541,6 +13543,8 @@ type ClientInterface interface {
 	// ---
 	//
 	// Returns the portfolio using aggregation levels and structured per-mirror instrument filters from the request body. This filter does not affect the account totals, that are still calculated based on the full portfolio.
+	//
+	// Also available as `POST /api/v1/trading/info/real/aggregate-portfolio` (the same operation, permissions and rate limit), matching the `/real/` and `/demo/` naming of the other trading routes.
 	//
 	// Takes any type of body and a specified content type.
 	//
@@ -13555,6 +13559,8 @@ type ClientInterface interface {
 	// ---
 	//
 	// Returns the portfolio using aggregation levels and structured per-mirror instrument filters from the request body. This filter does not affect the account totals, that are still calculated based on the full portfolio.
+	//
+	// Also available as `POST /api/v1/trading/info/real/aggregate-portfolio` (the same operation, permissions and rate limit), matching the `/real/` and `/demo/` naming of the other trading routes.
 	//
 	// Takes a body of the `application/json` content type.
 	//
@@ -13650,6 +13656,8 @@ type ClientInterface interface {
 	//
 	// Returns detailed portfolio information including active positions, pending orders, mirror trading details, and account balances. This endpoint provides a complete overview of the user's trading activity and current market exposure.
 	//
+	// Also available as `GET /api/v1/trading/info/real/portfolio` (the same operation, permissions and rate limit), matching the `/real/` and `/demo/` naming of the other trading routes.
+	//
 	// Corresponds with GET /api/v1/trading/info/portfolio (the `GetTradingInfoPortfolio` operationId).
 	GetTradingInfoPortfolio(ctx context.Context, params *GetTradingInfoPortfolioParams, reqEditors ...RequestEditorFn) (*http.Response, error)
 
@@ -13687,6 +13695,8 @@ type ClientInterface interface {
 	//
 	// Returns closed trades for the authenticated account from `minDate` through the present. Keep each request's lookback to less than 1 year (maximum 1 year minus 1 day). For longer history, split the range into successive windows of at most that length (advance `minDate` per batch) and use `page` / `pageSize` within each window.
 	//
+	// Also available as `GET /api/v1/trading/info/demo/trade/history` (the same operation, permissions and rate limit), matching the `/real/` and `/demo/` naming of the other trading routes.
+	//
 	// Corresponds with GET /api/v1/trading/info/trade/demo/history (the `GetTradingInfoTradeDemoHistory` operationId).
 	GetTradingInfoTradeDemoHistory(ctx context.Context, params *GetTradingInfoTradeDemoHistoryParams, reqEditors ...RequestEditorFn) (*http.Response, error)
 
@@ -13697,6 +13707,8 @@ type ClientInterface interface {
 	// ---
 	//
 	// Returns closed trades for the authenticated account from `minDate` through the present. Keep each request's lookback to less than 1 year (maximum 1 year minus 1 day). For longer history, split the range into successive windows of at most that length (advance `minDate` per batch) and use `page` / `pageSize` within each window.
+	//
+	// Also available as `GET /api/v1/trading/info/real/trade/history` (the same operation, permissions and rate limit), matching the `/real/` and `/demo/` naming of the other trading routes.
 	//
 	// Corresponds with GET /api/v1/trading/info/trade/history (the `GetTradingInfoTradeHistory` operationId).
 	GetTradingInfoTradeHistory(ctx context.Context, params *GetTradingInfoTradeHistoryParams, reqEditors ...RequestEditorFn) (*http.Response, error)
@@ -16883,6 +16895,8 @@ func (c *Client) DeleteTradingExecutionMarketCloseOrdersByOrderId(ctx context.Co
 //
 // Returns a complete snapshot of the authenticated user's investment portfolio, organized by asset. The response includes account-level balances and equity, individually held positions grouped by asset, and any copy-trading relationships the user has active. Use the instrumentIds filter to scope results to a specific set of assets, or mirrorIds to isolate specific copy-trading relationships. Account totals always reflect the full portfolio regardless of filters applied.
 //
+// Also available as `GET /api/v1/trading/info/real/aggregate-portfolio` (the same operation, permissions and rate limit), matching the `/real/` and `/demo/` naming of the other trading routes.
+//
 // Corresponds with GET /api/v1/trading/info/aggregate-portfolio (the `GetAggregatedPortfolio` operationId).
 func (c *Client) GetAggregatedPortfolio(ctx context.Context, params *GetAggregatedPortfolioParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewGetAggregatedPortfolioRequest(c.Server, params)
@@ -16904,6 +16918,8 @@ func (c *Client) GetAggregatedPortfolio(ctx context.Context, params *GetAggregat
 // ---
 //
 // Returns the portfolio using aggregation levels and structured per-mirror instrument filters from the request body. This filter does not affect the account totals, that are still calculated based on the full portfolio.
+//
+// Also available as `POST /api/v1/trading/info/real/aggregate-portfolio` (the same operation, permissions and rate limit), matching the `/real/` and `/demo/` naming of the other trading routes.
 //
 // Takes any type of body and a specified content type.
 //
@@ -16928,6 +16944,8 @@ func (c *Client) PostAggregatedPortfolioWithBody(ctx context.Context, params *Po
 // ---
 //
 // Returns the portfolio using aggregation levels and structured per-mirror instrument filters from the request body. This filter does not affect the account totals, that are still calculated based on the full portfolio.
+//
+// Also available as `POST /api/v1/trading/info/real/aggregate-portfolio` (the same operation, permissions and rate limit), matching the `/real/` and `/demo/` naming of the other trading routes.
 //
 // Takes a body of the `application/json` content type.
 //
@@ -17093,6 +17111,8 @@ func (c *Client) GetTradingInfoDemoPortfolio(ctx context.Context, params *GetTra
 //
 // Returns detailed portfolio information including active positions, pending orders, mirror trading details, and account balances. This endpoint provides a complete overview of the user's trading activity and current market exposure.
 //
+// Also available as `GET /api/v1/trading/info/real/portfolio` (the same operation, permissions and rate limit), matching the `/real/` and `/demo/` naming of the other trading routes.
+//
 // Corresponds with GET /api/v1/trading/info/portfolio (the `GetTradingInfoPortfolio` operationId).
 func (c *Client) GetTradingInfoPortfolio(ctx context.Context, params *GetTradingInfoPortfolioParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewGetTradingInfoPortfolioRequest(c.Server, params)
@@ -17160,6 +17180,8 @@ func (c *Client) GetTradingInfoRealPnl(ctx context.Context, params *GetTradingIn
 //
 // Returns closed trades for the authenticated account from `minDate` through the present. Keep each request's lookback to less than 1 year (maximum 1 year minus 1 day). For longer history, split the range into successive windows of at most that length (advance `minDate` per batch) and use `page` / `pageSize` within each window.
 //
+// Also available as `GET /api/v1/trading/info/demo/trade/history` (the same operation, permissions and rate limit), matching the `/real/` and `/demo/` naming of the other trading routes.
+//
 // Corresponds with GET /api/v1/trading/info/trade/demo/history (the `GetTradingInfoTradeDemoHistory` operationId).
 func (c *Client) GetTradingInfoTradeDemoHistory(ctx context.Context, params *GetTradingInfoTradeDemoHistoryParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewGetTradingInfoTradeDemoHistoryRequest(c.Server, params)
@@ -17180,6 +17202,8 @@ func (c *Client) GetTradingInfoTradeDemoHistory(ctx context.Context, params *Get
 // ---
 //
 // Returns closed trades for the authenticated account from `minDate` through the present. Keep each request's lookback to less than 1 year (maximum 1 year minus 1 day). For longer history, split the range into successive windows of at most that length (advance `minDate` per batch) and use `page` / `pageSize` within each window.
+//
+// Also available as `GET /api/v1/trading/info/real/trade/history` (the same operation, permissions and rate limit), matching the `/real/` and `/demo/` naming of the other trading routes.
 //
 // Corresponds with GET /api/v1/trading/info/trade/history (the `GetTradingInfoTradeHistory` operationId).
 func (c *Client) GetTradingInfoTradeHistory(ctx context.Context, params *GetTradingInfoTradeHistoryParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
@@ -30427,6 +30451,8 @@ type ClientWithResponsesInterface interface {
 	//
 	// Returns a complete snapshot of the authenticated user's investment portfolio, organized by asset. The response includes account-level balances and equity, individually held positions grouped by asset, and any copy-trading relationships the user has active. Use the instrumentIds filter to scope results to a specific set of assets, or mirrorIds to isolate specific copy-trading relationships. Account totals always reflect the full portfolio regardless of filters applied.
 	//
+	// Also available as `GET /api/v1/trading/info/real/aggregate-portfolio` (the same operation, permissions and rate limit), matching the `/real/` and `/demo/` naming of the other trading routes.
+	//
 	// Returns a wrapper object for the known response body format(s).
 	//
 	// Corresponds with GET /api/v1/trading/info/aggregate-portfolio (the `GetAggregatedPortfolio` operationId).
@@ -30441,6 +30467,8 @@ type ClientWithResponsesInterface interface {
 	//
 	// Returns the portfolio using aggregation levels and structured per-mirror instrument filters from the request body. This filter does not affect the account totals, that are still calculated based on the full portfolio.
 	//
+	// Also available as `POST /api/v1/trading/info/real/aggregate-portfolio` (the same operation, permissions and rate limit), matching the `/real/` and `/demo/` naming of the other trading routes.
+	//
 	// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
 	//
 	// Corresponds with POST /api/v1/trading/info/aggregate-portfolio (the `PostAggregatedPortfolio` operationId).
@@ -30454,6 +30482,8 @@ type ClientWithResponsesInterface interface {
 	// ---
 	//
 	// Returns the portfolio using aggregation levels and structured per-mirror instrument filters from the request body. This filter does not affect the account totals, that are still calculated based on the full portfolio.
+	//
+	// Also available as `POST /api/v1/trading/info/real/aggregate-portfolio` (the same operation, permissions and rate limit), matching the `/real/` and `/demo/` naming of the other trading routes.
 	//
 	// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
 	//
@@ -30557,6 +30587,8 @@ type ClientWithResponsesInterface interface {
 	//
 	// Returns detailed portfolio information including active positions, pending orders, mirror trading details, and account balances. This endpoint provides a complete overview of the user's trading activity and current market exposure.
 	//
+	// Also available as `GET /api/v1/trading/info/real/portfolio` (the same operation, permissions and rate limit), matching the `/real/` and `/demo/` naming of the other trading routes.
+	//
 	// Returns a wrapper object for the known response body format(s).
 	//
 	// Corresponds with GET /api/v1/trading/info/portfolio (the `GetTradingInfoPortfolio` operationId).
@@ -30600,6 +30632,8 @@ type ClientWithResponsesInterface interface {
 	//
 	// Returns closed trades for the authenticated account from `minDate` through the present. Keep each request's lookback to less than 1 year (maximum 1 year minus 1 day). For longer history, split the range into successive windows of at most that length (advance `minDate` per batch) and use `page` / `pageSize` within each window.
 	//
+	// Also available as `GET /api/v1/trading/info/demo/trade/history` (the same operation, permissions and rate limit), matching the `/real/` and `/demo/` naming of the other trading routes.
+	//
 	// Returns a wrapper object for the known response body format(s).
 	//
 	// Corresponds with GET /api/v1/trading/info/trade/demo/history (the `GetTradingInfoTradeDemoHistory` operationId).
@@ -30612,6 +30646,8 @@ type ClientWithResponsesInterface interface {
 	// ---
 	//
 	// Returns closed trades for the authenticated account from `minDate` through the present. Keep each request's lookback to less than 1 year (maximum 1 year minus 1 day). For longer history, split the range into successive windows of at most that length (advance `minDate` per batch) and use `page` / `pageSize` within each window.
+	//
+	// Also available as `GET /api/v1/trading/info/real/trade/history` (the same operation, permissions and rate limit), matching the `/real/` and `/demo/` naming of the other trading routes.
 	//
 	// Returns a wrapper object for the known response body format(s).
 	//
@@ -45895,6 +45931,8 @@ func (c *ClientWithResponses) DeleteTradingExecutionMarketCloseOrdersByOrderIdWi
 //
 // Returns a complete snapshot of the authenticated user's investment portfolio, organized by asset. The response includes account-level balances and equity, individually held positions grouped by asset, and any copy-trading relationships the user has active. Use the instrumentIds filter to scope results to a specific set of assets, or mirrorIds to isolate specific copy-trading relationships. Account totals always reflect the full portfolio regardless of filters applied.
 //
+// Also available as `GET /api/v1/trading/info/real/aggregate-portfolio` (the same operation, permissions and rate limit), matching the `/real/` and `/demo/` naming of the other trading routes.
+//
 // Returns a wrapper object for the known response body format(s).
 //
 // Corresponds with GET /api/v1/trading/info/aggregate-portfolio (the `GetAggregatedPortfolio` operationId).
@@ -45915,6 +45953,8 @@ func (c *ClientWithResponses) GetAggregatedPortfolioWithResponse(ctx context.Con
 //
 // Returns the portfolio using aggregation levels and structured per-mirror instrument filters from the request body. This filter does not affect the account totals, that are still calculated based on the full portfolio.
 //
+// Also available as `POST /api/v1/trading/info/real/aggregate-portfolio` (the same operation, permissions and rate limit), matching the `/real/` and `/demo/` naming of the other trading routes.
+//
 // Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
 //
 // Corresponds with POST /api/v1/trading/info/aggregate-portfolio (the `PostAggregatedPortfolio` operationId).
@@ -45934,6 +45974,8 @@ func (c *ClientWithResponses) PostAggregatedPortfolioWithBodyWithResponse(ctx co
 // ---
 //
 // Returns the portfolio using aggregation levels and structured per-mirror instrument filters from the request body. This filter does not affect the account totals, that are still calculated based on the full portfolio.
+//
+// Also available as `POST /api/v1/trading/info/real/aggregate-portfolio` (the same operation, permissions and rate limit), matching the `/real/` and `/demo/` naming of the other trading routes.
 //
 // Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
 //
@@ -46079,6 +46121,8 @@ func (c *ClientWithResponses) GetTradingInfoDemoPortfolioWithResponse(ctx contex
 //
 // Returns detailed portfolio information including active positions, pending orders, mirror trading details, and account balances. This endpoint provides a complete overview of the user's trading activity and current market exposure.
 //
+// Also available as `GET /api/v1/trading/info/real/portfolio` (the same operation, permissions and rate limit), matching the `/real/` and `/demo/` naming of the other trading routes.
+//
 // Returns a wrapper object for the known response body format(s).
 //
 // Corresponds with GET /api/v1/trading/info/portfolio (the `GetTradingInfoPortfolio` operationId).
@@ -46140,6 +46184,8 @@ func (c *ClientWithResponses) GetTradingInfoRealPnlWithResponse(ctx context.Cont
 //
 // Returns closed trades for the authenticated account from `minDate` through the present. Keep each request's lookback to less than 1 year (maximum 1 year minus 1 day). For longer history, split the range into successive windows of at most that length (advance `minDate` per batch) and use `page` / `pageSize` within each window.
 //
+// Also available as `GET /api/v1/trading/info/demo/trade/history` (the same operation, permissions and rate limit), matching the `/real/` and `/demo/` naming of the other trading routes.
+//
 // Returns a wrapper object for the known response body format(s).
 //
 // Corresponds with GET /api/v1/trading/info/trade/demo/history (the `GetTradingInfoTradeDemoHistory` operationId).
@@ -46158,6 +46204,8 @@ func (c *ClientWithResponses) GetTradingInfoTradeDemoHistoryWithResponse(ctx con
 // ---
 //
 // Returns closed trades for the authenticated account from `minDate` through the present. Keep each request's lookback to less than 1 year (maximum 1 year minus 1 day). For longer history, split the range into successive windows of at most that length (advance `minDate` per batch) and use `page` / `pageSize` within each window.
+//
+// Also available as `GET /api/v1/trading/info/real/trade/history` (the same operation, permissions and rate limit), matching the `/real/` and `/demo/` naming of the other trading routes.
 //
 // Returns a wrapper object for the known response body format(s).
 //
