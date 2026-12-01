@@ -10528,8 +10528,8 @@ type MeResponse struct {
 	// AvatarUrl Absolute URL of the user's profile avatar image.
 	AvatarUrl *string `json:"avatarUrl,omitempty"`
 
-	// DateOfBirth Date of birth.
-	DateOfBirth string `json:"dateOfBirth"`
+	// DateOfBirth Date of birth (yyyy-MM-dd). Omitted when the user has no date of birth on record.
+	DateOfBirth *string `json:"dateOfBirth,omitempty"`
 
 	// DemoCid Demo account Customer ID - the identifier for the user's virtual/demo trading account.
 	DemoCid int `json:"demoCid"`
@@ -10540,8 +10540,8 @@ type MeResponse struct {
 	// Gcid Global Customer ID - the unique identifier for the user across all etoro systems.
 	Gcid int `json:"gcid"`
 
-	// Gender Gender. Possible values: 0 (Unknown), 1 (Male), 2 (Female).
-	Gender int `json:"gender"`
+	// Gender Gender. Possible values: 0 (Unknown), 1 (Male), 2 (Female). Omitted when the user has no gender on record.
+	Gender *int `json:"gender,omitempty"`
 
 	// Language Language ID (e.g. 1 = English, 2 = German).
 	Language int `json:"language"`

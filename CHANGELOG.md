@@ -2,6 +2,12 @@
 
 All notable changes per release. Versions follow [semver](https://semver.org).
 
+## v0.9.0, 2026-12-01
+
+- Regenerated from eToro spec version v1.433.0.
+- REST: `MeResponse.DateOfBirth` changes from `string` to `*string` and `MeResponse.Gender` changes from `int` to `*int`. Both are now omitted when the user has no value on record, so callers must handle nil. The doc comment for `DateOfBirth` now gives the format yyyy-MM-dd.
+- WebSocket: `ws/etorows.gen.go` changes by one line, the source header, which now names v1.433.0. No exported API changes.
+
 ## v0.8.3, 2026-11-30
 
 - Regenerated from eToro spec version v1.429.0.
