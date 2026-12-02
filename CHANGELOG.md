@@ -2,6 +2,15 @@
 
 All notable changes per release. Versions follow [semver](https://semver.org).
 
+## v0.10.0, 2026-12-02
+
+- Regenerated from eToro spec version v1.435.0.
+- REST: removed `IsTestAccount`, `OptIn` and `Blocked` from `GetUserInfoPeopleSearchParams`. Callers that set them must drop them.
+- REST: added the filters `GainMin`, `RiskScoreMin`, `RiskScoreMax`, `CopiersMin`, `CopiersMax`, `WinRatioMin`, `ProfitableMonthsPctMin` and `TradesMin` to `GetUserInfoPeopleSearchParams`.
+- REST: the items in `GetUserInfoPeopleSearchResponse.JSON200` lost fields such as `ActiveWeeks`, `AumTierV2`, `Blocked`, `BonusOnly`, `CopyBlock`, `Country`, `CustomerId`, `IsBronze`, `IsTestAccount`, `Tags`, `Velocity` and `Verified`. Callers that read them must change.
+- REST: the doc comment for `PopularInvestor` on `GetUserInfoPeopleSearchParams` now says true returns only Popular Investors and false leaves them out.
+- WebSocket: `ws/etorows.gen.go` changes by one line, the source header, which now names v1.435.0. No exported API changes.
+
 ## v0.9.0, 2026-12-01
 
 - Regenerated from eToro spec version v1.433.0.

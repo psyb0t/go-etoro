@@ -11377,15 +11377,6 @@ type GetUserInfoPeopleSearchParams struct {
 	// Period Defines the time period for analyzing user metrics and performance data. Supports various predefined intervals for consistent analysis.
 	Period GetUserInfoPeopleSearchParamsPeriod `form:"period" json:"period"`
 
-	// IsTestAccount When set to true, filters results to include only test/demo accounts. When false, shows only live accounts. Optional filter.
-	IsTestAccount *bool `form:"isTestAccount,omitempty" json:"isTestAccount,omitempty"`
-
-	// OptIn Filter for users who have explicitly opted in to specific features or programs. Used for compliance and feature-specific filtering.
-	OptIn *bool `form:"optIn,omitempty" json:"optIn,omitempty"`
-
-	// Blocked When true, includes only blocked accounts in the results. Used for compliance and risk management purposes.
-	Blocked *bool `form:"blocked,omitempty" json:"blocked,omitempty"`
-
 	// Page Page number for pagination.
 	Page *int `form:"page,omitempty" json:"page,omitempty"`
 
@@ -11395,7 +11386,7 @@ type GetUserInfoPeopleSearchParams struct {
 	// Sort Sort results by specific field (e.g., -copiers).
 	Sort *string `form:"sort,omitempty" json:"sort,omitempty"`
 
-	// PopularInvestor Filter for popular investors.
+	// PopularInvestor Set to true to return only Popular Investors, false to leave them out.
 	PopularInvestor *bool `form:"popularInvestor,omitempty" json:"popularInvestor,omitempty"`
 
 	// GainMax Max gain value filter.
@@ -11427,6 +11418,30 @@ type GetUserInfoPeopleSearchParams struct {
 
 	// InstrumentPctMax Maximum percentage of investment in the requested instrument ID.
 	InstrumentPctMax *int `form:"instrumentPctMax,omitempty" json:"instrumentPctMax,omitempty"`
+
+	// GainMin Minimum gain (%) in the requested period.
+	GainMin *float32 `form:"gainMin,omitempty" json:"gainMin,omitempty"`
+
+	// RiskScoreMin Minimum current risk score (1-10).
+	RiskScoreMin *int `form:"riskScoreMin,omitempty" json:"riskScoreMin,omitempty"`
+
+	// RiskScoreMax Maximum current risk score (1-10).
+	RiskScoreMax *int `form:"riskScoreMax,omitempty" json:"riskScoreMax,omitempty"`
+
+	// CopiersMin Minimum current number of copiers.
+	CopiersMin *int `form:"copiersMin,omitempty" json:"copiersMin,omitempty"`
+
+	// CopiersMax Maximum current number of copiers.
+	CopiersMax *int `form:"copiersMax,omitempty" json:"copiersMax,omitempty"`
+
+	// WinRatioMin Minimum percentage of winning closed trades in the requested period.
+	WinRatioMin *float32 `form:"winRatioMin,omitempty" json:"winRatioMin,omitempty"`
+
+	// ProfitableMonthsPctMin Minimum percentage of profitable months in the requested period.
+	ProfitableMonthsPctMin *float32 `form:"profitableMonthsPctMin,omitempty" json:"profitableMonthsPctMin,omitempty"`
+
+	// TradesMin Minimum number of trades in the requested period.
+	TradesMin *int `form:"tradesMin,omitempty" json:"tradesMin,omitempty"`
 
 	// XRequestId A unique request identifier.
 	XRequestId openapi_types.UUID `json:"x-request-id"`
@@ -24421,42 +24436,6 @@ func NewGetUserInfoPeopleSearchRequest(server string, params *GetUserInfoPeopleS
 			}
 		}
 
-		if params.IsTestAccount != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "isTestAccount", *params.IsTestAccount, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "boolean", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.OptIn != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "optIn", *params.OptIn, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "boolean", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.Blocked != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "blocked", *params.Blocked, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "boolean", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
 		if params.Page != nil {
 
 			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "page", *params.Page, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "integer", Format: ""}); err != nil {
@@ -24616,6 +24595,102 @@ func NewGetUserInfoPeopleSearchRequest(server string, params *GetUserInfoPeopleS
 		if params.InstrumentPctMax != nil {
 
 			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "instrumentPctMax", *params.InstrumentPctMax, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "integer", Format: ""}); err != nil {
+				return nil, err
+			} else {
+				for _, qp := range strings.Split(queryFrag, "&") {
+					rawQueryFragments = append(rawQueryFragments, qp)
+				}
+			}
+
+		}
+
+		if params.GainMin != nil {
+
+			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "gainMin", *params.GainMin, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "number", Format: "float"}); err != nil {
+				return nil, err
+			} else {
+				for _, qp := range strings.Split(queryFrag, "&") {
+					rawQueryFragments = append(rawQueryFragments, qp)
+				}
+			}
+
+		}
+
+		if params.RiskScoreMin != nil {
+
+			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "riskScoreMin", *params.RiskScoreMin, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "integer", Format: ""}); err != nil {
+				return nil, err
+			} else {
+				for _, qp := range strings.Split(queryFrag, "&") {
+					rawQueryFragments = append(rawQueryFragments, qp)
+				}
+			}
+
+		}
+
+		if params.RiskScoreMax != nil {
+
+			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "riskScoreMax", *params.RiskScoreMax, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "integer", Format: ""}); err != nil {
+				return nil, err
+			} else {
+				for _, qp := range strings.Split(queryFrag, "&") {
+					rawQueryFragments = append(rawQueryFragments, qp)
+				}
+			}
+
+		}
+
+		if params.CopiersMin != nil {
+
+			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "copiersMin", *params.CopiersMin, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "integer", Format: ""}); err != nil {
+				return nil, err
+			} else {
+				for _, qp := range strings.Split(queryFrag, "&") {
+					rawQueryFragments = append(rawQueryFragments, qp)
+				}
+			}
+
+		}
+
+		if params.CopiersMax != nil {
+
+			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "copiersMax", *params.CopiersMax, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "integer", Format: ""}); err != nil {
+				return nil, err
+			} else {
+				for _, qp := range strings.Split(queryFrag, "&") {
+					rawQueryFragments = append(rawQueryFragments, qp)
+				}
+			}
+
+		}
+
+		if params.WinRatioMin != nil {
+
+			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "winRatioMin", *params.WinRatioMin, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "number", Format: "float"}); err != nil {
+				return nil, err
+			} else {
+				for _, qp := range strings.Split(queryFrag, "&") {
+					rawQueryFragments = append(rawQueryFragments, qp)
+				}
+			}
+
+		}
+
+		if params.ProfitableMonthsPctMin != nil {
+
+			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "profitableMonthsPctMin", *params.ProfitableMonthsPctMin, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "number", Format: "float"}); err != nil {
+				return nil, err
+			} else {
+				for _, qp := range strings.Split(queryFrag, "&") {
+					rawQueryFragments = append(rawQueryFragments, qp)
+				}
+			}
+
+		}
+
+		if params.TradesMin != nil {
+
+			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "tradesMin", *params.TradesMin, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "integer", Format: ""}); err != nil {
 				return nil, err
 			} else {
 				for _, qp := range strings.Split(queryFrag, "&") {
@@ -38403,31 +38478,22 @@ type GetUserInfoPeopleSearchResponse struct {
 	// JSON200 the response for an HTTP 200 `application/json` response
 	JSON200 *struct {
 		Items []struct {
-			ActiveWeeks       *int     `json:"activeWeeks,omitempty"`
 			ActiveWeeksPct    *float32 `json:"activeWeeksPct,omitempty"`
 			AffiliateId       *int     `json:"affiliateId,omitempty"`
 			AumTier           *int     `json:"aumTier,omitempty"`
 			AumTierDesc       *string  `json:"aumTierDesc,omitempty"`
-			AumTierV2         *int     `json:"aumTierV2,omitempty"`
 			AvgPosSize        *float32 `json:"avgPosSize,omitempty"`
 			BaseLineCopiers   *int     `json:"baseLineCopiers,omitempty"`
-			Blocked           *bool    `json:"blocked,omitempty"`
-			BonusOnly         *bool    `json:"bonusOnly,omitempty"`
 			CopiedTrades      *int     `json:"copiedTrades,omitempty"`
 			Copiers           *int     `json:"copiers,omitempty"`
 			CopiersGain       *float32 `json:"copiersGain,omitempty"`
-			CopyBlock         *bool    `json:"copyBlock,omitempty"`
 			CopyInvestmentPct *float32 `json:"copyInvestmentPct,omitempty"`
 			CopyTradesPct     *float32 `json:"copyTradesPct,omitempty"`
-			Country           *string  `json:"country,omitempty"`
 
 			// CountryId The registered country ID of the user
-			CountryId       *int     `json:"countryId,omitempty"`
-			CustomerId      *int     `json:"customerId,omitempty"`
-			DailyDd         *float32 `json:"dailyDd,omitempty"`
-			DailyGain       *float32 `json:"dailyGain,omitempty"`
-			DisplayFullName *bool    `json:"displayFullName,omitempty"`
-			Exposure        *float32 `json:"exposure,omitempty"`
+			CountryId *int     `json:"countryId,omitempty"`
+			DailyDd   *float32 `json:"dailyDd,omitempty"`
+			DailyGain *float32 `json:"dailyGain,omitempty"`
 
 			// FirstActivity Number of days since the beginning of the interval of a user's first trading activity
 			FirstActivity   *int     `json:"firstActivity,omitempty"`
@@ -38437,42 +38503,28 @@ type GetUserInfoPeopleSearchResponse struct {
 			HasAvatar       *bool    `json:"hasAvatar,omitempty"`
 			HighLeveragePct *float32 `json:"highLeveragePct,omitempty"`
 			InstrumentPct   *float32 `json:"instrumentPct,omitempty"`
-			IsBronze        *bool    `json:"isBronze,omitempty"`
 			IsFund          *bool    `json:"isFund,omitempty"`
 
 			// IsPopularInvestor Indicates if the user is a popular investor
 			IsPopularInvestor *bool `json:"isPopularInvestor,omitempty"`
-			IsSocialConnected *bool `json:"isSocialConnected,omitempty"`
-			IsTestAccount     *bool `json:"isTestAccount,omitempty"`
 
 			// LastActivity Number of days from the last trading activity till the end of the interval
-			LastActivity          *int       `json:"lastActivity,omitempty"`
-			LongPosPct            *float32   `json:"longPosPct,omitempty"`
-			LowLeveragePct        *float32   `json:"lowLeveragePct,omitempty"`
-			MaxDailyRiskScore     *int       `json:"maxDailyRiskScore,omitempty"`
-			MaxMonthlyRiskScore   *int       `json:"maxMonthlyRiskScore,omitempty"`
-			MediumLeveragePct     *float32   `json:"mediumLeveragePct,omitempty"`
-			OptimalCopyPosSize    *float32   `json:"optimalCopyPosSize,omitempty"`
-			PeakToValley          *float32   `json:"peakToValley,omitempty"`
-			PeakToValleyEnd       *time.Time `json:"peakToValleyEnd,omitempty"`
-			PeakToValleyStart     *time.Time `json:"peakToValleyStart,omitempty"`
-			PopularInvestor       *bool      `json:"popularInvestor,omitempty"`
-			ProfitableMonthsPct   *float32   `json:"profitableMonthsPct,omitempty"`
-			ProfitableWeeksPct    *float32   `json:"profitableWeeksPct,omitempty"`
-			RiskScore             *int       `json:"riskScore,omitempty"`
-			Tags                  *[]int     `json:"tags,omitempty"`
-			ThisWeekGain          *float32   `json:"thisWeekGain,omitempty"`
-			TopTradedAssetClassId *int       `json:"topTradedAssetClassId,omitempty"`
+			LastActivity        *int     `json:"lastActivity,omitempty"`
+			LowLeveragePct      *float32 `json:"lowLeveragePct,omitempty"`
+			MaxDailyRiskScore   *int     `json:"maxDailyRiskScore,omitempty"`
+			MaxMonthlyRiskScore *int     `json:"maxMonthlyRiskScore,omitempty"`
+			MediumLeveragePct   *float32 `json:"mediumLeveragePct,omitempty"`
+			PeakToValley        *float32 `json:"peakToValley,omitempty"`
+			ProfitableMonthsPct *float32 `json:"profitableMonthsPct,omitempty"`
+			ProfitableWeeksPct  *float32 `json:"profitableWeeksPct,omitempty"`
+			RiskScore           *int     `json:"riskScore,omitempty"`
+			ThisWeekGain        *float32 `json:"thisWeekGain,omitempty"`
 
 			// TopTradedAssetId Top traded asset class ID in this interval
 			TopTradedAssetId       *int     `json:"topTradedAssetId,omitempty"`
 			TopTradedInstrumentId  *int     `json:"topTradedInstrumentId,omitempty"`
-			TopTradedInstrumentPct *float32 `json:"topTradedInstrumentPct,omitempty"`
-			TotalTradedInstruments *int     `json:"totalTradedInstruments,omitempty"`
 			Trades                 *int     `json:"trades,omitempty"`
 			UserName               *string  `json:"userName,omitempty"`
-			Velocity               *float32 `json:"velocity,omitempty"`
-			Verified               *bool    `json:"verified,omitempty"`
 			VirtualCopiers         *int     `json:"virtualCopiers,omitempty"`
 			WeeklyDd               *float32 `json:"weeklyDd,omitempty"`
 			WeeksSinceRegistration *int     `json:"weeksSinceRegistration,omitempty"`
@@ -38489,31 +38541,22 @@ type GetUserInfoPeopleSearchResponse struct {
 // GetJSON200 returns the response for an HTTP 200 `application/json` response
 func (r GetUserInfoPeopleSearchResponse) GetJSON200() *struct {
 	Items []struct {
-		ActiveWeeks       *int     `json:"activeWeeks,omitempty"`
 		ActiveWeeksPct    *float32 `json:"activeWeeksPct,omitempty"`
 		AffiliateId       *int     `json:"affiliateId,omitempty"`
 		AumTier           *int     `json:"aumTier,omitempty"`
 		AumTierDesc       *string  `json:"aumTierDesc,omitempty"`
-		AumTierV2         *int     `json:"aumTierV2,omitempty"`
 		AvgPosSize        *float32 `json:"avgPosSize,omitempty"`
 		BaseLineCopiers   *int     `json:"baseLineCopiers,omitempty"`
-		Blocked           *bool    `json:"blocked,omitempty"`
-		BonusOnly         *bool    `json:"bonusOnly,omitempty"`
 		CopiedTrades      *int     `json:"copiedTrades,omitempty"`
 		Copiers           *int     `json:"copiers,omitempty"`
 		CopiersGain       *float32 `json:"copiersGain,omitempty"`
-		CopyBlock         *bool    `json:"copyBlock,omitempty"`
 		CopyInvestmentPct *float32 `json:"copyInvestmentPct,omitempty"`
 		CopyTradesPct     *float32 `json:"copyTradesPct,omitempty"`
-		Country           *string  `json:"country,omitempty"`
 
 		// CountryId The registered country ID of the user
-		CountryId       *int     `json:"countryId,omitempty"`
-		CustomerId      *int     `json:"customerId,omitempty"`
-		DailyDd         *float32 `json:"dailyDd,omitempty"`
-		DailyGain       *float32 `json:"dailyGain,omitempty"`
-		DisplayFullName *bool    `json:"displayFullName,omitempty"`
-		Exposure        *float32 `json:"exposure,omitempty"`
+		CountryId *int     `json:"countryId,omitempty"`
+		DailyDd   *float32 `json:"dailyDd,omitempty"`
+		DailyGain *float32 `json:"dailyGain,omitempty"`
 
 		// FirstActivity Number of days since the beginning of the interval of a user's first trading activity
 		FirstActivity   *int     `json:"firstActivity,omitempty"`
@@ -38523,42 +38566,28 @@ func (r GetUserInfoPeopleSearchResponse) GetJSON200() *struct {
 		HasAvatar       *bool    `json:"hasAvatar,omitempty"`
 		HighLeveragePct *float32 `json:"highLeveragePct,omitempty"`
 		InstrumentPct   *float32 `json:"instrumentPct,omitempty"`
-		IsBronze        *bool    `json:"isBronze,omitempty"`
 		IsFund          *bool    `json:"isFund,omitempty"`
 
 		// IsPopularInvestor Indicates if the user is a popular investor
 		IsPopularInvestor *bool `json:"isPopularInvestor,omitempty"`
-		IsSocialConnected *bool `json:"isSocialConnected,omitempty"`
-		IsTestAccount     *bool `json:"isTestAccount,omitempty"`
 
 		// LastActivity Number of days from the last trading activity till the end of the interval
-		LastActivity          *int       `json:"lastActivity,omitempty"`
-		LongPosPct            *float32   `json:"longPosPct,omitempty"`
-		LowLeveragePct        *float32   `json:"lowLeveragePct,omitempty"`
-		MaxDailyRiskScore     *int       `json:"maxDailyRiskScore,omitempty"`
-		MaxMonthlyRiskScore   *int       `json:"maxMonthlyRiskScore,omitempty"`
-		MediumLeveragePct     *float32   `json:"mediumLeveragePct,omitempty"`
-		OptimalCopyPosSize    *float32   `json:"optimalCopyPosSize,omitempty"`
-		PeakToValley          *float32   `json:"peakToValley,omitempty"`
-		PeakToValleyEnd       *time.Time `json:"peakToValleyEnd,omitempty"`
-		PeakToValleyStart     *time.Time `json:"peakToValleyStart,omitempty"`
-		PopularInvestor       *bool      `json:"popularInvestor,omitempty"`
-		ProfitableMonthsPct   *float32   `json:"profitableMonthsPct,omitempty"`
-		ProfitableWeeksPct    *float32   `json:"profitableWeeksPct,omitempty"`
-		RiskScore             *int       `json:"riskScore,omitempty"`
-		Tags                  *[]int     `json:"tags,omitempty"`
-		ThisWeekGain          *float32   `json:"thisWeekGain,omitempty"`
-		TopTradedAssetClassId *int       `json:"topTradedAssetClassId,omitempty"`
+		LastActivity        *int     `json:"lastActivity,omitempty"`
+		LowLeveragePct      *float32 `json:"lowLeveragePct,omitempty"`
+		MaxDailyRiskScore   *int     `json:"maxDailyRiskScore,omitempty"`
+		MaxMonthlyRiskScore *int     `json:"maxMonthlyRiskScore,omitempty"`
+		MediumLeveragePct   *float32 `json:"mediumLeveragePct,omitempty"`
+		PeakToValley        *float32 `json:"peakToValley,omitempty"`
+		ProfitableMonthsPct *float32 `json:"profitableMonthsPct,omitempty"`
+		ProfitableWeeksPct  *float32 `json:"profitableWeeksPct,omitempty"`
+		RiskScore           *int     `json:"riskScore,omitempty"`
+		ThisWeekGain        *float32 `json:"thisWeekGain,omitempty"`
 
 		// TopTradedAssetId Top traded asset class ID in this interval
 		TopTradedAssetId       *int     `json:"topTradedAssetId,omitempty"`
 		TopTradedInstrumentId  *int     `json:"topTradedInstrumentId,omitempty"`
-		TopTradedInstrumentPct *float32 `json:"topTradedInstrumentPct,omitempty"`
-		TotalTradedInstruments *int     `json:"totalTradedInstruments,omitempty"`
 		Trades                 *int     `json:"trades,omitempty"`
 		UserName               *string  `json:"userName,omitempty"`
-		Velocity               *float32 `json:"velocity,omitempty"`
-		Verified               *bool    `json:"verified,omitempty"`
 		VirtualCopiers         *int     `json:"virtualCopiers,omitempty"`
 		WeeklyDd               *float32 `json:"weeklyDd,omitempty"`
 		WeeksSinceRegistration *int     `json:"weeksSinceRegistration,omitempty"`
@@ -57994,31 +58023,22 @@ func ParseGetUserInfoPeopleSearchResponse(rsp *http.Response) (*GetUserInfoPeopl
 	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
 		var dest struct {
 			Items []struct {
-				ActiveWeeks       *int     `json:"activeWeeks,omitempty"`
 				ActiveWeeksPct    *float32 `json:"activeWeeksPct,omitempty"`
 				AffiliateId       *int     `json:"affiliateId,omitempty"`
 				AumTier           *int     `json:"aumTier,omitempty"`
 				AumTierDesc       *string  `json:"aumTierDesc,omitempty"`
-				AumTierV2         *int     `json:"aumTierV2,omitempty"`
 				AvgPosSize        *float32 `json:"avgPosSize,omitempty"`
 				BaseLineCopiers   *int     `json:"baseLineCopiers,omitempty"`
-				Blocked           *bool    `json:"blocked,omitempty"`
-				BonusOnly         *bool    `json:"bonusOnly,omitempty"`
 				CopiedTrades      *int     `json:"copiedTrades,omitempty"`
 				Copiers           *int     `json:"copiers,omitempty"`
 				CopiersGain       *float32 `json:"copiersGain,omitempty"`
-				CopyBlock         *bool    `json:"copyBlock,omitempty"`
 				CopyInvestmentPct *float32 `json:"copyInvestmentPct,omitempty"`
 				CopyTradesPct     *float32 `json:"copyTradesPct,omitempty"`
-				Country           *string  `json:"country,omitempty"`
 
 				// CountryId The registered country ID of the user
-				CountryId       *int     `json:"countryId,omitempty"`
-				CustomerId      *int     `json:"customerId,omitempty"`
-				DailyDd         *float32 `json:"dailyDd,omitempty"`
-				DailyGain       *float32 `json:"dailyGain,omitempty"`
-				DisplayFullName *bool    `json:"displayFullName,omitempty"`
-				Exposure        *float32 `json:"exposure,omitempty"`
+				CountryId *int     `json:"countryId,omitempty"`
+				DailyDd   *float32 `json:"dailyDd,omitempty"`
+				DailyGain *float32 `json:"dailyGain,omitempty"`
 
 				// FirstActivity Number of days since the beginning of the interval of a user's first trading activity
 				FirstActivity   *int     `json:"firstActivity,omitempty"`
@@ -58028,42 +58048,28 @@ func ParseGetUserInfoPeopleSearchResponse(rsp *http.Response) (*GetUserInfoPeopl
 				HasAvatar       *bool    `json:"hasAvatar,omitempty"`
 				HighLeveragePct *float32 `json:"highLeveragePct,omitempty"`
 				InstrumentPct   *float32 `json:"instrumentPct,omitempty"`
-				IsBronze        *bool    `json:"isBronze,omitempty"`
 				IsFund          *bool    `json:"isFund,omitempty"`
 
 				// IsPopularInvestor Indicates if the user is a popular investor
 				IsPopularInvestor *bool `json:"isPopularInvestor,omitempty"`
-				IsSocialConnected *bool `json:"isSocialConnected,omitempty"`
-				IsTestAccount     *bool `json:"isTestAccount,omitempty"`
 
 				// LastActivity Number of days from the last trading activity till the end of the interval
-				LastActivity          *int       `json:"lastActivity,omitempty"`
-				LongPosPct            *float32   `json:"longPosPct,omitempty"`
-				LowLeveragePct        *float32   `json:"lowLeveragePct,omitempty"`
-				MaxDailyRiskScore     *int       `json:"maxDailyRiskScore,omitempty"`
-				MaxMonthlyRiskScore   *int       `json:"maxMonthlyRiskScore,omitempty"`
-				MediumLeveragePct     *float32   `json:"mediumLeveragePct,omitempty"`
-				OptimalCopyPosSize    *float32   `json:"optimalCopyPosSize,omitempty"`
-				PeakToValley          *float32   `json:"peakToValley,omitempty"`
-				PeakToValleyEnd       *time.Time `json:"peakToValleyEnd,omitempty"`
-				PeakToValleyStart     *time.Time `json:"peakToValleyStart,omitempty"`
-				PopularInvestor       *bool      `json:"popularInvestor,omitempty"`
-				ProfitableMonthsPct   *float32   `json:"profitableMonthsPct,omitempty"`
-				ProfitableWeeksPct    *float32   `json:"profitableWeeksPct,omitempty"`
-				RiskScore             *int       `json:"riskScore,omitempty"`
-				Tags                  *[]int     `json:"tags,omitempty"`
-				ThisWeekGain          *float32   `json:"thisWeekGain,omitempty"`
-				TopTradedAssetClassId *int       `json:"topTradedAssetClassId,omitempty"`
+				LastActivity        *int     `json:"lastActivity,omitempty"`
+				LowLeveragePct      *float32 `json:"lowLeveragePct,omitempty"`
+				MaxDailyRiskScore   *int     `json:"maxDailyRiskScore,omitempty"`
+				MaxMonthlyRiskScore *int     `json:"maxMonthlyRiskScore,omitempty"`
+				MediumLeveragePct   *float32 `json:"mediumLeveragePct,omitempty"`
+				PeakToValley        *float32 `json:"peakToValley,omitempty"`
+				ProfitableMonthsPct *float32 `json:"profitableMonthsPct,omitempty"`
+				ProfitableWeeksPct  *float32 `json:"profitableWeeksPct,omitempty"`
+				RiskScore           *int     `json:"riskScore,omitempty"`
+				ThisWeekGain        *float32 `json:"thisWeekGain,omitempty"`
 
 				// TopTradedAssetId Top traded asset class ID in this interval
 				TopTradedAssetId       *int     `json:"topTradedAssetId,omitempty"`
 				TopTradedInstrumentId  *int     `json:"topTradedInstrumentId,omitempty"`
-				TopTradedInstrumentPct *float32 `json:"topTradedInstrumentPct,omitempty"`
-				TotalTradedInstruments *int     `json:"totalTradedInstruments,omitempty"`
 				Trades                 *int     `json:"trades,omitempty"`
 				UserName               *string  `json:"userName,omitempty"`
-				Velocity               *float32 `json:"velocity,omitempty"`
-				Verified               *bool    `json:"verified,omitempty"`
 				VirtualCopiers         *int     `json:"virtualCopiers,omitempty"`
 				WeeklyDd               *float32 `json:"weeklyDd,omitempty"`
 				WeeksSinceRegistration *int     `json:"weeksSinceRegistration,omitempty"`
