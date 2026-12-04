@@ -2,6 +2,17 @@
 
 All notable changes per release. Versions follow [semver](https://semver.org).
 
+## v0.11.0, 2026-12-04
+
+- Regenerated from eToro spec version v1.441.0.
+- REST: removed the price candle endpoints `GetPriceCandles` and `GetPriceCandleCoverage`, with their `WithResponse` variants, `GetPriceCandlesParams`, `PriceCandle`, `PriceCandlesPage`, `PriceCandleCoverage` and `IntervalCoverage`. Callers must drop them.
+- REST: removed the stockback endpoints `GetStockbackPayments` and `GetStockbackPromoStatus`, with `StockbackPayment`, `StockbackPaymentsPage` and `StockbackPromoStatus`.
+- REST: removed the strategy prompt endpoints `ListStrategyPrompts` and `GetStrategyPrompt`, with `StrategyPrompt`, `StrategyPromptCatalog` and `StrategyPromptSummary`.
+- REST: removed `GetClosedPositionEventsHistory`, `GetKeydataByApplication`, and their params, response, request and parse types, including `ClosedPositionEventsHistoryItem`, `ClosedPositionEventsHistoryPage` and `BetaTestKeydataResponse`.
+- REST: removed the shared types `CursorPagination`, `PaginationSchema`, `PaginationSchema2`, `DataApiError` and `TimeWindow`. Added `Pagination`.
+- REST: `TradingDemoApiPosition` is replaced by `TradingRealApiPosition`. Fields typed `*[]TradingDemoApiPosition` now use `*[]TradingRealApiPosition`, so callers must update the type name.
+- WebSocket: `ws/etorows.gen.go` changes by one line, the source header, which now names v1.441.0. No exported API changes.
+
 ## v0.10.0, 2026-12-02
 
 - Regenerated from eToro spec version v1.435.0.

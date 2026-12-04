@@ -1950,45 +1950,6 @@ func (e InstrumentBreakdownPositionDemoStopLossType) Valid() bool {
 	}
 }
 
-// Defines values for IntervalCoverageInterval.
-const (
-	IntervalCoverageIntervalN10m IntervalCoverageInterval = "10m"
-	IntervalCoverageIntervalN15m IntervalCoverageInterval = "15m"
-	IntervalCoverageIntervalN1d  IntervalCoverageInterval = "1d"
-	IntervalCoverageIntervalN1h  IntervalCoverageInterval = "1h"
-	IntervalCoverageIntervalN1m  IntervalCoverageInterval = "1m"
-	IntervalCoverageIntervalN1w  IntervalCoverageInterval = "1w"
-	IntervalCoverageIntervalN30m IntervalCoverageInterval = "30m"
-	IntervalCoverageIntervalN4h  IntervalCoverageInterval = "4h"
-	IntervalCoverageIntervalN5m  IntervalCoverageInterval = "5m"
-)
-
-// Valid indicates whether the value is a known member of the IntervalCoverageInterval enum.
-func (e IntervalCoverageInterval) Valid() bool {
-	switch e {
-	case IntervalCoverageIntervalN10m:
-		return true
-	case IntervalCoverageIntervalN15m:
-		return true
-	case IntervalCoverageIntervalN1d:
-		return true
-	case IntervalCoverageIntervalN1h:
-		return true
-	case IntervalCoverageIntervalN1m:
-		return true
-	case IntervalCoverageIntervalN1w:
-		return true
-	case IntervalCoverageIntervalN30m:
-		return true
-	case IntervalCoverageIntervalN4h:
-		return true
-	case IntervalCoverageIntervalN5m:
-		return true
-	default:
-		return false
-	}
-}
-
 // Defines values for LookupAccountType.
 const (
 	LookupAccountTypeCash      LookupAccountType = "cash"
@@ -2172,66 +2133,6 @@ func (e PortfolioSearchResultType) Valid() bool {
 	case PortfolioSearchResultTypeSmartPortfolio:
 		return true
 	case PortfolioSearchResultTypeTrader:
-		return true
-	default:
-		return false
-	}
-}
-
-// Defines values for PriceCandlesPageInterval.
-const (
-	PriceCandlesPageIntervalN10m PriceCandlesPageInterval = "10m"
-	PriceCandlesPageIntervalN15m PriceCandlesPageInterval = "15m"
-	PriceCandlesPageIntervalN1d  PriceCandlesPageInterval = "1d"
-	PriceCandlesPageIntervalN1h  PriceCandlesPageInterval = "1h"
-	PriceCandlesPageIntervalN1m  PriceCandlesPageInterval = "1m"
-	PriceCandlesPageIntervalN1w  PriceCandlesPageInterval = "1w"
-	PriceCandlesPageIntervalN30m PriceCandlesPageInterval = "30m"
-	PriceCandlesPageIntervalN4h  PriceCandlesPageInterval = "4h"
-	PriceCandlesPageIntervalN5m  PriceCandlesPageInterval = "5m"
-)
-
-// Valid indicates whether the value is a known member of the PriceCandlesPageInterval enum.
-func (e PriceCandlesPageInterval) Valid() bool {
-	switch e {
-	case PriceCandlesPageIntervalN10m:
-		return true
-	case PriceCandlesPageIntervalN15m:
-		return true
-	case PriceCandlesPageIntervalN1d:
-		return true
-	case PriceCandlesPageIntervalN1h:
-		return true
-	case PriceCandlesPageIntervalN1m:
-		return true
-	case PriceCandlesPageIntervalN1w:
-		return true
-	case PriceCandlesPageIntervalN30m:
-		return true
-	case PriceCandlesPageIntervalN4h:
-		return true
-	case PriceCandlesPageIntervalN5m:
-		return true
-	default:
-		return false
-	}
-}
-
-// Defines values for PriceCandlesPageSide.
-const (
-	PriceCandlesPageSideAsk  PriceCandlesPageSide = "ask"
-	PriceCandlesPageSideBid  PriceCandlesPageSide = "bid"
-	PriceCandlesPageSideBoth PriceCandlesPageSide = "both"
-)
-
-// Valid indicates whether the value is a known member of the PriceCandlesPageSide enum.
-func (e PriceCandlesPageSide) Valid() bool {
-	switch e {
-	case PriceCandlesPageSideAsk:
-		return true
-	case PriceCandlesPageSideBid:
-		return true
-	case PriceCandlesPageSideBoth:
 		return true
 	default:
 		return false
@@ -3165,84 +3066,6 @@ func (e RateQuoteType) Valid() bool {
 	case RateQuoteTypeDelayed:
 		return true
 	case RateQuoteTypeRealtime:
-		return true
-	default:
-		return false
-	}
-}
-
-// Defines values for GetPriceCandlesParamsInterval.
-const (
-	GetPriceCandlesParamsIntervalN10m GetPriceCandlesParamsInterval = "10m"
-	GetPriceCandlesParamsIntervalN15m GetPriceCandlesParamsInterval = "15m"
-	GetPriceCandlesParamsIntervalN1d  GetPriceCandlesParamsInterval = "1d"
-	GetPriceCandlesParamsIntervalN1h  GetPriceCandlesParamsInterval = "1h"
-	GetPriceCandlesParamsIntervalN1m  GetPriceCandlesParamsInterval = "1m"
-	GetPriceCandlesParamsIntervalN1w  GetPriceCandlesParamsInterval = "1w"
-	GetPriceCandlesParamsIntervalN30m GetPriceCandlesParamsInterval = "30m"
-	GetPriceCandlesParamsIntervalN4h  GetPriceCandlesParamsInterval = "4h"
-	GetPriceCandlesParamsIntervalN5m  GetPriceCandlesParamsInterval = "5m"
-)
-
-// Valid indicates whether the value is a known member of the GetPriceCandlesParamsInterval enum.
-func (e GetPriceCandlesParamsInterval) Valid() bool {
-	switch e {
-	case GetPriceCandlesParamsIntervalN10m:
-		return true
-	case GetPriceCandlesParamsIntervalN15m:
-		return true
-	case GetPriceCandlesParamsIntervalN1d:
-		return true
-	case GetPriceCandlesParamsIntervalN1h:
-		return true
-	case GetPriceCandlesParamsIntervalN1m:
-		return true
-	case GetPriceCandlesParamsIntervalN1w:
-		return true
-	case GetPriceCandlesParamsIntervalN30m:
-		return true
-	case GetPriceCandlesParamsIntervalN4h:
-		return true
-	case GetPriceCandlesParamsIntervalN5m:
-		return true
-	default:
-		return false
-	}
-}
-
-// Defines values for GetPriceCandlesParamsSide.
-const (
-	GetPriceCandlesParamsSideAsk  GetPriceCandlesParamsSide = "ask"
-	GetPriceCandlesParamsSideBid  GetPriceCandlesParamsSide = "bid"
-	GetPriceCandlesParamsSideBoth GetPriceCandlesParamsSide = "both"
-)
-
-// Valid indicates whether the value is a known member of the GetPriceCandlesParamsSide enum.
-func (e GetPriceCandlesParamsSide) Valid() bool {
-	switch e {
-	case GetPriceCandlesParamsSideAsk:
-		return true
-	case GetPriceCandlesParamsSideBid:
-		return true
-	case GetPriceCandlesParamsSideBoth:
-		return true
-	default:
-		return false
-	}
-}
-
-// Defines values for GetPriceCandlesParamsFormat.
-const (
-	GetPriceCandlesParamsFormatCompact GetPriceCandlesParamsFormat = "compact"
-	GetPriceCandlesParamsFormatVerbose GetPriceCandlesParamsFormat = "verbose"
-)
-
-// Valid indicates whether the value is a known member of the GetPriceCandlesParamsFormat enum.
-func (e GetPriceCandlesParamsFormat) Valid() bool {
-	switch e {
-	case GetPriceCandlesParamsFormatCompact:
-		return true
-	case GetPriceCandlesParamsFormatVerbose:
 		return true
 	default:
 		return false
@@ -4253,15 +4076,6 @@ type BankTransferDetails struct {
 	PaymentReference *string                `json:"paymentReference,omitempty"`
 }
 
-// BetaTestKeydataResponse defines model for BetaTestKeydataResponse.
-type BetaTestKeydataResponse struct {
-	// Application The application the key data belongs to.
-	Application *string `json:"application,omitempty"`
-
-	// Data The key/value data configured for the application.
-	Data *map[string]interface{} `json:"data,omitempty"`
-}
-
 // BffFacadeRequest BFF facade request selecting one or more components to resolve
 type BffFacadeRequest struct {
 	// Components Components to resolve; must include a userWatchlists entry
@@ -4419,33 +4233,6 @@ type ClientPortfolio struct {
 
 	// UnrealizedPnL Total unrealized profit and loss across all open positions in the portfolio
 	UnrealizedPnL *float32 `json:"unrealizedPnL,omitempty"`
-}
-
-// ClosedPositionEventsHistoryItem One closed-position history entry: the count of closed position events for a single close year and asset type.
-type ClosedPositionEventsHistoryItem struct {
-	// AssetType Asset type of the closed positions counted in this entry.
-	//
-	// Example: Stocks
-	AssetType string `json:"assetType"`
-
-	// CloseYear Calendar year the position events closed in.
-	//
-	// Example: 2023
-	CloseYear int32 `json:"closeYear"`
-
-	// ClosedPositionEvents Count of closed position events for this close year and asset type.
-	//
-	// Example: 4
-	ClosedPositionEvents int32 `json:"closedPositionEvents"`
-}
-
-// ClosedPositionEventsHistoryPage One page of closed-position history entries. The collection is a property of this object rather than a bare top-level array, so further fields can be added without a breaking change.
-type ClosedPositionEventsHistoryPage struct {
-	// Pagination Offset pagination metadata for a collection response.
-	Pagination PaginationSchema `json:"pagination"`
-
-	// Results History entries for this page, oldest close year first.
-	Results []ClosedPositionEventsHistoryItem `json:"results"`
 }
 
 // ClubDashboardDataResponse Club dashboard data for a user
@@ -5046,42 +4833,10 @@ type CuratedListsResponse struct {
 	CuratedLists *[]CuratedList `json:"curatedLists,omitempty"`
 }
 
-// CursorPagination Keyset pagination metadata for a time-ordered collection. `hasNext` is always present; `nextCursor` is opaque and is null exactly when `hasNext` is false.
-type CursorPagination struct {
-	// HasNext Whether a further page exists after this one.
-	//
-	// Example: false
-	HasNext bool `json:"hasNext"`
-
-	// Limit Maximum number of items that could be returned on this page.
-	//
-	// Example: 100
-	Limit int32 `json:"limit"`
-
-	// NextCursor Opaque token for the next page; pass it back unchanged as `cursor`. Null when there is no further page.
-	NextCursor *string `json:"nextCursor"`
-}
-
 // CustomerRankingResponse defines model for CustomerRankingResponse.
 type CustomerRankingResponse struct {
 	// Data A single investor ranking row. Identity fields come from PublicAggregatedInfo (GDPR-safe); performance fields come from RankingsAPI and are period-scoped. Nullable identity fields are omitted from the body when their condition is not met.
 	Data *RankItem `json:"data,omitempty"`
-}
-
-// DataApiError Error envelope returned by the data platform upstream. Response metadata is not in the body: the correlation id, the request id and the timestamp are returned as the `X-Correlation-Id`, `X-Request-Id` and `X-Timestamp` response headers. Quote `X-Correlation-Id` to etoro support to find the request in logs.
-type DataApiError struct {
-	Error struct {
-		// Code Stable machine-readable error code, UPPER_SNAKE_CASE.
-		Code string `json:"code"`
-
-		// Message Human-readable description. Not intended for display to end users.
-		Message string `json:"message"`
-	} `json:"error"`
-
-	// Success Always false on an error response.
-	//
-	// Example: false
-	Success bool `json:"success"`
 }
 
 // DeletePriceAlertResponse Response for price alert delete operation
@@ -6916,25 +6671,6 @@ type InternalTransferDetails struct {
 	TransferId string `json:"transferId"`
 }
 
-// IntervalCoverage Where one interval has data for an instrument.
-type IntervalCoverage struct {
-	// Candles Number of candles available.
-	Candles int64 `json:"candles"`
-
-	// FirstCandle Open time of the oldest candle, UTC.
-	FirstCandle time.Time                `json:"firstCandle"`
-	Interval    IntervalCoverageInterval `json:"interval"`
-
-	// LastCandle Open time of the newest candle, UTC.
-	LastCandle time.Time `json:"lastCandle"`
-
-	// LoadedAt When the daily load last refreshed this interval, UTC.
-	LoadedAt time.Time `json:"loadedAt"`
-}
-
-// IntervalCoverageInterval defines model for IntervalCoverage.Interval.
-type IntervalCoverageInterval string
-
 // LeverageConfig Leverage configuration for a trade direction.
 type LeverageConfig struct {
 	// AllowEditStopLoss Whether editing stop-loss is allowed.
@@ -7629,24 +7365,6 @@ type OrderForOpen struct {
 	TotalExternalCosts *float32 `json:"totalExternalCosts,omitempty"`
 }
 
-// PaginationSchema Offset pagination metadata for a collection response.
-type PaginationSchema struct {
-	// HasNext Whether a further page exists after this one.
-	//
-	// Example: false
-	HasNext bool `json:"hasNext"`
-
-	// Page 1-based index of the page returned.
-	//
-	// Example: 1
-	Page int32 `json:"page"`
-
-	// PageSize Maximum number of items that could be returned on this page.
-	//
-	// Example: 50
-	PageSize int32 `json:"pageSize"`
-}
-
 // PaginationCursor defines model for PaginationCursor.
 type PaginationCursor struct {
 	HasNext       bool    `json:"hasNext"`
@@ -7737,7 +7455,7 @@ type PortfolioResponse struct {
 			PendingForClosure *bool `json:"pendingForClosure,omitempty"`
 
 			// Positions Positions within this copy trading mirror
-			Positions *[]TradingDemoApiPosition `json:"positions,omitempty"`
+			Positions *[]TradingRealApiPosition `json:"positions,omitempty"`
 
 			// StartedCopyDate Date and time when the mirror trading was initiated
 			StartedCopyDate *time.Time `json:"startedCopyDate,omitempty"`
@@ -7807,7 +7525,7 @@ type PortfolioResponse struct {
 		OrdersForOpen *[]map[string]interface{} `json:"ordersForOpen,omitempty"`
 
 		// Positions List of currently open trading positions
-		Positions *[]TradingDemoApiPosition `json:"positions,omitempty"`
+		Positions *[]TradingRealApiPosition `json:"positions,omitempty"`
 
 		// StockOrders Obsolete
 		StockOrders *[]map[string]interface{} `json:"stockOrders,omitempty"`
@@ -7949,59 +7667,6 @@ type PriceAlertsApiPublicErrorResponse struct {
 	// Example: Global Error
 	ErrorMessage string `json:"errorMessage"`
 }
-
-// PriceCandle One candle for a single price side (`side=bid` or `side=ask`).
-type PriceCandle struct {
-	// Close Last price in the candle.
-	Close *string `json:"close"`
-
-	// High Highest price in the candle.
-	High *string `json:"high"`
-
-	// Low Lowest price in the candle.
-	Low *string `json:"low"`
-
-	// Open First price in the candle, as an exact decimal string.
-	Open *string `json:"open"`
-
-	// Time Candle open time, UTC.
-	Time time.Time `json:"time"`
-
-	// Volume Source volume, passed through. Frequently null; null means not reported.
-	Volume *string `json:"volume"`
-}
-
-// PriceCandleCoverage Where candles exist for one instrument, per interval. A single resource, not a collection.
-type PriceCandleCoverage struct {
-	InstrumentId int32              `json:"instrumentId"`
-	Intervals    []IntervalCoverage `json:"intervals"`
-
-	// Symbol Instrument display name, e.g. AAPL/USD. Null when there is no data.
-	Symbol *string `json:"symbol"`
-}
-
-// PriceCandlesPage One page of price candles for a single instrument and interval.
-type PriceCandlesPage struct {
-	InstrumentId int32                    `json:"instrumentId"`
-	Interval     PriceCandlesPageInterval `json:"interval"`
-
-	// Pagination Keyset pagination metadata for a time-ordered collection. `hasNext` is always present; `nextCursor` is opaque and is null exactly when `hasNext` is false.
-	Pagination CursorPagination     `json:"pagination"`
-	Results    []PriceCandle        `json:"results"`
-	Side       PriceCandlesPageSide `json:"side"`
-
-	// Symbol Instrument display name, e.g. AAPL/USD. Null when the page is empty.
-	Symbol *string `json:"symbol"`
-
-	// Window The requested time range, after defaults: [from, to).
-	Window TimeWindow `json:"window"`
-}
-
-// PriceCandlesPageInterval defines model for PriceCandlesPage.Interval.
-type PriceCandlesPageInterval string
-
-// PriceCandlesPageSide defines model for PriceCandlesPage.Side.
-type PriceCandlesPageSide string
 
 // ProblemDetails defines model for ProblemDetails.
 type ProblemDetails struct {
@@ -8550,149 +8215,12 @@ type StatsGainApiError struct {
 // * `AbsTwoYears` – exactly two years before the max date, with no rounding. E.g. 2024-07-15 to 2026-07-15.
 type StatsRankingsApiRankingPeriod string
 
-// StockbackPayment One stockback or cashback payment made to the caller. Every field is nullable: a payment may have no related position or source transaction.
-type StockbackPayment struct {
-	// Channel The reward channel the payment was made through.
-	//
-	// Example: stockback
-	Channel *string `json:"channel,omitempty"`
-
-	// Eom End of the month the payment belongs to.
-	//
-	// Example: 2026-10-31
-	Eom *openapi_types.Date `json:"eom,omitempty"`
-
-	// PaidUsd Amount paid, in USD.
-	//
-	// Example: 12.5
-	PaidUsd *float64 `json:"paidUsd,omitempty"`
-
-	// PaymentDate Date the payment was made.
-	//
-	// Example: 2026-10-01
-	PaymentDate *openapi_types.Date `json:"paymentDate,omitempty"`
-
-	// PositionId Identifier of the trading position the payment relates to. Null when the payment is not tied to a position.
-	//
-	// Example: 9001
-	PositionId *int64 `json:"positionId,omitempty"`
-
-	// SourceTxId Identifier of the source transaction the payment originates from. Null when there is none.
-	//
-	// Example: tx-1
-	SourceTxId *string `json:"sourceTxId,omitempty"`
-
-	// StockName Name of the stock the payment relates to, if any.
-	//
-	// Example: AAPL
-	StockName *string `json:"stockName,omitempty"`
-
-	// TxLabel Label describing the payment transaction.
-	//
-	// Example: Stockback reward
-	TxLabel *string `json:"txLabel,omitempty"`
-}
-
-// StockbackPaymentsPage One page of the caller's stockback payments. The collection is a property of this object rather than a bare top-level array, so further fields can be added without a breaking change.
-type StockbackPaymentsPage struct {
-	// Pagination Offset pagination metadata for a collection response.
-	Pagination PaginationSchema `json:"pagination"`
-
-	// Results Payments for this page, newest payment date first.
-	Results []StockbackPayment `json:"results"`
-}
-
-// StockbackPromoStatus The caller's current StockBack/Cashback promo enrollment and lifetime USD figures. Every field is nullable: a caller not (yet) enrolled in the promo still returns 200 with mostly-null values.
-type StockbackPromoStatus struct {
-	// CashbackLifetimeUsd Lifetime Cashback reward earned, in USD.
-	//
-	// Example: 50.25
-	CashbackLifetimeUsd *float64 `json:"cashbackLifetimeUsd,omitempty"`
-
-	// CurrentClub The caller's current etoro Club tier.
-	//
-	// Example: Silver
-	CurrentClub *string `json:"currentClub,omitempty"`
-
-	// CurrentCountry The caller's current country.
-	//
-	// Example: GB
-	CurrentCountry *string `json:"currentCountry,omitempty"`
-
-	// CurrentIsPi Whether the caller is currently classified as a Professional Investor.
-	//
-	// Example: false
-	CurrentIsPi *bool `json:"currentIsPi,omitempty"`
-
-	// ExpectedCurrentMonthUsd Reward expected to accrue this calendar month, in USD.
-	//
-	// Example: 12.34
-	ExpectedCurrentMonthUsd *float64 `json:"expectedCurrentMonthUsd,omitempty"`
-
-	// IsOptedIn Whether the caller is currently opted into the StockBack promo.
-	//
-	// Example: true
-	IsOptedIn *bool `json:"isOptedIn,omitempty"`
-
-	// RewardChannel The channel this caller's reward is delivered through.
-	//
-	// Example: stockback
-	RewardChannel *string `json:"rewardChannel,omitempty"`
-
-	// SelectedStock Ticker symbol of the stock the caller selected for StockBack, if opted in.
-	//
-	// Example: AAPL
-	SelectedStock *string `json:"selectedStock,omitempty"`
-
-	// StockbackLifetimeUsd Lifetime StockBack reward earned, in USD.
-	//
-	// Example: 100.5
-	StockbackLifetimeUsd *float64 `json:"stockbackLifetimeUsd,omitempty"`
-
-	// TotalLifetimeUsd Lifetime total reward earned (StockBack + Cashback), in USD.
-	//
-	// Example: 150.75
-	TotalLifetimeUsd *float64 `json:"totalLifetimeUsd,omitempty"`
-}
-
 // StocksIndustriesResponse defines model for StocksIndustriesResponse.
 type StocksIndustriesResponse struct {
 	StocksIndustries *[]struct {
 		IndustryID   *int    `json:"industryID,omitempty"`
 		IndustryName *string `json:"industryName,omitempty"`
 	} `json:"stocksIndustries,omitempty"`
-}
-
-// StrategyPrompt The XML research prompt for one published strategy. A hypothetical template, not a live trading instruction.
-type StrategyPrompt struct {
-	// Id Stable public id.
-	//
-	// Example: 1
-	Id int32 `json:"id"`
-
-	// Prompt XML document another AI can run as a backtest template.
-	//
-	// Example: <?xml version="1.0" encoding="UTF-8"?><strategyPrompt><id>1</id></strategyPrompt>
-	Prompt string `json:"prompt"`
-}
-
-// StrategyPromptCatalog Every published strategy prompt. This is the full catalog, not a page.
-type StrategyPromptCatalog struct {
-	// Results Published prompts, ordered by id. Empty when nothing is published.
-	Results []StrategyPromptSummary `json:"results"`
-}
-
-// StrategyPromptSummary One published strategy prompt, enough to choose which prompt to fetch.
-type StrategyPromptSummary struct {
-	// Id Stable public id.
-	//
-	// Example: 1
-	Id int32 `json:"id"`
-
-	// ShortDescription One-line name of the strategy.
-	//
-	// Example: Time-Series Momentum (TSMOM 12/1)
-	ShortDescription string `json:"shortDescription"`
 }
 
 // StsMetadataFrontApiErrorResponse defines model for StsMetadataFrontApi_ErrorResponse.
@@ -8714,15 +8242,6 @@ type SvgAvatar struct {
 
 	// Url URL of the SVG avatar.
 	Url *string `json:"url,omitempty"`
-}
-
-// TimeWindow The requested time range, after defaults: [from, to).
-type TimeWindow struct {
-	// From Inclusive lower bound, UTC.
-	From time.Time `json:"from"`
-
-	// To Exclusive upper bound, UTC.
-	To time.Time `json:"to"`
 }
 
 // TokenedResponse defines model for TokenedResponse.
@@ -8876,114 +8395,6 @@ type TradingDemoAdminApiUnifiedOrderRequestStopLossType string
 //
 // Example: buy
 type TradingDemoAdminApiUnifiedOrderRequestTransaction string
-
-// TradingDemoApiPosition Individual position details
-type TradingDemoApiPosition struct {
-	// CID Customer ID associated with the position
-	CID *int `json:"CID,omitempty"`
-
-	// Amount USD amount allocated to the position. This amount includes both the initial investment, and additional margin allocated to the position as collateral
-	Amount *float32 `json:"amount,omitempty"`
-
-	// InitialAmountInDollars Initial investment USD amount in the position
-	InitialAmountInDollars *float32 `json:"initialAmountInDollars,omitempty"`
-
-	// InitialUnits Initial invested units in the position
-	InitialUnits *float32 `json:"initialUnits,omitempty"`
-
-	// InstrumentID Identifier of the traded instrument
-	InstrumentID *int `json:"instrumentID,omitempty"`
-
-	// IsBuy Position direction: true for long (buy) positions, false for short (sell) positions
-	IsBuy *bool `json:"isBuy,omitempty"`
-
-	// IsDetached Indication if the position was originally opened inside a mirror and detached from it
-	IsDetached *bool `json:"isDetached,omitempty"`
-
-	// IsDiscounted Obsolete
-	IsDiscounted *bool `json:"isDiscounted,omitempty"`
-
-	// IsNoStopLoss Indication if StopLoss is enabled for the position. false = enabled, true = disabled
-	IsNoStopLoss *bool `json:"isNoStopLoss,omitempty"`
-
-	// IsNoTakeProfit Indication if TakeProfit is enabled for the position. false = enabled, true = disabled
-	IsNoTakeProfit *bool `json:"isNoTakeProfit,omitempty"`
-
-	// IsPartiallyAltered Indication whether this position was partially closed
-	IsPartiallyAltered *bool `json:"isPartiallyAltered,omitempty"`
-
-	// IsSettled Obsolete
-	IsSettled *bool `json:"isSettled,omitempty"`
-
-	// IsTslEnabled Indication if TrailingStopLoss feature is active on this position
-	IsTslEnabled *bool `json:"isTslEnabled,omitempty"`
-
-	// Leverage Leverage multiplier applied to the position
-	Leverage *float32 `json:"leverage,omitempty"`
-
-	// LotCount Number of lots the position represents. For FutureContracts this value represents the number of contracts acquired
-	LotCount *float32 `json:"lotCount,omitempty"`
-
-	// MirrorID Mirror ID if the position is part of copy trading, 0 otherwise
-	MirrorID *int `json:"mirrorID,omitempty"`
-
-	// OpenConversionRate Conversion rate at position opening
-	OpenConversionRate *float32 `json:"openConversionRate,omitempty"`
-
-	// OpenDateTime Timestamp when the position was opened in ISO 8601 format
-	OpenDateTime *time.Time `json:"openDateTime,omitempty"`
-
-	// OpenPositionActionType Position open reason
-	OpenPositionActionType *int `json:"openPositionActionType,omitempty"`
-
-	// OpenRate Entry price of the position in the instrument's currency
-	OpenRate *float32 `json:"openRate,omitempty"`
-
-	// OrderID Original orderID the position was opened by. Need to match together with orderType
-	OrderID *int `json:"orderID,omitempty"`
-
-	// OrderType Original orderType of the order the position was opened by. Need to match together with orderID
-	OrderType *int `json:"orderType,omitempty"`
-
-	// ParentPositionID Parent position ID for mirrored positions, 0 otherwise
-	ParentPositionID *int `json:"parentPositionID,omitempty"`
-
-	// PnlVersion Pnl formula used for calculating profit and loss
-	PnlVersion *int `json:"pnlVersion,omitempty"`
-
-	// PositionID Unique identifier for the position
-	PositionID *int `json:"positionID,omitempty"`
-
-	// RedeemStatusID If the position is currently in redeem process, this value represents the current status
-	RedeemStatusID *int `json:"redeemStatusID,omitempty"`
-
-	// SettlementTypeID Position investment type. 0 - CFD, 1 - Real Asset, 2 - SWAP, 3 - Crypto MarginTrade, 4 - Future Contract
-	SettlementTypeID *int `json:"settlementTypeID,omitempty"`
-
-	// StopLossRate The stop-loss trigger price at which the position will generate a Market Order to close (after it was opened). StopLoss trigger price must be worse than current price.
-	StopLossRate *float32 `json:"stopLossRate,omitempty"`
-
-	// StopLossVersion Manual stop loss edit version. Each time StopLossRate is manually update this value is incremented
-	StopLossVersion *int `json:"stopLossVersion,omitempty"`
-
-	// TakeProfitRate The take-profit trigger price at which the position will generate a Market Order to close (after it has opened). TakeProfit trigger price must be better than the current price.
-	TakeProfitRate *float32 `json:"takeProfitRate,omitempty"`
-
-	// TotalExternalFees Total fees in USD charged on the position. Example - TicketFee. This value does not include overnight fees and dividends
-	TotalExternalFees *float32 `json:"totalExternalFees,omitempty"`
-
-	// TotalExternalTaxes Total taxes in USD charged on the position. Example - SDRT
-	TotalExternalTaxes *float32 `json:"totalExternalTaxes,omitempty"`
-
-	// TotalFees Total overnight fees and dividends charged/paid on the position in USD. Negative amount represents refund
-	TotalFees *float32 `json:"totalFees,omitempty"`
-
-	// Units Number of units in the position
-	Units *float32 `json:"units,omitempty"`
-
-	// UnitsBaseValueDollars Current units invested value in USD
-	UnitsBaseValueDollars *float32 `json:"unitsBaseValueDollars,omitempty"`
-}
 
 // TradingPortfolioDemoApiAggregatedPortfolioAccountTotals Account-level balance and equity totals.
 type TradingPortfolioDemoApiAggregatedPortfolioAccountTotals struct {
@@ -9622,6 +9033,114 @@ type TradingRealAdminApiUnifiedOrderRequestStopLossType string
 //
 // Example: buy
 type TradingRealAdminApiUnifiedOrderRequestTransaction string
+
+// TradingRealApiPosition Individual position details
+type TradingRealApiPosition struct {
+	// CID Customer ID associated with the position
+	CID *int `json:"CID,omitempty"`
+
+	// Amount USD amount allocated to the position. This amount includes both the initial investment, and additional margin allocated to the position as collateral
+	Amount *float32 `json:"amount,omitempty"`
+
+	// InitialAmountInDollars Initial investment USD amount in the position
+	InitialAmountInDollars *float32 `json:"initialAmountInDollars,omitempty"`
+
+	// InitialUnits Initial invested units in the position
+	InitialUnits *float32 `json:"initialUnits,omitempty"`
+
+	// InstrumentID Identifier of the traded instrument
+	InstrumentID *int `json:"instrumentID,omitempty"`
+
+	// IsBuy Position direction: true for long (buy) positions, false for short (sell) positions
+	IsBuy *bool `json:"isBuy,omitempty"`
+
+	// IsDetached Indication if the position was originally opened inside a mirror and detached from it
+	IsDetached *bool `json:"isDetached,omitempty"`
+
+	// IsDiscounted Obsolete
+	IsDiscounted *bool `json:"isDiscounted,omitempty"`
+
+	// IsNoStopLoss Indication if StopLoss is enabled for the position. false = enabled, true = disabled
+	IsNoStopLoss *bool `json:"isNoStopLoss,omitempty"`
+
+	// IsNoTakeProfit Indication if TakeProfit is enabled for the position. false = enabled, true = disabled
+	IsNoTakeProfit *bool `json:"isNoTakeProfit,omitempty"`
+
+	// IsPartiallyAltered Indication whether this position was partially closed
+	IsPartiallyAltered *bool `json:"isPartiallyAltered,omitempty"`
+
+	// IsSettled Obsolete
+	IsSettled *bool `json:"isSettled,omitempty"`
+
+	// IsTslEnabled Indication if TrailingStopLoss feature is active on this position
+	IsTslEnabled *bool `json:"isTslEnabled,omitempty"`
+
+	// Leverage Leverage multiplier applied to the position
+	Leverage *float32 `json:"leverage,omitempty"`
+
+	// LotCount Number of lots the position represents. For FutureContracts this value represents the number of contracts acquired
+	LotCount *float32 `json:"lotCount,omitempty"`
+
+	// MirrorID Mirror ID if the position is part of copy trading, 0 otherwise
+	MirrorID *int `json:"mirrorID,omitempty"`
+
+	// OpenConversionRate Conversion rate at position opening
+	OpenConversionRate *float32 `json:"openConversionRate,omitempty"`
+
+	// OpenDateTime Timestamp when the position was opened in ISO 8601 format
+	OpenDateTime *time.Time `json:"openDateTime,omitempty"`
+
+	// OpenPositionActionType Position open reason
+	OpenPositionActionType *int `json:"openPositionActionType,omitempty"`
+
+	// OpenRate Entry price of the position in the instrument's currency
+	OpenRate *float32 `json:"openRate,omitempty"`
+
+	// OrderID Original orderID the position was opened by. Need to match together with orderType
+	OrderID *int `json:"orderID,omitempty"`
+
+	// OrderType Original orderType of the order the position was opened by. Need to match together with orderID
+	OrderType *int `json:"orderType,omitempty"`
+
+	// ParentPositionID Parent position ID for mirrored positions, 0 otherwise
+	ParentPositionID *int `json:"parentPositionID,omitempty"`
+
+	// PnlVersion Pnl formula used for calculating profit and loss
+	PnlVersion *int `json:"pnlVersion,omitempty"`
+
+	// PositionID Unique identifier for the position
+	PositionID *int `json:"positionID,omitempty"`
+
+	// RedeemStatusID If the position is currently in redeem process, this value represents the current status
+	RedeemStatusID *int `json:"redeemStatusID,omitempty"`
+
+	// SettlementTypeID Position investment type. 0 - CFD, 1 - Real Asset, 2 - SWAP, 3 - Crypto MarginTrade, 4 - Future Contract
+	SettlementTypeID *int `json:"settlementTypeID,omitempty"`
+
+	// StopLossRate The stop-loss trigger price at which the position will generate a Market Order to close (after it was opened). StopLoss trigger price must be worse than current price.
+	StopLossRate *float32 `json:"stopLossRate,omitempty"`
+
+	// StopLossVersion Manual stop loss edit version. Each time StopLossRate is manually update this value is incremented
+	StopLossVersion *int `json:"stopLossVersion,omitempty"`
+
+	// TakeProfitRate The take-profit trigger price at which the position will generate a Market Order to close (after it has opened). TakeProfit trigger price must be better than the current price.
+	TakeProfitRate *float32 `json:"takeProfitRate,omitempty"`
+
+	// TotalExternalFees Total fees in USD charged on the position. Example - TicketFee. This value does not include overnight fees and dividends
+	TotalExternalFees *float32 `json:"totalExternalFees,omitempty"`
+
+	// TotalExternalTaxes Total taxes in USD charged on the position. Example - SDRT
+	TotalExternalTaxes *float32 `json:"totalExternalTaxes,omitempty"`
+
+	// TotalFees Total overnight fees and dividends charged/paid on the position in USD. Negative amount represents refund
+	TotalFees *float32 `json:"totalFees,omitempty"`
+
+	// Units Number of units in the position
+	Units *float32 `json:"units,omitempty"`
+
+	// UnitsBaseValueDollars Current units invested value in USD
+	UnitsBaseValueDollars *float32 `json:"unitsBaseValueDollars,omitempty"`
+}
 
 // TransferAccountRef Account identifier for a transfer participant
 type TransferAccountRef struct {
@@ -10517,7 +10036,7 @@ type InstrumentImage struct {
 // MarketDataResponse Securities search result with pagination
 type MarketDataResponse struct {
 	// Pagination Cursor-based pagination metadata
-	Pagination *PaginationSchema2 `json:"pagination,omitempty"`
+	Pagination *Pagination `json:"pagination,omitempty"`
 
 	// Results Matching instruments
 	Results *[]InstrumentSchema2 `json:"results,omitempty"`
@@ -10565,8 +10084,8 @@ type MeResponse struct {
 	Username string `json:"username"`
 }
 
-// PaginationSchema2 Cursor-based pagination metadata
-type PaginationSchema2 struct {
+// Pagination Cursor-based pagination metadata
+type Pagination struct {
 	// HasNext Whether additional results exist
 	HasNext *bool `json:"hasNext,omitempty"`
 
@@ -10754,98 +10273,8 @@ type GetCuratedListsParams struct {
 	XRequestId openapi_types.UUID `json:"x-request-id"`
 }
 
-// GetPriceCandlesParams defines parameters for GetPriceCandles.
-type GetPriceCandlesParams struct {
-	// Interval Candle interval.
-	Interval GetPriceCandlesParamsInterval `form:"interval" json:"interval"`
-
-	// From Inclusive lower bound on candle open time, ISO 8601 with a time zone. Defaults to one slice before `to`.
-	From *time.Time `form:"from,omitempty" json:"from,omitempty"`
-
-	// To Exclusive upper bound on candle open time, ISO 8601 with a time zone. Defaults to now.
-	To *time.Time `form:"to,omitempty" json:"to,omitempty"`
-
-	// Limit Candles per page. Defaults to 100, maximum 2000.
-	Limit *int32 `form:"limit,omitempty" json:"limit,omitempty"`
-
-	// Side Price side to return. Defaults to bid.
-	Side *GetPriceCandlesParamsSide `form:"side,omitempty" json:"side,omitempty"`
-
-	// Format `compact` names each column once; `results` becomes one array per candle instead of an object.
-	Format *GetPriceCandlesParamsFormat `form:"format,omitempty" json:"format,omitempty"`
-
-	// Cursor Opaque token from `pagination.nextCursor`.
-	Cursor *string `form:"cursor,omitempty" json:"cursor,omitempty"`
-
-	// XRequestId A unique request identifier.
-	XRequestId openapi_types.UUID `json:"x-request-id"`
-}
-
-// GetPriceCandlesParamsInterval defines parameters for GetPriceCandles.
-type GetPriceCandlesParamsInterval string
-
-// GetPriceCandlesParamsSide defines parameters for GetPriceCandles.
-type GetPriceCandlesParamsSide string
-
-// GetPriceCandlesParamsFormat defines parameters for GetPriceCandles.
-type GetPriceCandlesParamsFormat string
-
-// GetPriceCandleCoverageParams defines parameters for GetPriceCandleCoverage.
-type GetPriceCandleCoverageParams struct {
-	// XRequestId A unique request identifier.
-	XRequestId openapi_types.UUID `json:"x-request-id"`
-}
-
-// GetClosedPositionEventsHistoryParams defines parameters for GetClosedPositionEventsHistory.
-type GetClosedPositionEventsHistoryParams struct {
-	// Page 1-based page number to return.
-	Page *int32 `form:"page,omitempty" json:"page,omitempty"`
-
-	// PageSize Items per page. Defaults to 50, maximum 500.
-	PageSize *int32 `form:"pageSize,omitempty" json:"pageSize,omitempty"`
-
-	// XRequestId A unique request identifier.
-	XRequestId openapi_types.UUID `json:"x-request-id"`
-}
-
-// GetStockbackPaymentsParams defines parameters for GetStockbackPayments.
-type GetStockbackPaymentsParams struct {
-	// Page 1-based page number to return.
-	Page *int32 `form:"page,omitempty" json:"page,omitempty"`
-
-	// PageSize Items per page. Defaults to 50, maximum 500.
-	PageSize *int32 `form:"pageSize,omitempty" json:"pageSize,omitempty"`
-
-	// XRequestId A unique request identifier.
-	XRequestId openapi_types.UUID `json:"x-request-id"`
-}
-
-// GetStockbackPromoStatusParams defines parameters for GetStockbackPromoStatus.
-type GetStockbackPromoStatusParams struct {
-	// XRequestId A unique request identifier.
-	XRequestId openapi_types.UUID `json:"x-request-id"`
-}
-
-// ListStrategyPromptsParams defines parameters for ListStrategyPrompts.
-type ListStrategyPromptsParams struct {
-	// XRequestId A unique request identifier.
-	XRequestId openapi_types.UUID `json:"x-request-id"`
-}
-
-// GetStrategyPromptParams defines parameters for GetStrategyPrompt.
-type GetStrategyPromptParams struct {
-	// XRequestId A unique request identifier.
-	XRequestId openapi_types.UUID `json:"x-request-id"`
-}
-
 // GetImpressionsTopassetsUserByGcidParams defines parameters for GetImpressionsTopassetsUserByGcid.
 type GetImpressionsTopassetsUserByGcidParams struct {
-	// XRequestId A unique request identifier.
-	XRequestId openapi_types.UUID `json:"x-request-id"`
-}
-
-// GetKeydataByApplicationParams defines parameters for GetKeydataByApplication.
-type GetKeydataByApplicationParams struct {
 	// XRequestId A unique request identifier.
 	XRequestId openapi_types.UUID `json:"x-request-id"`
 }
@@ -12664,91 +12093,6 @@ type ClientInterface interface {
 	// Corresponds with GET /api/v1/curated-lists (the `GetCuratedLists` operationId).
 	GetCuratedLists(ctx context.Context, params *GetCuratedListsParams, reqEditors ...RequestEditorFn) (*http.Response, error)
 
-	// GetPriceCandles Get price candles for an instrument
-	//
-	// **Rate limit:** 120 requests per 60 seconds. This is a **shared quota** — the same budget is consumed by a group of related endpoints, so calling any of them reduces what is left for the others (you cannot call each at the full rate independently). Endpoints sharing this quota:
-	// - `GET /api/v1/data/instruments/{instrumentId}/candles/coverage`
-	//
-	// ---
-	//
-	// Full-history OHLC candles for one instrument and interval, from a public view built and kept current by a DataPlatform job. Not user-scoped: identical for every caller for the same instrument and parameters. A range without `from` returns the most recent slice; a slice covers at most 10,080 periods of the interval (7 days of 1m, up to all history for 1d/1w), and a longer range is paged with the keyset `cursor` in `pagination.nextCursor`. An instrument with no data for the interval, or one etoro shows internally only, returns 200 with an empty `results` array, not 404. Call the coverage endpoint first to find a range that has data.
-	//
-	// Corresponds with GET /api/v1/data/instruments/{instrumentId}/candles (the `GetPriceCandles` operationId).
-	GetPriceCandles(ctx context.Context, instrumentId int32, params *GetPriceCandlesParams, reqEditors ...RequestEditorFn) (*http.Response, error)
-
-	// GetPriceCandleCoverage Get where price candles exist for an instrument
-	//
-	// **Rate limit:** 120 requests per 60 seconds. This is a **shared quota** — the same budget is consumed by a group of related endpoints, so calling any of them reduces what is left for the others (you cannot call each at the full rate independently). Endpoints sharing this quota:
-	// - `GET /api/v1/data/instruments/{instrumentId}/candles`
-	//
-	// ---
-	//
-	// Returns, per interval, the oldest and newest candle, how many exist, and when the daily load last refreshed them. Call it before requesting candles to pick an interval and a range that has data: history can span more than 15 years, and ranges outside it return empty pages. Not user-scoped. An instrument with no data, or one etoro shows internally only, returns an empty `intervals` list, not a 404.
-	//
-	// Corresponds with GET /api/v1/data/instruments/{instrumentId}/candles/coverage (the `GetPriceCandleCoverage` operationId).
-	GetPriceCandleCoverage(ctx context.Context, instrumentId int32, params *GetPriceCandleCoverageParams, reqEditors ...RequestEditorFn) (*http.Response, error)
-
-	// GetClosedPositionEventsHistory Get the caller's closed position event history counts
-	//
-	// **Rate limit:** 60 requests per 60 seconds. This is the **default shared quota** — it is shared with every other endpoint that has no dedicated limit, so requests across those endpoints all draw from the same budget.
-	//
-	// ---
-	//
-	// Returns the calling customer's historical count of closed position events, broken down by close year and asset type, one entry per (closeYear, assetType) combination sorted ascending by year then asset type. This is user-scoped: the caller is identified by their own gateway-issued GCID, not a path or query parameter, so it always answers for 'me'. Results are returned under `results` with a `pagination` block; a customer with no closed-position history returns 200 with an empty `results` array, not 404 - there is no distinguishable 'not found' state for this endpoint.
-	//
-	// Corresponds with GET /api/v1/data/positions/closed-events/history (the `GetClosedPositionEventsHistory` operationId).
-	GetClosedPositionEventsHistory(ctx context.Context, params *GetClosedPositionEventsHistoryParams, reqEditors ...RequestEditorFn) (*http.Response, error)
-
-	// GetStockbackPayments Get Stockback Payments
-	//
-	// **Rate limit:** 60 requests per 60 seconds. This is the **default shared quota** — it is shared with every other endpoint that has no dedicated limit, so requests across those endpoints all draw from the same budget.
-	//
-	// ---
-	//
-	// Retrieves information about the rewards given to the calling user as part of the 4% Card Promo stock-back promotion. The data is returned as a list of individual reward events, each with the date the reward was given, the stock name, and the amount in USD.
-	//
-	// Rewards fall into two types:
-	// - **Stock reward (airdrop)** — stock deposited directly into the user's account
-	// - **Cash reward** — paid when the user is unable to receive a stock airdrop, or in case the user is a Popular Investor (PI)
-	//
-	// This is user-scoped: the caller is identified by their own gateway-issued GCID, not a path or query parameter, so it always answers for 'me'. Results are returned under `results` with a `pagination` block; a customer with no payments returns 200 with an empty `results` array, not 404.
-	//
-	// Corresponds with GET /api/v1/data/stockback/payments (the `GetStockbackPayments` operationId).
-	GetStockbackPayments(ctx context.Context, params *GetStockbackPaymentsParams, reqEditors ...RequestEditorFn) (*http.Response, error)
-
-	// GetStockbackPromoStatus Get the caller's StockBack/Cashback promo status
-	//
-	// **Rate limit:** 60 requests per 60 seconds. This is the **default shared quota** — it is shared with every other endpoint that has no dedicated limit, so requests across those endpoints all draw from the same budget.
-	//
-	// ---
-	//
-	// Returns the calling customer's current StockBack/Cashback promo enrollment and lifetime USD reward figures - opted-in status, selected stock, professional-investor status, reward channel, club tier, country, this month's expected reward, and lifetime StockBack/Cashback/total USD earned. This is user-scoped: the caller is identified by their own gateway-issued GCID, not a path or query parameter, so it always answers for 'me'. A customer who is not (or not yet) enrolled in the promo still returns 200, with every value field null, rather than 404 - a 404 means no row exists for this GCID at all, which is a data-completeness gap, not simply 'not enrolled'.
-	//
-	// Corresponds with GET /api/v1/data/stockback/promo-status (the `GetStockbackPromoStatus` operationId).
-	GetStockbackPromoStatus(ctx context.Context, params *GetStockbackPromoStatusParams, reqEditors ...RequestEditorFn) (*http.Response, error)
-
-	// ListStrategyPrompts List published strategy prompts
-	//
-	// **Rate limit:** 60 requests per 60 seconds. This is the **default shared quota** — it is shared with every other endpoint that has no dedicated limit, so requests across those endpoints all draw from the same budget.
-	//
-	// ---
-	//
-	// Returns every strategy prompt approved for publication, as an integer id and a one-line description, ordered by id. Call this first, then fetch one id to get the XML prompt another AI should run. Draft and in-review strategies are omitted. An empty results array means nothing is published yet, not an error. These are hypothetical research templates, not live trading instructions or investment advice. Not user-scoped: the same catalog for every caller.
-	//
-	// Corresponds with GET /api/v1/data/strategy-prompts (the `ListStrategyPrompts` operationId).
-	ListStrategyPrompts(ctx context.Context, params *ListStrategyPromptsParams, reqEditors ...RequestEditorFn) (*http.Response, error)
-
-	// GetStrategyPrompt Get one published strategy prompt
-	//
-	// **Rate limit:** 60 requests per 60 seconds. This is the **default shared quota** — it is shared with every other endpoint that has no dedicated limit, so requests across those endpoints all draw from the same budget.
-	//
-	// ---
-	//
-	// Returns the XML research prompt for one published strategy, for another AI to run as a hypothetical backtest template. It is not a live trading instruction and not investment advice. Take the id from the catalog. An unknown id, or a strategy that is not published, returns 404. Not user-scoped.
-	//
-	// Corresponds with GET /api/v1/data/strategy-prompts/{id} (the `GetStrategyPrompt` operationId).
-	GetStrategyPrompt(ctx context.Context, id int32, params *GetStrategyPromptParams, reqEditors ...RequestEditorFn) (*http.Response, error)
-
 	// GetImpressionsTopassetsUserByGcid Get top assets for a user
 	//
 	// **Rate limit:** 60 requests per 60 seconds. This is the **default shared quota** — it is shared with every other endpoint that has no dedicated limit, so requests across those endpoints all draw from the same budget.
@@ -12759,17 +12103,6 @@ type ClientInterface interface {
 	//
 	// Corresponds with GET /api/v1/impressions/topassets/user/{gcid} (the `GetImpressionsTopassetsUserByGcid` operationId).
 	GetImpressionsTopassetsUserByGcid(ctx context.Context, gcid int32, params *GetImpressionsTopassetsUserByGcidParams, reqEditors ...RequestEditorFn) (*http.Response, error)
-
-	// GetKeydataByApplication Get application key data
-	//
-	// **Rate limit:** 60 requests per 60 seconds. This is the **default shared quota** — it is shared with every other endpoint that has no dedicated limit, so requests across those endpoints all draw from the same budget.
-	//
-	// ---
-	//
-	// Returns the key/value data configured for the given application.
-	//
-	// Corresponds with GET /api/v1/keydata/{application} (the `GetKeydataByApplication` operationId).
-	GetKeydataByApplication(ctx context.Context, application string, params *GetKeydataByApplicationParams, reqEditors ...RequestEditorFn) (*http.Response, error)
 
 	// GetMarketDataExchanges List supported exchanges
 	//
@@ -13416,6 +12749,8 @@ type ClientInterface interface {
 	// - `POST /api/v2/trading/execution/demo/orders`
 	// - `POST /api/v3/trading/execution/demo/orders`
 	//
+	// **Higher limits for etoro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the etoro Club of the user the request is made for.
+	//
 	// ---
 	//
 	// This endpoint allows traders to close an entire position or a portion of it at the current market rate. If `UnitsToDeduct` is provided, only the specified portion will be closed. If `UnitsToDeduct` is omitted or set to null, the full position will be closed. A 200 response means the close order was submitted, not that the position was closed. Confirm the outcome with GET /api/v1/trading/info/demo/close-orders/{orderId}, using the orderID returned under orderForClose.
@@ -13438,6 +12773,8 @@ type ClientInterface interface {
 	// - `POST /api/v1/trading/execution/demo/market-open-orders/by-units`
 	// - `POST /api/v2/trading/execution/demo/orders`
 	// - `POST /api/v3/trading/execution/demo/orders`
+	//
+	// **Higher limits for etoro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the etoro Club of the user the request is made for.
 	//
 	// ---
 	//
@@ -13462,6 +12799,8 @@ type ClientInterface interface {
 	// - `POST /api/v2/trading/execution/demo/orders`
 	// - `POST /api/v3/trading/execution/demo/orders`
 	//
+	// **Higher limits for etoro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the etoro Club of the user the request is made for.
+	//
 	// ---
 	//
 	// This endpoint allows traders to cancel a previously placed market order for close before execution. If the order has already been processed, cancellation will not be possible. A 200 response confirms the cancellation request was received, not that the order was cancelled. Confirm with GET /api/v1/trading/info/demo/close-orders/{orderId}, using the orderId of the close order you tried to cancel. If the DELETE response is lost (timeout or network error), do not resend the cancel - poll that GET endpoint with the same orderId. Units reported as executed in its positions[] array were closed before the cancel took effect; the remainder was not closed. No executed entries in positions[] means nothing was closed. Poll until statusID is terminal: 7 (CANCELED) = cancelled with nothing executed, 9 (CANCELED_PARTIALLY_FILLED) = cancelled after a partial fill (executed units in positions[]), 3 (FILLED) = fully executed before the cancel; 1, 2, 5, 6 and 11 are still pending.
@@ -13482,6 +12821,8 @@ type ClientInterface interface {
 	// - `POST /api/v1/trading/execution/market-open-orders/by-units`
 	// - `POST /api/v2/trading/execution/orders`
 	// - `POST /api/v3/trading/execution/orders`
+	//
+	// **Higher limits for etoro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the etoro Club of the user the request is made for.
 	//
 	// ---
 	//
@@ -13506,6 +12847,8 @@ type ClientInterface interface {
 	// - `POST /api/v2/trading/execution/orders`
 	// - `POST /api/v3/trading/execution/orders`
 	//
+	// **Higher limits for etoro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the etoro Club of the user the request is made for.
+	//
 	// ---
 	//
 	// This endpoint allows traders to close an entire position or a portion of it at the current market rate. If `UnitsToDeduct` is provided, only the specified portion will be closed. If `UnitsToDeduct` is omitted or set to null, the full position will be closed. A 200 response means the close order was submitted, not that the position was closed. Confirm the outcome with GET /api/v1/trading/info/real/close-orders/{orderId}, using the orderID returned under orderForClose.
@@ -13528,6 +12871,8 @@ type ClientInterface interface {
 	// - `POST /api/v1/trading/execution/market-open-orders/by-units`
 	// - `POST /api/v2/trading/execution/orders`
 	// - `POST /api/v3/trading/execution/orders`
+	//
+	// **Higher limits for etoro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the etoro Club of the user the request is made for.
 	//
 	// ---
 	//
@@ -14689,6 +14034,8 @@ type ClientInterface interface {
 	// - `POST /api/v1/trading/execution/demo/market-open-orders/by-units`
 	// - `POST /api/v3/trading/execution/demo/orders`
 	//
+	// **Higher limits for etoro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the etoro Club of the user the request is made for.
+	//
 	// ---
 	//
 	// This endpoint allows traders to place an order. Leverage, stop-loss, and take-profit settings can be applied. Order size must use exactly one of amount, units, or contracts. For open orders the instrument must be identified by exactly one of symbol or instrumentId - providing both is rejected. A stopLossRate is required when leverage is greater than 1, when transaction is sellShort, when settlementType is realFutures, or when stopLossType is trailing. Only the buy and sellShort transactions are currently supported. A unique X-Request-Id header (GUID) is required for idempotency. Currently only orders to open a position are supported. On this v2 create path, settlementType remains optional (stricter settlementType rules apply only on v3). A 200 response means the order was accepted for processing, not that it was executed. Confirm the outcome with GET /api/v2/trading/info/demo/orders:lookup, passing the returned orderId - or referenceId, which echoes your X-Request-Id and is the only handle you have if this response is lost. In that response, status.id 3 (Filled) and 5 (PartiallyFilled) mean the order executed; 4 (Rejected) and 10 (RejectedPartiallyFilled) carry the reason in status.errorCode and status.errorMessage; 1 (Received), 2 (Placed), 11 (WaitingForMarket) and 12 (PendingTriggeredRate) are still in flight and should be polled again. positionExecutions lists the positionId values the order produced.
@@ -14711,6 +14058,8 @@ type ClientInterface interface {
 	// - `POST /api/v1/trading/execution/demo/market-open-orders/by-amount`
 	// - `POST /api/v1/trading/execution/demo/market-open-orders/by-units`
 	// - `POST /api/v3/trading/execution/demo/orders`
+	//
+	// **Higher limits for etoro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the etoro Club of the user the request is made for.
 	//
 	// ---
 	//
@@ -14735,6 +14084,8 @@ type ClientInterface interface {
 	// - `POST /api/v2/trading/execution/demo/orders`
 	// - `POST /api/v3/trading/execution/demo/orders`
 	//
+	// **Higher limits for etoro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the etoro Club of the user the request is made for.
+	//
 	// ---
 	//
 	// This endpoint sends a cancellation request to cancel an order before execution. An order can be cancelled if it is waiting for the market to open, or for the trigger rate to be published (MIT orders). The cancellation request may be successful, and the order is cancelled, or unsuccessful, and the order is not cancelled. This operation is idempotent when the order is already closed or cancelled. A 200 response confirms the cancellation request was accepted, not that the order was cancelled - it may already have executed. Confirm with GET /api/v2/trading/info/demo/orders:lookup: status.id 7 (Canceled) or 9 (CanceledPartiallyFilled) means the cancellation took effect, while 6 (PendingCancel) means it is still being processed.
@@ -14755,6 +14106,8 @@ type ClientInterface interface {
 	// - `POST /api/v1/trading/execution/market-open-orders/by-amount`
 	// - `POST /api/v1/trading/execution/market-open-orders/by-units`
 	// - `POST /api/v3/trading/execution/orders`
+	//
+	// **Higher limits for etoro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the etoro Club of the user the request is made for.
 	//
 	// ---
 	//
@@ -14779,6 +14132,8 @@ type ClientInterface interface {
 	// - `POST /api/v1/trading/execution/market-open-orders/by-units`
 	// - `POST /api/v3/trading/execution/orders`
 	//
+	// **Higher limits for etoro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the etoro Club of the user the request is made for.
+	//
 	// ---
 	//
 	// This endpoint allows traders to place an order. Leverage, stop-loss, and take-profit settings can be applied. Order size must use exactly one of amount, units, or contracts. For open orders the instrument must be identified by exactly one of symbol or instrumentId - providing both is rejected. A stopLossRate is required when leverage is greater than 1, when transaction is sellShort, when settlementType is realFutures, or when stopLossType is trailing. Only the buy and sellShort transactions are currently supported. A unique X-Request-Id header (GUID) is required for idempotency. Currently only orders to open a position are supported. On this v2 create path, settlementType remains optional (stricter settlementType rules apply only on v3). A 200 response means the order was accepted for processing, not that it was executed. Confirm the outcome with GET /api/v2/trading/info/orders:lookup, passing the returned orderId - or referenceId, which echoes your X-Request-Id and is the only handle you have if this response is lost. In that response, status.id 3 (Filled) and 5 (PartiallyFilled) mean the order executed; 4 (Rejected) and 10 (RejectedPartiallyFilled) carry the reason in status.errorCode and status.errorMessage; 1 (Received), 2 (Placed), 11 (WaitingForMarket) and 12 (PendingTriggeredRate) are still in flight and should be polled again. positionExecutions lists the positionId values the order produced.
@@ -14801,6 +14156,8 @@ type ClientInterface interface {
 	// - `POST /api/v1/trading/execution/market-open-orders/by-units`
 	// - `POST /api/v2/trading/execution/orders`
 	// - `POST /api/v3/trading/execution/orders`
+	//
+	// **Higher limits for etoro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the etoro Club of the user the request is made for.
 	//
 	// ---
 	//
@@ -14865,6 +14222,8 @@ type ClientInterface interface {
 	//
 	// **Rate limit:** 20 requests per 60 seconds. This is a **dedicated** limit for this endpoint — it is **not shared** with (pooled across) any other endpoint, so the full rate is available to this endpoint alone.
 	//
+	// **Higher limits for etoro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the etoro Club of the user the request is made for.
+	//
 	// ---
 	//
 	// Returns per-instrument trading configuration for the authenticated account - position limits, permitted order types, stop-loss and take-profit boundaries, and available leverage by settlement type and direction. Instruments not found are listed in notFoundInstrumentIds and notFoundSymbols. At least one of instrumentIds or symbols must be supplied; the combined length must not exceed 100 instruments. This configuration changes rarely for a given instrument and account, so call it once and reuse the result for the rest of the session instead of re-querying before every order.
@@ -14877,6 +14236,8 @@ type ClientInterface interface {
 	// GetInstrumentEligibilityDemo Check instrument trading eligibility
 	//
 	// **Rate limit:** 20 requests per 60 seconds. This is a **dedicated** limit for this endpoint — it is **not shared** with (pooled across) any other endpoint, so the full rate is available to this endpoint alone.
+	//
+	// **Higher limits for etoro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the etoro Club of the user the request is made for.
 	//
 	// ---
 	//
@@ -14917,6 +14278,8 @@ type ClientInterface interface {
 	//
 	// **Rate limit:** 20 requests per 60 seconds. This is a **dedicated** limit for this endpoint — it is **not shared** with (pooled across) any other endpoint, so the full rate is available to this endpoint alone.
 	//
+	// **Higher limits for etoro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the etoro Club of the user the request is made for.
+	//
 	// ---
 	//
 	// Returns per-instrument trading configuration for the authenticated account - position limits, permitted order types, stop-loss and take-profit boundaries, and available leverage by settlement type and direction. Instruments not found are listed in notFoundInstrumentIds and notFoundSymbols. At least one of instrumentIds or symbols must be supplied; the combined length must not exceed 100 instruments. This configuration changes rarely for a given instrument and account, so call it once and reuse the result for the rest of the session instead of re-querying before every order.
@@ -14929,6 +14292,8 @@ type ClientInterface interface {
 	// GetInstrumentEligibility Check instrument trading eligibility
 	//
 	// **Rate limit:** 20 requests per 60 seconds. This is a **dedicated** limit for this endpoint — it is **not shared** with (pooled across) any other endpoint, so the full rate is available to this endpoint alone.
+	//
+	// **Higher limits for etoro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the etoro Club of the user the request is made for.
 	//
 	// ---
 	//
@@ -15031,6 +14396,8 @@ type ClientInterface interface {
 	// - `POST /api/v1/trading/execution/demo/market-open-orders/by-units`
 	// - `POST /api/v2/trading/execution/demo/orders`
 	//
+	// **Higher limits for etoro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the etoro Club of the user the request is made for.
+	//
 	// ---
 	//
 	// This endpoint allows traders to place an order. Leverage, stop-loss, and take-profit settings can be applied. Order size must use exactly one of amount, units, or contracts. For open orders the instrument must be identified by exactly one of symbol or instrumentId - providing both is rejected. A stopLossRate is required when leverage is greater than 1, when transaction is sellShort, when settlementType is realFutures, or when stopLossType is trailing. Only the buy and sellShort transactions are currently supported. A unique X-Request-Id header (GUID) is required for idempotency. Currently only orders to open a position are supported. On this v3 create path, settlementType is mandatory for non-MIT orders and must be omitted for MIT orders. A 202 response means the order was accepted for processing, not that it was executed. Confirm the outcome with GET /api/v2/trading/info/demo/orders:lookup, passing the returned orderId - or referenceId, which echoes your X-Request-Id and is the only handle you have if this response is lost. In that response, status.id 3 (Filled) and 5 (PartiallyFilled) mean the order executed; 4 (Rejected) and 10 (RejectedPartiallyFilled) carry the reason in status.errorCode and status.errorMessage; 1 (Received), 2 (Placed), 11 (WaitingForMarket) and 12 (PendingTriggeredRate) are still in flight and should be polled again. positionExecutions lists the positionId values the order produced.
@@ -15053,6 +14420,8 @@ type ClientInterface interface {
 	// - `POST /api/v1/trading/execution/demo/market-open-orders/by-amount`
 	// - `POST /api/v1/trading/execution/demo/market-open-orders/by-units`
 	// - `POST /api/v2/trading/execution/demo/orders`
+	//
+	// **Higher limits for etoro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the etoro Club of the user the request is made for.
 	//
 	// ---
 	//
@@ -15077,6 +14446,8 @@ type ClientInterface interface {
 	// - `POST /api/v2/trading/execution/demo/orders`
 	// - `POST /api/v3/trading/execution/demo/orders`
 	//
+	// **Higher limits for etoro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the etoro Club of the user the request is made for.
+	//
 	// ---
 	//
 	// This endpoint sends a cancellation request to cancel an order before execution. An order can be cancelled if it is waiting for the market to open, or for the trigger rate to be published (MIT orders). The cancellation request may be successful, and the order is cancelled, or unsuccessful, and the order is not cancelled. This operation is idempotent when the order is already closed or cancelled. A 202 response confirms the cancellation request was accepted, not that the order was cancelled - it may already have executed. Confirm with GET /api/v2/trading/info/demo/orders:lookup: status.id 7 (Canceled) or 9 (CanceledPartiallyFilled) means the cancellation took effect, while 6 (PendingCancel) means it is still being processed.
@@ -15097,6 +14468,8 @@ type ClientInterface interface {
 	// - `POST /api/v1/trading/execution/market-open-orders/by-amount`
 	// - `POST /api/v1/trading/execution/market-open-orders/by-units`
 	// - `POST /api/v2/trading/execution/orders`
+	//
+	// **Higher limits for etoro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the etoro Club of the user the request is made for.
 	//
 	// ---
 	//
@@ -15121,6 +14494,8 @@ type ClientInterface interface {
 	// - `POST /api/v1/trading/execution/market-open-orders/by-units`
 	// - `POST /api/v2/trading/execution/orders`
 	//
+	// **Higher limits for etoro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the etoro Club of the user the request is made for.
+	//
 	// ---
 	//
 	// This endpoint allows traders to place an order. Leverage, stop-loss, and take-profit settings can be applied. Order size must use exactly one of amount, units, or contracts. For open orders the instrument must be identified by exactly one of symbol or instrumentId - providing both is rejected. A stopLossRate is required when leverage is greater than 1, when transaction is sellShort, when settlementType is realFutures, or when stopLossType is trailing. Only the buy and sellShort transactions are currently supported. A unique X-Request-Id header (GUID) is required for idempotency. Currently only orders to open a position are supported. On this v3 create path, settlementType is mandatory for non-MIT orders and must be omitted for MIT orders. A 202 response means the order was accepted for processing, not that it was executed. Confirm the outcome with GET /api/v2/trading/info/orders:lookup, passing the returned orderId - or referenceId, which echoes your X-Request-Id and is the only handle you have if this response is lost. In that response, status.id 3 (Filled) and 5 (PartiallyFilled) mean the order executed; 4 (Rejected) and 10 (RejectedPartiallyFilled) carry the reason in status.errorCode and status.errorMessage; 1 (Received), 2 (Placed), 11 (WaitingForMarket) and 12 (PendingTriggeredRate) are still in flight and should be polled again. positionExecutions lists the positionId values the order produced.
@@ -15143,6 +14518,8 @@ type ClientInterface interface {
 	// - `POST /api/v1/trading/execution/market-open-orders/by-units`
 	// - `POST /api/v2/trading/execution/orders`
 	// - `POST /api/v3/trading/execution/orders`
+	//
+	// **Higher limits for etoro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the etoro Club of the user the request is made for.
 	//
 	// ---
 	//
@@ -15389,161 +14766,6 @@ func (c *Client) GetCuratedLists(ctx context.Context, params *GetCuratedListsPar
 	return c.Client.Do(req)
 }
 
-// GetPriceCandles Get price candles for an instrument
-//
-// **Rate limit:** 120 requests per 60 seconds. This is a **shared quota** — the same budget is consumed by a group of related endpoints, so calling any of them reduces what is left for the others (you cannot call each at the full rate independently). Endpoints sharing this quota:
-// - `GET /api/v1/data/instruments/{instrumentId}/candles/coverage`
-//
-// ---
-//
-// Full-history OHLC candles for one instrument and interval, from a public view built and kept current by a DataPlatform job. Not user-scoped: identical for every caller for the same instrument and parameters. A range without `from` returns the most recent slice; a slice covers at most 10,080 periods of the interval (7 days of 1m, up to all history for 1d/1w), and a longer range is paged with the keyset `cursor` in `pagination.nextCursor`. An instrument with no data for the interval, or one etoro shows internally only, returns 200 with an empty `results` array, not 404. Call the coverage endpoint first to find a range that has data.
-//
-// Corresponds with GET /api/v1/data/instruments/{instrumentId}/candles (the `GetPriceCandles` operationId).
-func (c *Client) GetPriceCandles(ctx context.Context, instrumentId int32, params *GetPriceCandlesParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
-	req, err := NewGetPriceCandlesRequest(c.Server, instrumentId, params)
-	if err != nil {
-		return nil, err
-	}
-	req = req.WithContext(ctx)
-	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
-		return nil, err
-	}
-	return c.Client.Do(req)
-}
-
-// GetPriceCandleCoverage Get where price candles exist for an instrument
-//
-// **Rate limit:** 120 requests per 60 seconds. This is a **shared quota** — the same budget is consumed by a group of related endpoints, so calling any of them reduces what is left for the others (you cannot call each at the full rate independently). Endpoints sharing this quota:
-// - `GET /api/v1/data/instruments/{instrumentId}/candles`
-//
-// ---
-//
-// Returns, per interval, the oldest and newest candle, how many exist, and when the daily load last refreshed them. Call it before requesting candles to pick an interval and a range that has data: history can span more than 15 years, and ranges outside it return empty pages. Not user-scoped. An instrument with no data, or one etoro shows internally only, returns an empty `intervals` list, not a 404.
-//
-// Corresponds with GET /api/v1/data/instruments/{instrumentId}/candles/coverage (the `GetPriceCandleCoverage` operationId).
-func (c *Client) GetPriceCandleCoverage(ctx context.Context, instrumentId int32, params *GetPriceCandleCoverageParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
-	req, err := NewGetPriceCandleCoverageRequest(c.Server, instrumentId, params)
-	if err != nil {
-		return nil, err
-	}
-	req = req.WithContext(ctx)
-	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
-		return nil, err
-	}
-	return c.Client.Do(req)
-}
-
-// GetClosedPositionEventsHistory Get the caller's closed position event history counts
-//
-// **Rate limit:** 60 requests per 60 seconds. This is the **default shared quota** — it is shared with every other endpoint that has no dedicated limit, so requests across those endpoints all draw from the same budget.
-//
-// ---
-//
-// Returns the calling customer's historical count of closed position events, broken down by close year and asset type, one entry per (closeYear, assetType) combination sorted ascending by year then asset type. This is user-scoped: the caller is identified by their own gateway-issued GCID, not a path or query parameter, so it always answers for 'me'. Results are returned under `results` with a `pagination` block; a customer with no closed-position history returns 200 with an empty `results` array, not 404 - there is no distinguishable 'not found' state for this endpoint.
-//
-// Corresponds with GET /api/v1/data/positions/closed-events/history (the `GetClosedPositionEventsHistory` operationId).
-func (c *Client) GetClosedPositionEventsHistory(ctx context.Context, params *GetClosedPositionEventsHistoryParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
-	req, err := NewGetClosedPositionEventsHistoryRequest(c.Server, params)
-	if err != nil {
-		return nil, err
-	}
-	req = req.WithContext(ctx)
-	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
-		return nil, err
-	}
-	return c.Client.Do(req)
-}
-
-// GetStockbackPayments Get Stockback Payments
-//
-// **Rate limit:** 60 requests per 60 seconds. This is the **default shared quota** — it is shared with every other endpoint that has no dedicated limit, so requests across those endpoints all draw from the same budget.
-//
-// ---
-//
-// Retrieves information about the rewards given to the calling user as part of the 4% Card Promo stock-back promotion. The data is returned as a list of individual reward events, each with the date the reward was given, the stock name, and the amount in USD.
-//
-// Rewards fall into two types:
-// - **Stock reward (airdrop)** — stock deposited directly into the user's account
-// - **Cash reward** — paid when the user is unable to receive a stock airdrop, or in case the user is a Popular Investor (PI)
-//
-// This is user-scoped: the caller is identified by their own gateway-issued GCID, not a path or query parameter, so it always answers for 'me'. Results are returned under `results` with a `pagination` block; a customer with no payments returns 200 with an empty `results` array, not 404.
-//
-// Corresponds with GET /api/v1/data/stockback/payments (the `GetStockbackPayments` operationId).
-func (c *Client) GetStockbackPayments(ctx context.Context, params *GetStockbackPaymentsParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
-	req, err := NewGetStockbackPaymentsRequest(c.Server, params)
-	if err != nil {
-		return nil, err
-	}
-	req = req.WithContext(ctx)
-	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
-		return nil, err
-	}
-	return c.Client.Do(req)
-}
-
-// GetStockbackPromoStatus Get the caller's StockBack/Cashback promo status
-//
-// **Rate limit:** 60 requests per 60 seconds. This is the **default shared quota** — it is shared with every other endpoint that has no dedicated limit, so requests across those endpoints all draw from the same budget.
-//
-// ---
-//
-// Returns the calling customer's current StockBack/Cashback promo enrollment and lifetime USD reward figures - opted-in status, selected stock, professional-investor status, reward channel, club tier, country, this month's expected reward, and lifetime StockBack/Cashback/total USD earned. This is user-scoped: the caller is identified by their own gateway-issued GCID, not a path or query parameter, so it always answers for 'me'. A customer who is not (or not yet) enrolled in the promo still returns 200, with every value field null, rather than 404 - a 404 means no row exists for this GCID at all, which is a data-completeness gap, not simply 'not enrolled'.
-//
-// Corresponds with GET /api/v1/data/stockback/promo-status (the `GetStockbackPromoStatus` operationId).
-func (c *Client) GetStockbackPromoStatus(ctx context.Context, params *GetStockbackPromoStatusParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
-	req, err := NewGetStockbackPromoStatusRequest(c.Server, params)
-	if err != nil {
-		return nil, err
-	}
-	req = req.WithContext(ctx)
-	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
-		return nil, err
-	}
-	return c.Client.Do(req)
-}
-
-// ListStrategyPrompts List published strategy prompts
-//
-// **Rate limit:** 60 requests per 60 seconds. This is the **default shared quota** — it is shared with every other endpoint that has no dedicated limit, so requests across those endpoints all draw from the same budget.
-//
-// ---
-//
-// Returns every strategy prompt approved for publication, as an integer id and a one-line description, ordered by id. Call this first, then fetch one id to get the XML prompt another AI should run. Draft and in-review strategies are omitted. An empty results array means nothing is published yet, not an error. These are hypothetical research templates, not live trading instructions or investment advice. Not user-scoped: the same catalog for every caller.
-//
-// Corresponds with GET /api/v1/data/strategy-prompts (the `ListStrategyPrompts` operationId).
-func (c *Client) ListStrategyPrompts(ctx context.Context, params *ListStrategyPromptsParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
-	req, err := NewListStrategyPromptsRequest(c.Server, params)
-	if err != nil {
-		return nil, err
-	}
-	req = req.WithContext(ctx)
-	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
-		return nil, err
-	}
-	return c.Client.Do(req)
-}
-
-// GetStrategyPrompt Get one published strategy prompt
-//
-// **Rate limit:** 60 requests per 60 seconds. This is the **default shared quota** — it is shared with every other endpoint that has no dedicated limit, so requests across those endpoints all draw from the same budget.
-//
-// ---
-//
-// Returns the XML research prompt for one published strategy, for another AI to run as a hypothetical backtest template. It is not a live trading instruction and not investment advice. Take the id from the catalog. An unknown id, or a strategy that is not published, returns 404. Not user-scoped.
-//
-// Corresponds with GET /api/v1/data/strategy-prompts/{id} (the `GetStrategyPrompt` operationId).
-func (c *Client) GetStrategyPrompt(ctx context.Context, id int32, params *GetStrategyPromptParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
-	req, err := NewGetStrategyPromptRequest(c.Server, id, params)
-	if err != nil {
-		return nil, err
-	}
-	req = req.WithContext(ctx)
-	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
-		return nil, err
-	}
-	return c.Client.Do(req)
-}
-
 // GetImpressionsTopassetsUserByGcid Get top assets for a user
 //
 // **Rate limit:** 60 requests per 60 seconds. This is the **default shared quota** — it is shared with every other endpoint that has no dedicated limit, so requests across those endpoints all draw from the same budget.
@@ -15555,27 +14777,6 @@ func (c *Client) GetStrategyPrompt(ctx context.Context, id int32, params *GetStr
 // Corresponds with GET /api/v1/impressions/topassets/user/{gcid} (the `GetImpressionsTopassetsUserByGcid` operationId).
 func (c *Client) GetImpressionsTopassetsUserByGcid(ctx context.Context, gcid int32, params *GetImpressionsTopassetsUserByGcidParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewGetImpressionsTopassetsUserByGcidRequest(c.Server, gcid, params)
-	if err != nil {
-		return nil, err
-	}
-	req = req.WithContext(ctx)
-	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
-		return nil, err
-	}
-	return c.Client.Do(req)
-}
-
-// GetKeydataByApplication Get application key data
-//
-// **Rate limit:** 60 requests per 60 seconds. This is the **default shared quota** — it is shared with every other endpoint that has no dedicated limit, so requests across those endpoints all draw from the same budget.
-//
-// ---
-//
-// Returns the key/value data configured for the given application.
-//
-// Corresponds with GET /api/v1/keydata/{application} (the `GetKeydataByApplication` operationId).
-func (c *Client) GetKeydataByApplication(ctx context.Context, application string, params *GetKeydataByApplicationParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
-	req, err := NewGetKeydataByApplicationRequest(c.Server, application, params)
 	if err != nil {
 		return nil, err
 	}
@@ -16721,6 +15922,8 @@ func (c *Client) CreateMySubAccount(ctx context.Context, params *CreateMySubAcco
 // - `POST /api/v2/trading/execution/demo/orders`
 // - `POST /api/v3/trading/execution/demo/orders`
 //
+// **Higher limits for etoro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the etoro Club of the user the request is made for.
+//
 // ---
 //
 // This endpoint allows traders to close an entire position or a portion of it at the current market rate. If `UnitsToDeduct` is provided, only the specified portion will be closed. If `UnitsToDeduct` is omitted or set to null, the full position will be closed. A 200 response means the close order was submitted, not that the position was closed. Confirm the outcome with GET /api/v1/trading/info/demo/close-orders/{orderId}, using the orderID returned under orderForClose.
@@ -16753,6 +15956,8 @@ func (c *Client) CreateTradingExecutionDemoMarketCloseOrdersPositionsByPositionI
 // - `POST /api/v1/trading/execution/demo/market-open-orders/by-units`
 // - `POST /api/v2/trading/execution/demo/orders`
 // - `POST /api/v3/trading/execution/demo/orders`
+//
+// **Higher limits for etoro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the etoro Club of the user the request is made for.
 //
 // ---
 //
@@ -16787,6 +15992,8 @@ func (c *Client) CreateTradingExecutionDemoMarketCloseOrdersPositionsByPositionI
 // - `POST /api/v2/trading/execution/demo/orders`
 // - `POST /api/v3/trading/execution/demo/orders`
 //
+// **Higher limits for etoro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the etoro Club of the user the request is made for.
+//
 // ---
 //
 // This endpoint allows traders to cancel a previously placed market order for close before execution. If the order has already been processed, cancellation will not be possible. A 200 response confirms the cancellation request was received, not that the order was cancelled. Confirm with GET /api/v1/trading/info/demo/close-orders/{orderId}, using the orderId of the close order you tried to cancel. If the DELETE response is lost (timeout or network error), do not resend the cancel - poll that GET endpoint with the same orderId. Units reported as executed in its positions[] array were closed before the cancel took effect; the remainder was not closed. No executed entries in positions[] means nothing was closed. Poll until statusID is terminal: 7 (CANCELED) = cancelled with nothing executed, 9 (CANCELED_PARTIALLY_FILLED) = cancelled after a partial fill (executed units in positions[]), 3 (FILLED) = fully executed before the cancel; 1, 2, 5, 6 and 11 are still pending.
@@ -16817,6 +16024,8 @@ func (c *Client) DeleteTradingExecutionDemoMarketCloseOrdersByOrderId(ctx contex
 // - `POST /api/v1/trading/execution/market-open-orders/by-units`
 // - `POST /api/v2/trading/execution/orders`
 // - `POST /api/v3/trading/execution/orders`
+//
+// **Higher limits for etoro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the etoro Club of the user the request is made for.
 //
 // ---
 //
@@ -16851,6 +16060,8 @@ func (c *Client) CreateTradingExecutionMarketCloseOrdersPositionsByPositionIdWit
 // - `POST /api/v2/trading/execution/orders`
 // - `POST /api/v3/trading/execution/orders`
 //
+// **Higher limits for etoro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the etoro Club of the user the request is made for.
+//
 // ---
 //
 // This endpoint allows traders to close an entire position or a portion of it at the current market rate. If `UnitsToDeduct` is provided, only the specified portion will be closed. If `UnitsToDeduct` is omitted or set to null, the full position will be closed. A 200 response means the close order was submitted, not that the position was closed. Confirm the outcome with GET /api/v1/trading/info/real/close-orders/{orderId}, using the orderID returned under orderForClose.
@@ -16883,6 +16094,8 @@ func (c *Client) CreateTradingExecutionMarketCloseOrdersPositionsByPositionId(ct
 // - `POST /api/v1/trading/execution/market-open-orders/by-units`
 // - `POST /api/v2/trading/execution/orders`
 // - `POST /api/v3/trading/execution/orders`
+//
+// **Higher limits for etoro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the etoro Club of the user the request is made for.
 //
 // ---
 //
@@ -18844,6 +18057,8 @@ func (c *Client) UpdateDemoPosition(ctx context.Context, positionId int64, param
 // - `POST /api/v1/trading/execution/demo/market-open-orders/by-units`
 // - `POST /api/v3/trading/execution/demo/orders`
 //
+// **Higher limits for etoro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the etoro Club of the user the request is made for.
+//
 // ---
 //
 // This endpoint allows traders to place an order. Leverage, stop-loss, and take-profit settings can be applied. Order size must use exactly one of amount, units, or contracts. For open orders the instrument must be identified by exactly one of symbol or instrumentId - providing both is rejected. A stopLossRate is required when leverage is greater than 1, when transaction is sellShort, when settlementType is realFutures, or when stopLossType is trailing. Only the buy and sellShort transactions are currently supported. A unique X-Request-Id header (GUID) is required for idempotency. Currently only orders to open a position are supported. On this v2 create path, settlementType remains optional (stricter settlementType rules apply only on v3). A 200 response means the order was accepted for processing, not that it was executed. Confirm the outcome with GET /api/v2/trading/info/demo/orders:lookup, passing the returned orderId - or referenceId, which echoes your X-Request-Id and is the only handle you have if this response is lost. In that response, status.id 3 (Filled) and 5 (PartiallyFilled) mean the order executed; 4 (Rejected) and 10 (RejectedPartiallyFilled) carry the reason in status.errorCode and status.errorMessage; 1 (Received), 2 (Placed), 11 (WaitingForMarket) and 12 (PendingTriggeredRate) are still in flight and should be polled again. positionExecutions lists the positionId values the order produced.
@@ -18876,6 +18091,8 @@ func (c *Client) CreateTradingExecutionDemoOrdersWithBody(ctx context.Context, p
 // - `POST /api/v1/trading/execution/demo/market-open-orders/by-amount`
 // - `POST /api/v1/trading/execution/demo/market-open-orders/by-units`
 // - `POST /api/v3/trading/execution/demo/orders`
+//
+// **Higher limits for etoro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the etoro Club of the user the request is made for.
 //
 // ---
 //
@@ -18910,6 +18127,8 @@ func (c *Client) CreateTradingExecutionDemoOrders(ctx context.Context, params *C
 // - `POST /api/v2/trading/execution/demo/orders`
 // - `POST /api/v3/trading/execution/demo/orders`
 //
+// **Higher limits for etoro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the etoro Club of the user the request is made for.
+//
 // ---
 //
 // This endpoint sends a cancellation request to cancel an order before execution. An order can be cancelled if it is waiting for the market to open, or for the trigger rate to be published (MIT orders). The cancellation request may be successful, and the order is cancelled, or unsuccessful, and the order is not cancelled. This operation is idempotent when the order is already closed or cancelled. A 200 response confirms the cancellation request was accepted, not that the order was cancelled - it may already have executed. Confirm with GET /api/v2/trading/info/demo/orders:lookup: status.id 7 (Canceled) or 9 (CanceledPartiallyFilled) means the cancellation took effect, while 6 (PendingCancel) means it is still being processed.
@@ -18940,6 +18159,8 @@ func (c *Client) DeleteTradingExecutionDemoOrdersByOrderId(ctx context.Context, 
 // - `POST /api/v1/trading/execution/market-open-orders/by-amount`
 // - `POST /api/v1/trading/execution/market-open-orders/by-units`
 // - `POST /api/v3/trading/execution/orders`
+//
+// **Higher limits for etoro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the etoro Club of the user the request is made for.
 //
 // ---
 //
@@ -18974,6 +18195,8 @@ func (c *Client) CreateTradingExecutionOrdersWithBody(ctx context.Context, param
 // - `POST /api/v1/trading/execution/market-open-orders/by-units`
 // - `POST /api/v3/trading/execution/orders`
 //
+// **Higher limits for etoro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the etoro Club of the user the request is made for.
+//
 // ---
 //
 // This endpoint allows traders to place an order. Leverage, stop-loss, and take-profit settings can be applied. Order size must use exactly one of amount, units, or contracts. For open orders the instrument must be identified by exactly one of symbol or instrumentId - providing both is rejected. A stopLossRate is required when leverage is greater than 1, when transaction is sellShort, when settlementType is realFutures, or when stopLossType is trailing. Only the buy and sellShort transactions are currently supported. A unique X-Request-Id header (GUID) is required for idempotency. Currently only orders to open a position are supported. On this v2 create path, settlementType remains optional (stricter settlementType rules apply only on v3). A 200 response means the order was accepted for processing, not that it was executed. Confirm the outcome with GET /api/v2/trading/info/orders:lookup, passing the returned orderId - or referenceId, which echoes your X-Request-Id and is the only handle you have if this response is lost. In that response, status.id 3 (Filled) and 5 (PartiallyFilled) mean the order executed; 4 (Rejected) and 10 (RejectedPartiallyFilled) carry the reason in status.errorCode and status.errorMessage; 1 (Received), 2 (Placed), 11 (WaitingForMarket) and 12 (PendingTriggeredRate) are still in flight and should be polled again. positionExecutions lists the positionId values the order produced.
@@ -19006,6 +18229,8 @@ func (c *Client) CreateTradingExecutionOrders(ctx context.Context, params *Creat
 // - `POST /api/v1/trading/execution/market-open-orders/by-units`
 // - `POST /api/v2/trading/execution/orders`
 // - `POST /api/v3/trading/execution/orders`
+//
+// **Higher limits for etoro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the etoro Club of the user the request is made for.
 //
 // ---
 //
@@ -19120,6 +18345,8 @@ func (c *Client) GetCostDemo(ctx context.Context, params *GetCostDemoParams, bod
 //
 // **Rate limit:** 20 requests per 60 seconds. This is a **dedicated** limit for this endpoint — it is **not shared** with (pooled across) any other endpoint, so the full rate is available to this endpoint alone.
 //
+// **Higher limits for etoro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the etoro Club of the user the request is made for.
+//
 // ---
 //
 // Returns per-instrument trading configuration for the authenticated account - position limits, permitted order types, stop-loss and take-profit boundaries, and available leverage by settlement type and direction. Instruments not found are listed in notFoundInstrumentIds and notFoundSymbols. At least one of instrumentIds or symbols must be supplied; the combined length must not exceed 100 instruments. This configuration changes rarely for a given instrument and account, so call it once and reuse the result for the rest of the session instead of re-querying before every order.
@@ -19142,6 +18369,8 @@ func (c *Client) GetInstrumentEligibilityDemoWithBody(ctx context.Context, param
 // GetInstrumentEligibilityDemo Check instrument trading eligibility
 //
 // **Rate limit:** 20 requests per 60 seconds. This is a **dedicated** limit for this endpoint — it is **not shared** with (pooled across) any other endpoint, so the full rate is available to this endpoint alone.
+//
+// **Higher limits for etoro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the etoro Club of the user the request is made for.
 //
 // ---
 //
@@ -19212,6 +18441,8 @@ func (c *Client) GetTradingInfoDemoOrdersLookup(ctx context.Context, params *Get
 //
 // **Rate limit:** 20 requests per 60 seconds. This is a **dedicated** limit for this endpoint — it is **not shared** with (pooled across) any other endpoint, so the full rate is available to this endpoint alone.
 //
+// **Higher limits for etoro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the etoro Club of the user the request is made for.
+//
 // ---
 //
 // Returns per-instrument trading configuration for the authenticated account - position limits, permitted order types, stop-loss and take-profit boundaries, and available leverage by settlement type and direction. Instruments not found are listed in notFoundInstrumentIds and notFoundSymbols. At least one of instrumentIds or symbols must be supplied; the combined length must not exceed 100 instruments. This configuration changes rarely for a given instrument and account, so call it once and reuse the result for the rest of the session instead of re-querying before every order.
@@ -19234,6 +18465,8 @@ func (c *Client) GetInstrumentEligibilityWithBody(ctx context.Context, params *G
 // GetInstrumentEligibility Check instrument trading eligibility
 //
 // **Rate limit:** 20 requests per 60 seconds. This is a **dedicated** limit for this endpoint — it is **not shared** with (pooled across) any other endpoint, so the full rate is available to this endpoint alone.
+//
+// **Higher limits for etoro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the etoro Club of the user the request is made for.
 //
 // ---
 //
@@ -19406,6 +18639,8 @@ func (c *Client) GetWatchlistsV2(ctx context.Context, params *GetWatchlistsV2Par
 // - `POST /api/v1/trading/execution/demo/market-open-orders/by-units`
 // - `POST /api/v2/trading/execution/demo/orders`
 //
+// **Higher limits for etoro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the etoro Club of the user the request is made for.
+//
 // ---
 //
 // This endpoint allows traders to place an order. Leverage, stop-loss, and take-profit settings can be applied. Order size must use exactly one of amount, units, or contracts. For open orders the instrument must be identified by exactly one of symbol or instrumentId - providing both is rejected. A stopLossRate is required when leverage is greater than 1, when transaction is sellShort, when settlementType is realFutures, or when stopLossType is trailing. Only the buy and sellShort transactions are currently supported. A unique X-Request-Id header (GUID) is required for idempotency. Currently only orders to open a position are supported. On this v3 create path, settlementType is mandatory for non-MIT orders and must be omitted for MIT orders. A 202 response means the order was accepted for processing, not that it was executed. Confirm the outcome with GET /api/v2/trading/info/demo/orders:lookup, passing the returned orderId - or referenceId, which echoes your X-Request-Id and is the only handle you have if this response is lost. In that response, status.id 3 (Filled) and 5 (PartiallyFilled) mean the order executed; 4 (Rejected) and 10 (RejectedPartiallyFilled) carry the reason in status.errorCode and status.errorMessage; 1 (Received), 2 (Placed), 11 (WaitingForMarket) and 12 (PendingTriggeredRate) are still in flight and should be polled again. positionExecutions lists the positionId values the order produced.
@@ -19438,6 +18673,8 @@ func (c *Client) CreateTradingExecutionDemoOrdersV3WithBody(ctx context.Context,
 // - `POST /api/v1/trading/execution/demo/market-open-orders/by-amount`
 // - `POST /api/v1/trading/execution/demo/market-open-orders/by-units`
 // - `POST /api/v2/trading/execution/demo/orders`
+//
+// **Higher limits for etoro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the etoro Club of the user the request is made for.
 //
 // ---
 //
@@ -19472,6 +18709,8 @@ func (c *Client) CreateTradingExecutionDemoOrdersV3(ctx context.Context, params 
 // - `POST /api/v2/trading/execution/demo/orders`
 // - `POST /api/v3/trading/execution/demo/orders`
 //
+// **Higher limits for etoro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the etoro Club of the user the request is made for.
+//
 // ---
 //
 // This endpoint sends a cancellation request to cancel an order before execution. An order can be cancelled if it is waiting for the market to open, or for the trigger rate to be published (MIT orders). The cancellation request may be successful, and the order is cancelled, or unsuccessful, and the order is not cancelled. This operation is idempotent when the order is already closed or cancelled. A 202 response confirms the cancellation request was accepted, not that the order was cancelled - it may already have executed. Confirm with GET /api/v2/trading/info/demo/orders:lookup: status.id 7 (Canceled) or 9 (CanceledPartiallyFilled) means the cancellation took effect, while 6 (PendingCancel) means it is still being processed.
@@ -19502,6 +18741,8 @@ func (c *Client) DeleteTradingExecutionDemoOrdersByOrderIdV3(ctx context.Context
 // - `POST /api/v1/trading/execution/market-open-orders/by-amount`
 // - `POST /api/v1/trading/execution/market-open-orders/by-units`
 // - `POST /api/v2/trading/execution/orders`
+//
+// **Higher limits for etoro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the etoro Club of the user the request is made for.
 //
 // ---
 //
@@ -19536,6 +18777,8 @@ func (c *Client) CreateTradingExecutionOrdersV3WithBody(ctx context.Context, par
 // - `POST /api/v1/trading/execution/market-open-orders/by-units`
 // - `POST /api/v2/trading/execution/orders`
 //
+// **Higher limits for etoro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the etoro Club of the user the request is made for.
+//
 // ---
 //
 // This endpoint allows traders to place an order. Leverage, stop-loss, and take-profit settings can be applied. Order size must use exactly one of amount, units, or contracts. For open orders the instrument must be identified by exactly one of symbol or instrumentId - providing both is rejected. A stopLossRate is required when leverage is greater than 1, when transaction is sellShort, when settlementType is realFutures, or when stopLossType is trailing. Only the buy and sellShort transactions are currently supported. A unique X-Request-Id header (GUID) is required for idempotency. Currently only orders to open a position are supported. On this v3 create path, settlementType is mandatory for non-MIT orders and must be omitted for MIT orders. A 202 response means the order was accepted for processing, not that it was executed. Confirm the outcome with GET /api/v2/trading/info/orders:lookup, passing the returned orderId - or referenceId, which echoes your X-Request-Id and is the only handle you have if this response is lost. In that response, status.id 3 (Filled) and 5 (PartiallyFilled) mean the order executed; 4 (Rejected) and 10 (RejectedPartiallyFilled) carry the reason in status.errorCode and status.errorMessage; 1 (Received), 2 (Placed), 11 (WaitingForMarket) and 12 (PendingTriggeredRate) are still in flight and should be polled again. positionExecutions lists the positionId values the order produced.
@@ -19568,6 +18811,8 @@ func (c *Client) CreateTradingExecutionOrdersV3(ctx context.Context, params *Cre
 // - `POST /api/v1/trading/execution/market-open-orders/by-units`
 // - `POST /api/v2/trading/execution/orders`
 // - `POST /api/v3/trading/execution/orders`
+//
+// **Higher limits for etoro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the etoro Club of the user the request is made for.
 //
 // ---
 //
@@ -20491,480 +19736,6 @@ func NewGetCuratedListsRequest(server string, params *GetCuratedListsParams) (*h
 	return req, nil
 }
 
-// NewGetPriceCandlesRequest constructs an http.Request for the GetPriceCandles method
-func NewGetPriceCandlesRequest(server string, instrumentId int32, params *GetPriceCandlesParams) (*http.Request, error) {
-	var err error
-
-	var pathParam0 string
-
-	pathParam0, err = runtime.StyleParamWithOptions("simple", false, "instrumentId", instrumentId, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationPath, Type: "integer", Format: "int32"})
-	if err != nil {
-		return nil, err
-	}
-
-	serverURL, err := url.Parse(server)
-	if err != nil {
-		return nil, err
-	}
-
-	operationPath := fmt.Sprintf("/api/v1/data/instruments/%s/candles", pathParam0)
-	if operationPath[0] == '/' {
-		operationPath = "." + operationPath
-	}
-
-	queryURL, err := serverURL.Parse(operationPath)
-	if err != nil {
-		return nil, err
-	}
-
-	if params != nil {
-		// queryValues collects non-styled parameters (passthrough, JSON)
-		// that are safe to round-trip through url.Values.Encode().
-		queryValues := queryURL.Query()
-		// rawQueryFragments collects pre-encoded query fragments from
-		// styled parameters, preserving literal commas as delimiters
-		// per the OpenAPI spec (e.g. "color=blue,black,brown").
-		var rawQueryFragments []string
-
-		if queryFrag, err := runtime.StyleParamWithOptions("form", true, "interval", params.Interval, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "string", Format: ""}); err != nil {
-			return nil, err
-		} else {
-			for _, qp := range strings.Split(queryFrag, "&") {
-				rawQueryFragments = append(rawQueryFragments, qp)
-			}
-		}
-
-		if params.From != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "from", *params.From, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "string", Format: "date-time"}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.To != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "to", *params.To, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "string", Format: "date-time"}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.Limit != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "limit", *params.Limit, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "integer", Format: "int32"}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.Side != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "side", *params.Side, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "string", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.Format != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "format", *params.Format, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "string", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.Cursor != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "cursor", *params.Cursor, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "string", Format: ""}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if encoded := queryValues.Encode(); encoded != "" {
-			rawQueryFragments = append(rawQueryFragments, encoded)
-		}
-		queryURL.RawQuery = strings.Join(rawQueryFragments, "&")
-	}
-
-	req, err := http.NewRequest(http.MethodGet, queryURL.String(), nil)
-	if err != nil {
-		return nil, err
-	}
-
-	if params != nil {
-
-		var headerParam0 string
-
-		headerParam0, err = runtime.StyleParamWithOptions("simple", false, "x-request-id", params.XRequestId, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationHeader, Type: "string", Format: "uuid"})
-		if err != nil {
-			return nil, err
-		}
-
-		req.Header.Set("x-request-id", headerParam0)
-
-	}
-
-	return req, nil
-}
-
-// NewGetPriceCandleCoverageRequest constructs an http.Request for the GetPriceCandleCoverage method
-func NewGetPriceCandleCoverageRequest(server string, instrumentId int32, params *GetPriceCandleCoverageParams) (*http.Request, error) {
-	var err error
-
-	var pathParam0 string
-
-	pathParam0, err = runtime.StyleParamWithOptions("simple", false, "instrumentId", instrumentId, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationPath, Type: "integer", Format: "int32"})
-	if err != nil {
-		return nil, err
-	}
-
-	serverURL, err := url.Parse(server)
-	if err != nil {
-		return nil, err
-	}
-
-	operationPath := fmt.Sprintf("/api/v1/data/instruments/%s/candles/coverage", pathParam0)
-	if operationPath[0] == '/' {
-		operationPath = "." + operationPath
-	}
-
-	queryURL, err := serverURL.Parse(operationPath)
-	if err != nil {
-		return nil, err
-	}
-
-	req, err := http.NewRequest(http.MethodGet, queryURL.String(), nil)
-	if err != nil {
-		return nil, err
-	}
-
-	if params != nil {
-
-		var headerParam0 string
-
-		headerParam0, err = runtime.StyleParamWithOptions("simple", false, "x-request-id", params.XRequestId, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationHeader, Type: "string", Format: "uuid"})
-		if err != nil {
-			return nil, err
-		}
-
-		req.Header.Set("x-request-id", headerParam0)
-
-	}
-
-	return req, nil
-}
-
-// NewGetClosedPositionEventsHistoryRequest constructs an http.Request for the GetClosedPositionEventsHistory method
-func NewGetClosedPositionEventsHistoryRequest(server string, params *GetClosedPositionEventsHistoryParams) (*http.Request, error) {
-	var err error
-
-	serverURL, err := url.Parse(server)
-	if err != nil {
-		return nil, err
-	}
-
-	operationPath := fmt.Sprintf("/api/v1/data/positions/closed-events/history")
-	if operationPath[0] == '/' {
-		operationPath = "." + operationPath
-	}
-
-	queryURL, err := serverURL.Parse(operationPath)
-	if err != nil {
-		return nil, err
-	}
-
-	if params != nil {
-		// queryValues collects non-styled parameters (passthrough, JSON)
-		// that are safe to round-trip through url.Values.Encode().
-		queryValues := queryURL.Query()
-		// rawQueryFragments collects pre-encoded query fragments from
-		// styled parameters, preserving literal commas as delimiters
-		// per the OpenAPI spec (e.g. "color=blue,black,brown").
-		var rawQueryFragments []string
-
-		if params.Page != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "page", *params.Page, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "integer", Format: "int32"}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.PageSize != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "pageSize", *params.PageSize, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "integer", Format: "int32"}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if encoded := queryValues.Encode(); encoded != "" {
-			rawQueryFragments = append(rawQueryFragments, encoded)
-		}
-		queryURL.RawQuery = strings.Join(rawQueryFragments, "&")
-	}
-
-	req, err := http.NewRequest(http.MethodGet, queryURL.String(), nil)
-	if err != nil {
-		return nil, err
-	}
-
-	if params != nil {
-
-		var headerParam0 string
-
-		headerParam0, err = runtime.StyleParamWithOptions("simple", false, "x-request-id", params.XRequestId, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationHeader, Type: "string", Format: "uuid"})
-		if err != nil {
-			return nil, err
-		}
-
-		req.Header.Set("x-request-id", headerParam0)
-
-	}
-
-	return req, nil
-}
-
-// NewGetStockbackPaymentsRequest constructs an http.Request for the GetStockbackPayments method
-func NewGetStockbackPaymentsRequest(server string, params *GetStockbackPaymentsParams) (*http.Request, error) {
-	var err error
-
-	serverURL, err := url.Parse(server)
-	if err != nil {
-		return nil, err
-	}
-
-	operationPath := fmt.Sprintf("/api/v1/data/stockback/payments")
-	if operationPath[0] == '/' {
-		operationPath = "." + operationPath
-	}
-
-	queryURL, err := serverURL.Parse(operationPath)
-	if err != nil {
-		return nil, err
-	}
-
-	if params != nil {
-		// queryValues collects non-styled parameters (passthrough, JSON)
-		// that are safe to round-trip through url.Values.Encode().
-		queryValues := queryURL.Query()
-		// rawQueryFragments collects pre-encoded query fragments from
-		// styled parameters, preserving literal commas as delimiters
-		// per the OpenAPI spec (e.g. "color=blue,black,brown").
-		var rawQueryFragments []string
-
-		if params.Page != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "page", *params.Page, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "integer", Format: "int32"}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if params.PageSize != nil {
-
-			if queryFrag, err := runtime.StyleParamWithOptions("form", true, "pageSize", *params.PageSize, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationQuery, Type: "integer", Format: "int32"}); err != nil {
-				return nil, err
-			} else {
-				for _, qp := range strings.Split(queryFrag, "&") {
-					rawQueryFragments = append(rawQueryFragments, qp)
-				}
-			}
-
-		}
-
-		if encoded := queryValues.Encode(); encoded != "" {
-			rawQueryFragments = append(rawQueryFragments, encoded)
-		}
-		queryURL.RawQuery = strings.Join(rawQueryFragments, "&")
-	}
-
-	req, err := http.NewRequest(http.MethodGet, queryURL.String(), nil)
-	if err != nil {
-		return nil, err
-	}
-
-	if params != nil {
-
-		var headerParam0 string
-
-		headerParam0, err = runtime.StyleParamWithOptions("simple", false, "x-request-id", params.XRequestId, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationHeader, Type: "string", Format: "uuid"})
-		if err != nil {
-			return nil, err
-		}
-
-		req.Header.Set("x-request-id", headerParam0)
-
-	}
-
-	return req, nil
-}
-
-// NewGetStockbackPromoStatusRequest constructs an http.Request for the GetStockbackPromoStatus method
-func NewGetStockbackPromoStatusRequest(server string, params *GetStockbackPromoStatusParams) (*http.Request, error) {
-	var err error
-
-	serverURL, err := url.Parse(server)
-	if err != nil {
-		return nil, err
-	}
-
-	operationPath := fmt.Sprintf("/api/v1/data/stockback/promo-status")
-	if operationPath[0] == '/' {
-		operationPath = "." + operationPath
-	}
-
-	queryURL, err := serverURL.Parse(operationPath)
-	if err != nil {
-		return nil, err
-	}
-
-	req, err := http.NewRequest(http.MethodGet, queryURL.String(), nil)
-	if err != nil {
-		return nil, err
-	}
-
-	if params != nil {
-
-		var headerParam0 string
-
-		headerParam0, err = runtime.StyleParamWithOptions("simple", false, "x-request-id", params.XRequestId, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationHeader, Type: "string", Format: "uuid"})
-		if err != nil {
-			return nil, err
-		}
-
-		req.Header.Set("x-request-id", headerParam0)
-
-	}
-
-	return req, nil
-}
-
-// NewListStrategyPromptsRequest constructs an http.Request for the ListStrategyPrompts method
-func NewListStrategyPromptsRequest(server string, params *ListStrategyPromptsParams) (*http.Request, error) {
-	var err error
-
-	serverURL, err := url.Parse(server)
-	if err != nil {
-		return nil, err
-	}
-
-	operationPath := fmt.Sprintf("/api/v1/data/strategy-prompts")
-	if operationPath[0] == '/' {
-		operationPath = "." + operationPath
-	}
-
-	queryURL, err := serverURL.Parse(operationPath)
-	if err != nil {
-		return nil, err
-	}
-
-	req, err := http.NewRequest(http.MethodGet, queryURL.String(), nil)
-	if err != nil {
-		return nil, err
-	}
-
-	if params != nil {
-
-		var headerParam0 string
-
-		headerParam0, err = runtime.StyleParamWithOptions("simple", false, "x-request-id", params.XRequestId, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationHeader, Type: "string", Format: "uuid"})
-		if err != nil {
-			return nil, err
-		}
-
-		req.Header.Set("x-request-id", headerParam0)
-
-	}
-
-	return req, nil
-}
-
-// NewGetStrategyPromptRequest constructs an http.Request for the GetStrategyPrompt method
-func NewGetStrategyPromptRequest(server string, id int32, params *GetStrategyPromptParams) (*http.Request, error) {
-	var err error
-
-	var pathParam0 string
-
-	pathParam0, err = runtime.StyleParamWithOptions("simple", false, "id", id, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationPath, Type: "integer", Format: "int32"})
-	if err != nil {
-		return nil, err
-	}
-
-	serverURL, err := url.Parse(server)
-	if err != nil {
-		return nil, err
-	}
-
-	operationPath := fmt.Sprintf("/api/v1/data/strategy-prompts/%s", pathParam0)
-	if operationPath[0] == '/' {
-		operationPath = "." + operationPath
-	}
-
-	queryURL, err := serverURL.Parse(operationPath)
-	if err != nil {
-		return nil, err
-	}
-
-	req, err := http.NewRequest(http.MethodGet, queryURL.String(), nil)
-	if err != nil {
-		return nil, err
-	}
-
-	if params != nil {
-
-		var headerParam0 string
-
-		headerParam0, err = runtime.StyleParamWithOptions("simple", false, "x-request-id", params.XRequestId, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationHeader, Type: "string", Format: "uuid"})
-		if err != nil {
-			return nil, err
-		}
-
-		req.Header.Set("x-request-id", headerParam0)
-
-	}
-
-	return req, nil
-}
-
 // NewGetImpressionsTopassetsUserByGcidRequest constructs an http.Request for the GetImpressionsTopassetsUserByGcid method
 func NewGetImpressionsTopassetsUserByGcidRequest(server string, gcid int32, params *GetImpressionsTopassetsUserByGcidParams) (*http.Request, error) {
 	var err error
@@ -20982,53 +19753,6 @@ func NewGetImpressionsTopassetsUserByGcidRequest(server string, gcid int32, para
 	}
 
 	operationPath := fmt.Sprintf("/api/v1/impressions/topassets/user/%s", pathParam0)
-	if operationPath[0] == '/' {
-		operationPath = "." + operationPath
-	}
-
-	queryURL, err := serverURL.Parse(operationPath)
-	if err != nil {
-		return nil, err
-	}
-
-	req, err := http.NewRequest(http.MethodGet, queryURL.String(), nil)
-	if err != nil {
-		return nil, err
-	}
-
-	if params != nil {
-
-		var headerParam0 string
-
-		headerParam0, err = runtime.StyleParamWithOptions("simple", false, "x-request-id", params.XRequestId, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationHeader, Type: "string", Format: "uuid"})
-		if err != nil {
-			return nil, err
-		}
-
-		req.Header.Set("x-request-id", headerParam0)
-
-	}
-
-	return req, nil
-}
-
-// NewGetKeydataByApplicationRequest constructs an http.Request for the GetKeydataByApplication method
-func NewGetKeydataByApplicationRequest(server string, application string, params *GetKeydataByApplicationParams) (*http.Request, error) {
-	var err error
-
-	var pathParam0 string
-
-	pathParam0, err = runtime.StyleParamWithOptions("simple", false, "application", application, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationPath, Type: "string", Format: ""})
-	if err != nil {
-		return nil, err
-	}
-
-	serverURL, err := url.Parse(server)
-	if err != nil {
-		return nil, err
-	}
-
-	operationPath := fmt.Sprintf("/api/v1/keydata/%s", pathParam0)
 	if operationPath[0] == '/' {
 		operationPath = "." + operationPath
 	}
@@ -29561,105 +28285,6 @@ type ClientWithResponsesInterface interface {
 	// Corresponds with GET /api/v1/curated-lists (the `GetCuratedLists` operationId).
 	GetCuratedListsWithResponse(ctx context.Context, params *GetCuratedListsParams, reqEditors ...RequestEditorFn) (*GetCuratedListsResponse, error)
 
-	// GetPriceCandlesWithResponse Get price candles for an instrument
-	//
-	// **Rate limit:** 120 requests per 60 seconds. This is a **shared quota** — the same budget is consumed by a group of related endpoints, so calling any of them reduces what is left for the others (you cannot call each at the full rate independently). Endpoints sharing this quota:
-	// - `GET /api/v1/data/instruments/{instrumentId}/candles/coverage`
-	//
-	// ---
-	//
-	// Full-history OHLC candles for one instrument and interval, from a public view built and kept current by a DataPlatform job. Not user-scoped: identical for every caller for the same instrument and parameters. A range without `from` returns the most recent slice; a slice covers at most 10,080 periods of the interval (7 days of 1m, up to all history for 1d/1w), and a longer range is paged with the keyset `cursor` in `pagination.nextCursor`. An instrument with no data for the interval, or one etoro shows internally only, returns 200 with an empty `results` array, not 404. Call the coverage endpoint first to find a range that has data.
-	//
-	// Returns a wrapper object for the known response body format(s).
-	//
-	// Corresponds with GET /api/v1/data/instruments/{instrumentId}/candles (the `GetPriceCandles` operationId).
-	GetPriceCandlesWithResponse(ctx context.Context, instrumentId int32, params *GetPriceCandlesParams, reqEditors ...RequestEditorFn) (*GetPriceCandlesResponse, error)
-
-	// GetPriceCandleCoverageWithResponse Get where price candles exist for an instrument
-	//
-	// **Rate limit:** 120 requests per 60 seconds. This is a **shared quota** — the same budget is consumed by a group of related endpoints, so calling any of them reduces what is left for the others (you cannot call each at the full rate independently). Endpoints sharing this quota:
-	// - `GET /api/v1/data/instruments/{instrumentId}/candles`
-	//
-	// ---
-	//
-	// Returns, per interval, the oldest and newest candle, how many exist, and when the daily load last refreshed them. Call it before requesting candles to pick an interval and a range that has data: history can span more than 15 years, and ranges outside it return empty pages. Not user-scoped. An instrument with no data, or one etoro shows internally only, returns an empty `intervals` list, not a 404.
-	//
-	// Returns a wrapper object for the known response body format(s).
-	//
-	// Corresponds with GET /api/v1/data/instruments/{instrumentId}/candles/coverage (the `GetPriceCandleCoverage` operationId).
-	GetPriceCandleCoverageWithResponse(ctx context.Context, instrumentId int32, params *GetPriceCandleCoverageParams, reqEditors ...RequestEditorFn) (*GetPriceCandleCoverageResponse, error)
-
-	// GetClosedPositionEventsHistoryWithResponse Get the caller's closed position event history counts
-	//
-	// **Rate limit:** 60 requests per 60 seconds. This is the **default shared quota** — it is shared with every other endpoint that has no dedicated limit, so requests across those endpoints all draw from the same budget.
-	//
-	// ---
-	//
-	// Returns the calling customer's historical count of closed position events, broken down by close year and asset type, one entry per (closeYear, assetType) combination sorted ascending by year then asset type. This is user-scoped: the caller is identified by their own gateway-issued GCID, not a path or query parameter, so it always answers for 'me'. Results are returned under `results` with a `pagination` block; a customer with no closed-position history returns 200 with an empty `results` array, not 404 - there is no distinguishable 'not found' state for this endpoint.
-	//
-	// Returns a wrapper object for the known response body format(s).
-	//
-	// Corresponds with GET /api/v1/data/positions/closed-events/history (the `GetClosedPositionEventsHistory` operationId).
-	GetClosedPositionEventsHistoryWithResponse(ctx context.Context, params *GetClosedPositionEventsHistoryParams, reqEditors ...RequestEditorFn) (*GetClosedPositionEventsHistoryResponse, error)
-
-	// GetStockbackPaymentsWithResponse Get Stockback Payments
-	//
-	// **Rate limit:** 60 requests per 60 seconds. This is the **default shared quota** — it is shared with every other endpoint that has no dedicated limit, so requests across those endpoints all draw from the same budget.
-	//
-	// ---
-	//
-	// Retrieves information about the rewards given to the calling user as part of the 4% Card Promo stock-back promotion. The data is returned as a list of individual reward events, each with the date the reward was given, the stock name, and the amount in USD.
-	//
-	// Rewards fall into two types:
-	// - **Stock reward (airdrop)** — stock deposited directly into the user's account
-	// - **Cash reward** — paid when the user is unable to receive a stock airdrop, or in case the user is a Popular Investor (PI)
-	//
-	// This is user-scoped: the caller is identified by their own gateway-issued GCID, not a path or query parameter, so it always answers for 'me'. Results are returned under `results` with a `pagination` block; a customer with no payments returns 200 with an empty `results` array, not 404.
-	//
-	// Returns a wrapper object for the known response body format(s).
-	//
-	// Corresponds with GET /api/v1/data/stockback/payments (the `GetStockbackPayments` operationId).
-	GetStockbackPaymentsWithResponse(ctx context.Context, params *GetStockbackPaymentsParams, reqEditors ...RequestEditorFn) (*GetStockbackPaymentsResponse, error)
-
-	// GetStockbackPromoStatusWithResponse Get the caller's StockBack/Cashback promo status
-	//
-	// **Rate limit:** 60 requests per 60 seconds. This is the **default shared quota** — it is shared with every other endpoint that has no dedicated limit, so requests across those endpoints all draw from the same budget.
-	//
-	// ---
-	//
-	// Returns the calling customer's current StockBack/Cashback promo enrollment and lifetime USD reward figures - opted-in status, selected stock, professional-investor status, reward channel, club tier, country, this month's expected reward, and lifetime StockBack/Cashback/total USD earned. This is user-scoped: the caller is identified by their own gateway-issued GCID, not a path or query parameter, so it always answers for 'me'. A customer who is not (or not yet) enrolled in the promo still returns 200, with every value field null, rather than 404 - a 404 means no row exists for this GCID at all, which is a data-completeness gap, not simply 'not enrolled'.
-	//
-	// Returns a wrapper object for the known response body format(s).
-	//
-	// Corresponds with GET /api/v1/data/stockback/promo-status (the `GetStockbackPromoStatus` operationId).
-	GetStockbackPromoStatusWithResponse(ctx context.Context, params *GetStockbackPromoStatusParams, reqEditors ...RequestEditorFn) (*GetStockbackPromoStatusResponse, error)
-
-	// ListStrategyPromptsWithResponse List published strategy prompts
-	//
-	// **Rate limit:** 60 requests per 60 seconds. This is the **default shared quota** — it is shared with every other endpoint that has no dedicated limit, so requests across those endpoints all draw from the same budget.
-	//
-	// ---
-	//
-	// Returns every strategy prompt approved for publication, as an integer id and a one-line description, ordered by id. Call this first, then fetch one id to get the XML prompt another AI should run. Draft and in-review strategies are omitted. An empty results array means nothing is published yet, not an error. These are hypothetical research templates, not live trading instructions or investment advice. Not user-scoped: the same catalog for every caller.
-	//
-	// Returns a wrapper object for the known response body format(s).
-	//
-	// Corresponds with GET /api/v1/data/strategy-prompts (the `ListStrategyPrompts` operationId).
-	ListStrategyPromptsWithResponse(ctx context.Context, params *ListStrategyPromptsParams, reqEditors ...RequestEditorFn) (*ListStrategyPromptsResponse, error)
-
-	// GetStrategyPromptWithResponse Get one published strategy prompt
-	//
-	// **Rate limit:** 60 requests per 60 seconds. This is the **default shared quota** — it is shared with every other endpoint that has no dedicated limit, so requests across those endpoints all draw from the same budget.
-	//
-	// ---
-	//
-	// Returns the XML research prompt for one published strategy, for another AI to run as a hypothetical backtest template. It is not a live trading instruction and not investment advice. Take the id from the catalog. An unknown id, or a strategy that is not published, returns 404. Not user-scoped.
-	//
-	// Returns a wrapper object for the known response body format(s).
-	//
-	// Corresponds with GET /api/v1/data/strategy-prompts/{id} (the `GetStrategyPrompt` operationId).
-	GetStrategyPromptWithResponse(ctx context.Context, id int32, params *GetStrategyPromptParams, reqEditors ...RequestEditorFn) (*GetStrategyPromptResponse, error)
-
 	// GetImpressionsTopassetsUserByGcidWithResponse Get top assets for a user
 	//
 	// **Rate limit:** 60 requests per 60 seconds. This is the **default shared quota** — it is shared with every other endpoint that has no dedicated limit, so requests across those endpoints all draw from the same budget.
@@ -29672,19 +28297,6 @@ type ClientWithResponsesInterface interface {
 	//
 	// Corresponds with GET /api/v1/impressions/topassets/user/{gcid} (the `GetImpressionsTopassetsUserByGcid` operationId).
 	GetImpressionsTopassetsUserByGcidWithResponse(ctx context.Context, gcid int32, params *GetImpressionsTopassetsUserByGcidParams, reqEditors ...RequestEditorFn) (*GetImpressionsTopassetsUserByGcidResponse, error)
-
-	// GetKeydataByApplicationWithResponse Get application key data
-	//
-	// **Rate limit:** 60 requests per 60 seconds. This is the **default shared quota** — it is shared with every other endpoint that has no dedicated limit, so requests across those endpoints all draw from the same budget.
-	//
-	// ---
-	//
-	// Returns the key/value data configured for the given application.
-	//
-	// Returns a wrapper object for the known response body format(s).
-	//
-	// Corresponds with GET /api/v1/keydata/{application} (the `GetKeydataByApplication` operationId).
-	GetKeydataByApplicationWithResponse(ctx context.Context, application string, params *GetKeydataByApplicationParams, reqEditors ...RequestEditorFn) (*GetKeydataByApplicationResponse, error)
 
 	// GetMarketDataExchangesWithResponse List supported exchanges
 	//
@@ -30393,6 +29005,8 @@ type ClientWithResponsesInterface interface {
 	// - `POST /api/v2/trading/execution/demo/orders`
 	// - `POST /api/v3/trading/execution/demo/orders`
 	//
+	// **Higher limits for etoro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the etoro Club of the user the request is made for.
+	//
 	// ---
 	//
 	// This endpoint allows traders to close an entire position or a portion of it at the current market rate. If `UnitsToDeduct` is provided, only the specified portion will be closed. If `UnitsToDeduct` is omitted or set to null, the full position will be closed. A 200 response means the close order was submitted, not that the position was closed. Confirm the outcome with GET /api/v1/trading/info/demo/close-orders/{orderId}, using the orderID returned under orderForClose.
@@ -30415,6 +29029,8 @@ type ClientWithResponsesInterface interface {
 	// - `POST /api/v1/trading/execution/demo/market-open-orders/by-units`
 	// - `POST /api/v2/trading/execution/demo/orders`
 	// - `POST /api/v3/trading/execution/demo/orders`
+	//
+	// **Higher limits for etoro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the etoro Club of the user the request is made for.
 	//
 	// ---
 	//
@@ -30439,6 +29055,8 @@ type ClientWithResponsesInterface interface {
 	// - `POST /api/v2/trading/execution/demo/orders`
 	// - `POST /api/v3/trading/execution/demo/orders`
 	//
+	// **Higher limits for etoro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the etoro Club of the user the request is made for.
+	//
 	// ---
 	//
 	// This endpoint allows traders to cancel a previously placed market order for close before execution. If the order has already been processed, cancellation will not be possible. A 200 response confirms the cancellation request was received, not that the order was cancelled. Confirm with GET /api/v1/trading/info/demo/close-orders/{orderId}, using the orderId of the close order you tried to cancel. If the DELETE response is lost (timeout or network error), do not resend the cancel - poll that GET endpoint with the same orderId. Units reported as executed in its positions[] array were closed before the cancel took effect; the remainder was not closed. No executed entries in positions[] means nothing was closed. Poll until statusID is terminal: 7 (CANCELED) = cancelled with nothing executed, 9 (CANCELED_PARTIALLY_FILLED) = cancelled after a partial fill (executed units in positions[]), 3 (FILLED) = fully executed before the cancel; 1, 2, 5, 6 and 11 are still pending.
@@ -30461,6 +29079,8 @@ type ClientWithResponsesInterface interface {
 	// - `POST /api/v1/trading/execution/market-open-orders/by-units`
 	// - `POST /api/v2/trading/execution/orders`
 	// - `POST /api/v3/trading/execution/orders`
+	//
+	// **Higher limits for etoro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the etoro Club of the user the request is made for.
 	//
 	// ---
 	//
@@ -30485,6 +29105,8 @@ type ClientWithResponsesInterface interface {
 	// - `POST /api/v2/trading/execution/orders`
 	// - `POST /api/v3/trading/execution/orders`
 	//
+	// **Higher limits for etoro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the etoro Club of the user the request is made for.
+	//
 	// ---
 	//
 	// This endpoint allows traders to close an entire position or a portion of it at the current market rate. If `UnitsToDeduct` is provided, only the specified portion will be closed. If `UnitsToDeduct` is omitted or set to null, the full position will be closed. A 200 response means the close order was submitted, not that the position was closed. Confirm the outcome with GET /api/v1/trading/info/real/close-orders/{orderId}, using the orderID returned under orderForClose.
@@ -30507,6 +29129,8 @@ type ClientWithResponsesInterface interface {
 	// - `POST /api/v1/trading/execution/market-open-orders/by-units`
 	// - `POST /api/v2/trading/execution/orders`
 	// - `POST /api/v3/trading/execution/orders`
+	//
+	// **Higher limits for etoro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the etoro Club of the user the request is made for.
 	//
 	// ---
 	//
@@ -31760,6 +30384,8 @@ type ClientWithResponsesInterface interface {
 	// - `POST /api/v1/trading/execution/demo/market-open-orders/by-units`
 	// - `POST /api/v3/trading/execution/demo/orders`
 	//
+	// **Higher limits for etoro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the etoro Club of the user the request is made for.
+	//
 	// ---
 	//
 	// This endpoint allows traders to place an order. Leverage, stop-loss, and take-profit settings can be applied. Order size must use exactly one of amount, units, or contracts. For open orders the instrument must be identified by exactly one of symbol or instrumentId - providing both is rejected. A stopLossRate is required when leverage is greater than 1, when transaction is sellShort, when settlementType is realFutures, or when stopLossType is trailing. Only the buy and sellShort transactions are currently supported. A unique X-Request-Id header (GUID) is required for idempotency. Currently only orders to open a position are supported. On this v2 create path, settlementType remains optional (stricter settlementType rules apply only on v3). A 200 response means the order was accepted for processing, not that it was executed. Confirm the outcome with GET /api/v2/trading/info/demo/orders:lookup, passing the returned orderId - or referenceId, which echoes your X-Request-Id and is the only handle you have if this response is lost. In that response, status.id 3 (Filled) and 5 (PartiallyFilled) mean the order executed; 4 (Rejected) and 10 (RejectedPartiallyFilled) carry the reason in status.errorCode and status.errorMessage; 1 (Received), 2 (Placed), 11 (WaitingForMarket) and 12 (PendingTriggeredRate) are still in flight and should be polled again. positionExecutions lists the positionId values the order produced.
@@ -31782,6 +30408,8 @@ type ClientWithResponsesInterface interface {
 	// - `POST /api/v1/trading/execution/demo/market-open-orders/by-amount`
 	// - `POST /api/v1/trading/execution/demo/market-open-orders/by-units`
 	// - `POST /api/v3/trading/execution/demo/orders`
+	//
+	// **Higher limits for etoro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the etoro Club of the user the request is made for.
 	//
 	// ---
 	//
@@ -31806,6 +30434,8 @@ type ClientWithResponsesInterface interface {
 	// - `POST /api/v2/trading/execution/demo/orders`
 	// - `POST /api/v3/trading/execution/demo/orders`
 	//
+	// **Higher limits for etoro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the etoro Club of the user the request is made for.
+	//
 	// ---
 	//
 	// This endpoint sends a cancellation request to cancel an order before execution. An order can be cancelled if it is waiting for the market to open, or for the trigger rate to be published (MIT orders). The cancellation request may be successful, and the order is cancelled, or unsuccessful, and the order is not cancelled. This operation is idempotent when the order is already closed or cancelled. A 200 response confirms the cancellation request was accepted, not that the order was cancelled - it may already have executed. Confirm with GET /api/v2/trading/info/demo/orders:lookup: status.id 7 (Canceled) or 9 (CanceledPartiallyFilled) means the cancellation took effect, while 6 (PendingCancel) means it is still being processed.
@@ -31828,6 +30458,8 @@ type ClientWithResponsesInterface interface {
 	// - `POST /api/v1/trading/execution/market-open-orders/by-amount`
 	// - `POST /api/v1/trading/execution/market-open-orders/by-units`
 	// - `POST /api/v3/trading/execution/orders`
+	//
+	// **Higher limits for etoro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the etoro Club of the user the request is made for.
 	//
 	// ---
 	//
@@ -31852,6 +30484,8 @@ type ClientWithResponsesInterface interface {
 	// - `POST /api/v1/trading/execution/market-open-orders/by-units`
 	// - `POST /api/v3/trading/execution/orders`
 	//
+	// **Higher limits for etoro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the etoro Club of the user the request is made for.
+	//
 	// ---
 	//
 	// This endpoint allows traders to place an order. Leverage, stop-loss, and take-profit settings can be applied. Order size must use exactly one of amount, units, or contracts. For open orders the instrument must be identified by exactly one of symbol or instrumentId - providing both is rejected. A stopLossRate is required when leverage is greater than 1, when transaction is sellShort, when settlementType is realFutures, or when stopLossType is trailing. Only the buy and sellShort transactions are currently supported. A unique X-Request-Id header (GUID) is required for idempotency. Currently only orders to open a position are supported. On this v2 create path, settlementType remains optional (stricter settlementType rules apply only on v3). A 200 response means the order was accepted for processing, not that it was executed. Confirm the outcome with GET /api/v2/trading/info/orders:lookup, passing the returned orderId - or referenceId, which echoes your X-Request-Id and is the only handle you have if this response is lost. In that response, status.id 3 (Filled) and 5 (PartiallyFilled) mean the order executed; 4 (Rejected) and 10 (RejectedPartiallyFilled) carry the reason in status.errorCode and status.errorMessage; 1 (Received), 2 (Placed), 11 (WaitingForMarket) and 12 (PendingTriggeredRate) are still in flight and should be polled again. positionExecutions lists the positionId values the order produced.
@@ -31874,6 +30508,8 @@ type ClientWithResponsesInterface interface {
 	// - `POST /api/v1/trading/execution/market-open-orders/by-units`
 	// - `POST /api/v2/trading/execution/orders`
 	// - `POST /api/v3/trading/execution/orders`
+	//
+	// **Higher limits for etoro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the etoro Club of the user the request is made for.
 	//
 	// ---
 	//
@@ -31940,6 +30576,8 @@ type ClientWithResponsesInterface interface {
 	//
 	// **Rate limit:** 20 requests per 60 seconds. This is a **dedicated** limit for this endpoint — it is **not shared** with (pooled across) any other endpoint, so the full rate is available to this endpoint alone.
 	//
+	// **Higher limits for etoro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the etoro Club of the user the request is made for.
+	//
 	// ---
 	//
 	// Returns per-instrument trading configuration for the authenticated account - position limits, permitted order types, stop-loss and take-profit boundaries, and available leverage by settlement type and direction. Instruments not found are listed in notFoundInstrumentIds and notFoundSymbols. At least one of instrumentIds or symbols must be supplied; the combined length must not exceed 100 instruments. This configuration changes rarely for a given instrument and account, so call it once and reuse the result for the rest of the session instead of re-querying before every order.
@@ -31952,6 +30590,8 @@ type ClientWithResponsesInterface interface {
 	// GetInstrumentEligibilityDemoWithResponse Check instrument trading eligibility
 	//
 	// **Rate limit:** 20 requests per 60 seconds. This is a **dedicated** limit for this endpoint — it is **not shared** with (pooled across) any other endpoint, so the full rate is available to this endpoint alone.
+	//
+	// **Higher limits for etoro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the etoro Club of the user the request is made for.
 	//
 	// ---
 	//
@@ -31996,6 +30636,8 @@ type ClientWithResponsesInterface interface {
 	//
 	// **Rate limit:** 20 requests per 60 seconds. This is a **dedicated** limit for this endpoint — it is **not shared** with (pooled across) any other endpoint, so the full rate is available to this endpoint alone.
 	//
+	// **Higher limits for etoro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the etoro Club of the user the request is made for.
+	//
 	// ---
 	//
 	// Returns per-instrument trading configuration for the authenticated account - position limits, permitted order types, stop-loss and take-profit boundaries, and available leverage by settlement type and direction. Instruments not found are listed in notFoundInstrumentIds and notFoundSymbols. At least one of instrumentIds or symbols must be supplied; the combined length must not exceed 100 instruments. This configuration changes rarely for a given instrument and account, so call it once and reuse the result for the rest of the session instead of re-querying before every order.
@@ -32008,6 +30650,8 @@ type ClientWithResponsesInterface interface {
 	// GetInstrumentEligibilityWithResponse Check instrument trading eligibility
 	//
 	// **Rate limit:** 20 requests per 60 seconds. This is a **dedicated** limit for this endpoint — it is **not shared** with (pooled across) any other endpoint, so the full rate is available to this endpoint alone.
+	//
+	// **Higher limits for etoro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the etoro Club of the user the request is made for.
 	//
 	// ---
 	//
@@ -32114,6 +30758,8 @@ type ClientWithResponsesInterface interface {
 	// - `POST /api/v1/trading/execution/demo/market-open-orders/by-units`
 	// - `POST /api/v2/trading/execution/demo/orders`
 	//
+	// **Higher limits for etoro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the etoro Club of the user the request is made for.
+	//
 	// ---
 	//
 	// This endpoint allows traders to place an order. Leverage, stop-loss, and take-profit settings can be applied. Order size must use exactly one of amount, units, or contracts. For open orders the instrument must be identified by exactly one of symbol or instrumentId - providing both is rejected. A stopLossRate is required when leverage is greater than 1, when transaction is sellShort, when settlementType is realFutures, or when stopLossType is trailing. Only the buy and sellShort transactions are currently supported. A unique X-Request-Id header (GUID) is required for idempotency. Currently only orders to open a position are supported. On this v3 create path, settlementType is mandatory for non-MIT orders and must be omitted for MIT orders. A 202 response means the order was accepted for processing, not that it was executed. Confirm the outcome with GET /api/v2/trading/info/demo/orders:lookup, passing the returned orderId - or referenceId, which echoes your X-Request-Id and is the only handle you have if this response is lost. In that response, status.id 3 (Filled) and 5 (PartiallyFilled) mean the order executed; 4 (Rejected) and 10 (RejectedPartiallyFilled) carry the reason in status.errorCode and status.errorMessage; 1 (Received), 2 (Placed), 11 (WaitingForMarket) and 12 (PendingTriggeredRate) are still in flight and should be polled again. positionExecutions lists the positionId values the order produced.
@@ -32136,6 +30782,8 @@ type ClientWithResponsesInterface interface {
 	// - `POST /api/v1/trading/execution/demo/market-open-orders/by-amount`
 	// - `POST /api/v1/trading/execution/demo/market-open-orders/by-units`
 	// - `POST /api/v2/trading/execution/demo/orders`
+	//
+	// **Higher limits for etoro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the etoro Club of the user the request is made for.
 	//
 	// ---
 	//
@@ -32160,6 +30808,8 @@ type ClientWithResponsesInterface interface {
 	// - `POST /api/v2/trading/execution/demo/orders`
 	// - `POST /api/v3/trading/execution/demo/orders`
 	//
+	// **Higher limits for etoro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the etoro Club of the user the request is made for.
+	//
 	// ---
 	//
 	// This endpoint sends a cancellation request to cancel an order before execution. An order can be cancelled if it is waiting for the market to open, or for the trigger rate to be published (MIT orders). The cancellation request may be successful, and the order is cancelled, or unsuccessful, and the order is not cancelled. This operation is idempotent when the order is already closed or cancelled. A 202 response confirms the cancellation request was accepted, not that the order was cancelled - it may already have executed. Confirm with GET /api/v2/trading/info/demo/orders:lookup: status.id 7 (Canceled) or 9 (CanceledPartiallyFilled) means the cancellation took effect, while 6 (PendingCancel) means it is still being processed.
@@ -32182,6 +30832,8 @@ type ClientWithResponsesInterface interface {
 	// - `POST /api/v1/trading/execution/market-open-orders/by-amount`
 	// - `POST /api/v1/trading/execution/market-open-orders/by-units`
 	// - `POST /api/v2/trading/execution/orders`
+	//
+	// **Higher limits for etoro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the etoro Club of the user the request is made for.
 	//
 	// ---
 	//
@@ -32206,6 +30858,8 @@ type ClientWithResponsesInterface interface {
 	// - `POST /api/v1/trading/execution/market-open-orders/by-units`
 	// - `POST /api/v2/trading/execution/orders`
 	//
+	// **Higher limits for etoro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the etoro Club of the user the request is made for.
+	//
 	// ---
 	//
 	// This endpoint allows traders to place an order. Leverage, stop-loss, and take-profit settings can be applied. Order size must use exactly one of amount, units, or contracts. For open orders the instrument must be identified by exactly one of symbol or instrumentId - providing both is rejected. A stopLossRate is required when leverage is greater than 1, when transaction is sellShort, when settlementType is realFutures, or when stopLossType is trailing. Only the buy and sellShort transactions are currently supported. A unique X-Request-Id header (GUID) is required for idempotency. Currently only orders to open a position are supported. On this v3 create path, settlementType is mandatory for non-MIT orders and must be omitted for MIT orders. A 202 response means the order was accepted for processing, not that it was executed. Confirm the outcome with GET /api/v2/trading/info/orders:lookup, passing the returned orderId - or referenceId, which echoes your X-Request-Id and is the only handle you have if this response is lost. In that response, status.id 3 (Filled) and 5 (PartiallyFilled) mean the order executed; 4 (Rejected) and 10 (RejectedPartiallyFilled) carry the reason in status.errorCode and status.errorMessage; 1 (Received), 2 (Placed), 11 (WaitingForMarket) and 12 (PendingTriggeredRate) are still in flight and should be polled again. positionExecutions lists the positionId values the order produced.
@@ -32228,6 +30882,8 @@ type ClientWithResponsesInterface interface {
 	// - `POST /api/v1/trading/execution/market-open-orders/by-units`
 	// - `POST /api/v2/trading/execution/orders`
 	// - `POST /api/v3/trading/execution/orders`
+	//
+	// **Higher limits for etoro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the etoro Club of the user the request is made for.
 	//
 	// ---
 	//
@@ -33225,742 +31881,6 @@ func (r GetCuratedListsResponse) ContentType() string {
 	return ""
 }
 
-// GetPriceCandlesResponse200Headers the declared response headers of an HTTP 200 response for GetPriceCandles
-type GetPriceCandlesResponse200Headers struct {
-	CacheControl       *string
-	RateLimitLimit     *int
-	RateLimitPolicy    *string
-	RateLimitRemaining *int
-	RateLimitReset     *int
-	XCorrelationId     *openapi_types.UUID
-	XRequestId         *openapi_types.UUID
-	XTimestamp         *time.Time
-}
-
-// GetPriceCandlesResponse400Headers the declared response headers of an HTTP 400 response for GetPriceCandles
-type GetPriceCandlesResponse400Headers struct {
-	CacheControl   *string
-	XCorrelationId *openapi_types.UUID
-	XRequestId     *openapi_types.UUID
-	XTimestamp     *time.Time
-}
-
-// GetPriceCandlesResponse429Headers the declared response headers of an HTTP 429 response for GetPriceCandles
-type GetPriceCandlesResponse429Headers struct {
-	RateLimitLimit     *int
-	RateLimitPolicy    *string
-	RateLimitRemaining *int
-	RateLimitReset     *int
-	RetryAfter         *int
-}
-
-// GetPriceCandlesResponse503Headers the declared response headers of an HTTP 503 response for GetPriceCandles
-type GetPriceCandlesResponse503Headers struct {
-	CacheControl   *string
-	XCorrelationId *openapi_types.UUID
-	XRequestId     *openapi_types.UUID
-	XTimestamp     *time.Time
-}
-
-type GetPriceCandlesResponse struct {
-	Body         []byte
-	HTTPResponse *http.Response
-	// JSON200 the response for an HTTP 200 `application/json` response
-	JSON200 *PriceCandlesPage
-	// JSON400 the response for an HTTP 400 `application/json` response
-	JSON400 *DataApiError
-	// JSON503 the response for an HTTP 503 `application/json` response
-	JSON503 *DataApiError
-	// Headers200 the parsed response headers for an HTTP 200 response
-	Headers200 *GetPriceCandlesResponse200Headers
-	// Headers400 the parsed response headers for an HTTP 400 response
-	Headers400 *GetPriceCandlesResponse400Headers
-	// Headers429 the parsed response headers for an HTTP 429 response
-	Headers429 *GetPriceCandlesResponse429Headers
-	// Headers503 the parsed response headers for an HTTP 503 response
-	Headers503 *GetPriceCandlesResponse503Headers
-}
-
-// GetJSON200 returns the response for an HTTP 200 `application/json` response
-func (r GetPriceCandlesResponse) GetJSON200() *PriceCandlesPage {
-	return r.JSON200
-}
-
-// GetJSON400 returns the response for an HTTP 400 `application/json` response
-func (r GetPriceCandlesResponse) GetJSON400() *DataApiError {
-	return r.JSON400
-}
-
-// GetJSON503 returns the response for an HTTP 503 `application/json` response
-func (r GetPriceCandlesResponse) GetJSON503() *DataApiError {
-	return r.JSON503
-}
-
-// GetBody returns the raw response body bytes
-func (r GetPriceCandlesResponse) GetBody() []byte {
-	return r.Body
-}
-
-// Status returns HTTPResponse.Status
-func (r GetPriceCandlesResponse) Status() string {
-	if r.HTTPResponse != nil {
-		return r.HTTPResponse.Status
-	}
-	return http.StatusText(0)
-}
-
-// StatusCode returns HTTPResponse.StatusCode
-func (r GetPriceCandlesResponse) StatusCode() int {
-	if r.HTTPResponse != nil {
-		return r.HTTPResponse.StatusCode
-	}
-	return 0
-}
-
-// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
-func (r GetPriceCandlesResponse) ContentType() string {
-	if r.HTTPResponse != nil {
-		return r.HTTPResponse.Header.Get("Content-Type")
-	}
-	return ""
-}
-
-// GetPriceCandleCoverageResponse200Headers the declared response headers of an HTTP 200 response for GetPriceCandleCoverage
-type GetPriceCandleCoverageResponse200Headers struct {
-	CacheControl       *string
-	RateLimitLimit     *int
-	RateLimitPolicy    *string
-	RateLimitRemaining *int
-	RateLimitReset     *int
-	XCorrelationId     *openapi_types.UUID
-	XRequestId         *openapi_types.UUID
-	XTimestamp         *time.Time
-}
-
-// GetPriceCandleCoverageResponse400Headers the declared response headers of an HTTP 400 response for GetPriceCandleCoverage
-type GetPriceCandleCoverageResponse400Headers struct {
-	CacheControl   *string
-	XCorrelationId *openapi_types.UUID
-	XRequestId     *openapi_types.UUID
-	XTimestamp     *time.Time
-}
-
-// GetPriceCandleCoverageResponse429Headers the declared response headers of an HTTP 429 response for GetPriceCandleCoverage
-type GetPriceCandleCoverageResponse429Headers struct {
-	RateLimitLimit     *int
-	RateLimitPolicy    *string
-	RateLimitRemaining *int
-	RateLimitReset     *int
-	RetryAfter         *int
-}
-
-// GetPriceCandleCoverageResponse503Headers the declared response headers of an HTTP 503 response for GetPriceCandleCoverage
-type GetPriceCandleCoverageResponse503Headers struct {
-	CacheControl   *string
-	XCorrelationId *openapi_types.UUID
-	XRequestId     *openapi_types.UUID
-	XTimestamp     *time.Time
-}
-
-type GetPriceCandleCoverageResponse struct {
-	Body         []byte
-	HTTPResponse *http.Response
-	// JSON200 the response for an HTTP 200 `application/json` response
-	JSON200 *PriceCandleCoverage
-	// JSON400 the response for an HTTP 400 `application/json` response
-	JSON400 *DataApiError
-	// JSON503 the response for an HTTP 503 `application/json` response
-	JSON503 *DataApiError
-	// Headers200 the parsed response headers for an HTTP 200 response
-	Headers200 *GetPriceCandleCoverageResponse200Headers
-	// Headers400 the parsed response headers for an HTTP 400 response
-	Headers400 *GetPriceCandleCoverageResponse400Headers
-	// Headers429 the parsed response headers for an HTTP 429 response
-	Headers429 *GetPriceCandleCoverageResponse429Headers
-	// Headers503 the parsed response headers for an HTTP 503 response
-	Headers503 *GetPriceCandleCoverageResponse503Headers
-}
-
-// GetJSON200 returns the response for an HTTP 200 `application/json` response
-func (r GetPriceCandleCoverageResponse) GetJSON200() *PriceCandleCoverage {
-	return r.JSON200
-}
-
-// GetJSON400 returns the response for an HTTP 400 `application/json` response
-func (r GetPriceCandleCoverageResponse) GetJSON400() *DataApiError {
-	return r.JSON400
-}
-
-// GetJSON503 returns the response for an HTTP 503 `application/json` response
-func (r GetPriceCandleCoverageResponse) GetJSON503() *DataApiError {
-	return r.JSON503
-}
-
-// GetBody returns the raw response body bytes
-func (r GetPriceCandleCoverageResponse) GetBody() []byte {
-	return r.Body
-}
-
-// Status returns HTTPResponse.Status
-func (r GetPriceCandleCoverageResponse) Status() string {
-	if r.HTTPResponse != nil {
-		return r.HTTPResponse.Status
-	}
-	return http.StatusText(0)
-}
-
-// StatusCode returns HTTPResponse.StatusCode
-func (r GetPriceCandleCoverageResponse) StatusCode() int {
-	if r.HTTPResponse != nil {
-		return r.HTTPResponse.StatusCode
-	}
-	return 0
-}
-
-// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
-func (r GetPriceCandleCoverageResponse) ContentType() string {
-	if r.HTTPResponse != nil {
-		return r.HTTPResponse.Header.Get("Content-Type")
-	}
-	return ""
-}
-
-// GetClosedPositionEventsHistoryResponse200Headers the declared response headers of an HTTP 200 response for GetClosedPositionEventsHistory
-type GetClosedPositionEventsHistoryResponse200Headers struct {
-	CacheControl       *string
-	RateLimitLimit     *int
-	RateLimitPolicy    *string
-	RateLimitRemaining *int
-	RateLimitReset     *int
-	XCorrelationId     *openapi_types.UUID
-	XRequestId         *openapi_types.UUID
-	XTimestamp         *time.Time
-}
-
-// GetClosedPositionEventsHistoryResponse400Headers the declared response headers of an HTTP 400 response for GetClosedPositionEventsHistory
-type GetClosedPositionEventsHistoryResponse400Headers struct {
-	CacheControl   *string
-	XCorrelationId *openapi_types.UUID
-	XRequestId     *openapi_types.UUID
-	XTimestamp     *time.Time
-}
-
-// GetClosedPositionEventsHistoryResponse401Headers the declared response headers of an HTTP 401 response for GetClosedPositionEventsHistory
-type GetClosedPositionEventsHistoryResponse401Headers struct {
-	CacheControl   *string
-	XCorrelationId *openapi_types.UUID
-	XRequestId     *openapi_types.UUID
-	XTimestamp     *time.Time
-}
-
-// GetClosedPositionEventsHistoryResponse429Headers the declared response headers of an HTTP 429 response for GetClosedPositionEventsHistory
-type GetClosedPositionEventsHistoryResponse429Headers struct {
-	RateLimitLimit     *int
-	RateLimitPolicy    *string
-	RateLimitRemaining *int
-	RateLimitReset     *int
-	RetryAfter         *int
-}
-
-// GetClosedPositionEventsHistoryResponse503Headers the declared response headers of an HTTP 503 response for GetClosedPositionEventsHistory
-type GetClosedPositionEventsHistoryResponse503Headers struct {
-	CacheControl   *string
-	XCorrelationId *openapi_types.UUID
-	XRequestId     *openapi_types.UUID
-	XTimestamp     *time.Time
-}
-
-type GetClosedPositionEventsHistoryResponse struct {
-	Body         []byte
-	HTTPResponse *http.Response
-	// JSON200 the response for an HTTP 200 `application/json` response
-	JSON200 *ClosedPositionEventsHistoryPage
-	// JSON400 the response for an HTTP 400 `application/json` response
-	JSON400 *DataApiError
-	// JSON401 the response for an HTTP 401 `application/json` response
-	JSON401 *DataApiError
-	// JSON503 the response for an HTTP 503 `application/json` response
-	JSON503 *DataApiError
-	// Headers200 the parsed response headers for an HTTP 200 response
-	Headers200 *GetClosedPositionEventsHistoryResponse200Headers
-	// Headers400 the parsed response headers for an HTTP 400 response
-	Headers400 *GetClosedPositionEventsHistoryResponse400Headers
-	// Headers401 the parsed response headers for an HTTP 401 response
-	Headers401 *GetClosedPositionEventsHistoryResponse401Headers
-	// Headers429 the parsed response headers for an HTTP 429 response
-	Headers429 *GetClosedPositionEventsHistoryResponse429Headers
-	// Headers503 the parsed response headers for an HTTP 503 response
-	Headers503 *GetClosedPositionEventsHistoryResponse503Headers
-}
-
-// GetJSON200 returns the response for an HTTP 200 `application/json` response
-func (r GetClosedPositionEventsHistoryResponse) GetJSON200() *ClosedPositionEventsHistoryPage {
-	return r.JSON200
-}
-
-// GetJSON400 returns the response for an HTTP 400 `application/json` response
-func (r GetClosedPositionEventsHistoryResponse) GetJSON400() *DataApiError {
-	return r.JSON400
-}
-
-// GetJSON401 returns the response for an HTTP 401 `application/json` response
-func (r GetClosedPositionEventsHistoryResponse) GetJSON401() *DataApiError {
-	return r.JSON401
-}
-
-// GetJSON503 returns the response for an HTTP 503 `application/json` response
-func (r GetClosedPositionEventsHistoryResponse) GetJSON503() *DataApiError {
-	return r.JSON503
-}
-
-// GetBody returns the raw response body bytes
-func (r GetClosedPositionEventsHistoryResponse) GetBody() []byte {
-	return r.Body
-}
-
-// Status returns HTTPResponse.Status
-func (r GetClosedPositionEventsHistoryResponse) Status() string {
-	if r.HTTPResponse != nil {
-		return r.HTTPResponse.Status
-	}
-	return http.StatusText(0)
-}
-
-// StatusCode returns HTTPResponse.StatusCode
-func (r GetClosedPositionEventsHistoryResponse) StatusCode() int {
-	if r.HTTPResponse != nil {
-		return r.HTTPResponse.StatusCode
-	}
-	return 0
-}
-
-// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
-func (r GetClosedPositionEventsHistoryResponse) ContentType() string {
-	if r.HTTPResponse != nil {
-		return r.HTTPResponse.Header.Get("Content-Type")
-	}
-	return ""
-}
-
-// GetStockbackPaymentsResponse200Headers the declared response headers of an HTTP 200 response for GetStockbackPayments
-type GetStockbackPaymentsResponse200Headers struct {
-	CacheControl       *string
-	RateLimitLimit     *int
-	RateLimitPolicy    *string
-	RateLimitRemaining *int
-	RateLimitReset     *int
-	XCorrelationId     *openapi_types.UUID
-	XRequestId         *openapi_types.UUID
-	XTimestamp         *time.Time
-}
-
-// GetStockbackPaymentsResponse400Headers the declared response headers of an HTTP 400 response for GetStockbackPayments
-type GetStockbackPaymentsResponse400Headers struct {
-	CacheControl   *string
-	XCorrelationId *openapi_types.UUID
-	XRequestId     *openapi_types.UUID
-	XTimestamp     *time.Time
-}
-
-// GetStockbackPaymentsResponse401Headers the declared response headers of an HTTP 401 response for GetStockbackPayments
-type GetStockbackPaymentsResponse401Headers struct {
-	CacheControl   *string
-	XCorrelationId *openapi_types.UUID
-	XRequestId     *openapi_types.UUID
-	XTimestamp     *time.Time
-}
-
-// GetStockbackPaymentsResponse429Headers the declared response headers of an HTTP 429 response for GetStockbackPayments
-type GetStockbackPaymentsResponse429Headers struct {
-	RateLimitLimit     *int
-	RateLimitPolicy    *string
-	RateLimitRemaining *int
-	RateLimitReset     *int
-	RetryAfter         *int
-}
-
-// GetStockbackPaymentsResponse503Headers the declared response headers of an HTTP 503 response for GetStockbackPayments
-type GetStockbackPaymentsResponse503Headers struct {
-	CacheControl   *string
-	XCorrelationId *openapi_types.UUID
-	XRequestId     *openapi_types.UUID
-	XTimestamp     *time.Time
-}
-
-type GetStockbackPaymentsResponse struct {
-	Body         []byte
-	HTTPResponse *http.Response
-	// JSON200 the response for an HTTP 200 `application/json` response
-	JSON200 *StockbackPaymentsPage
-	// JSON400 the response for an HTTP 400 `application/json` response
-	JSON400 *DataApiError
-	// JSON401 the response for an HTTP 401 `application/json` response
-	JSON401 *DataApiError
-	// JSON503 the response for an HTTP 503 `application/json` response
-	JSON503 *DataApiError
-	// Headers200 the parsed response headers for an HTTP 200 response
-	Headers200 *GetStockbackPaymentsResponse200Headers
-	// Headers400 the parsed response headers for an HTTP 400 response
-	Headers400 *GetStockbackPaymentsResponse400Headers
-	// Headers401 the parsed response headers for an HTTP 401 response
-	Headers401 *GetStockbackPaymentsResponse401Headers
-	// Headers429 the parsed response headers for an HTTP 429 response
-	Headers429 *GetStockbackPaymentsResponse429Headers
-	// Headers503 the parsed response headers for an HTTP 503 response
-	Headers503 *GetStockbackPaymentsResponse503Headers
-}
-
-// GetJSON200 returns the response for an HTTP 200 `application/json` response
-func (r GetStockbackPaymentsResponse) GetJSON200() *StockbackPaymentsPage {
-	return r.JSON200
-}
-
-// GetJSON400 returns the response for an HTTP 400 `application/json` response
-func (r GetStockbackPaymentsResponse) GetJSON400() *DataApiError {
-	return r.JSON400
-}
-
-// GetJSON401 returns the response for an HTTP 401 `application/json` response
-func (r GetStockbackPaymentsResponse) GetJSON401() *DataApiError {
-	return r.JSON401
-}
-
-// GetJSON503 returns the response for an HTTP 503 `application/json` response
-func (r GetStockbackPaymentsResponse) GetJSON503() *DataApiError {
-	return r.JSON503
-}
-
-// GetBody returns the raw response body bytes
-func (r GetStockbackPaymentsResponse) GetBody() []byte {
-	return r.Body
-}
-
-// Status returns HTTPResponse.Status
-func (r GetStockbackPaymentsResponse) Status() string {
-	if r.HTTPResponse != nil {
-		return r.HTTPResponse.Status
-	}
-	return http.StatusText(0)
-}
-
-// StatusCode returns HTTPResponse.StatusCode
-func (r GetStockbackPaymentsResponse) StatusCode() int {
-	if r.HTTPResponse != nil {
-		return r.HTTPResponse.StatusCode
-	}
-	return 0
-}
-
-// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
-func (r GetStockbackPaymentsResponse) ContentType() string {
-	if r.HTTPResponse != nil {
-		return r.HTTPResponse.Header.Get("Content-Type")
-	}
-	return ""
-}
-
-// GetStockbackPromoStatusResponse200Headers the declared response headers of an HTTP 200 response for GetStockbackPromoStatus
-type GetStockbackPromoStatusResponse200Headers struct {
-	CacheControl       *string
-	RateLimitLimit     *int
-	RateLimitPolicy    *string
-	RateLimitRemaining *int
-	RateLimitReset     *int
-	XCorrelationId     *openapi_types.UUID
-	XRequestId         *openapi_types.UUID
-	XTimestamp         *time.Time
-}
-
-// GetStockbackPromoStatusResponse401Headers the declared response headers of an HTTP 401 response for GetStockbackPromoStatus
-type GetStockbackPromoStatusResponse401Headers struct {
-	CacheControl   *string
-	XCorrelationId *openapi_types.UUID
-	XRequestId     *openapi_types.UUID
-	XTimestamp     *time.Time
-}
-
-// GetStockbackPromoStatusResponse404Headers the declared response headers of an HTTP 404 response for GetStockbackPromoStatus
-type GetStockbackPromoStatusResponse404Headers struct {
-	CacheControl   *string
-	XCorrelationId *openapi_types.UUID
-	XRequestId     *openapi_types.UUID
-	XTimestamp     *time.Time
-}
-
-// GetStockbackPromoStatusResponse429Headers the declared response headers of an HTTP 429 response for GetStockbackPromoStatus
-type GetStockbackPromoStatusResponse429Headers struct {
-	RateLimitLimit     *int
-	RateLimitPolicy    *string
-	RateLimitRemaining *int
-	RateLimitReset     *int
-	RetryAfter         *int
-}
-
-// GetStockbackPromoStatusResponse500Headers the declared response headers of an HTTP 500 response for GetStockbackPromoStatus
-type GetStockbackPromoStatusResponse500Headers struct {
-	CacheControl   *string
-	XCorrelationId *openapi_types.UUID
-	XRequestId     *openapi_types.UUID
-	XTimestamp     *time.Time
-}
-
-// GetStockbackPromoStatusResponse503Headers the declared response headers of an HTTP 503 response for GetStockbackPromoStatus
-type GetStockbackPromoStatusResponse503Headers struct {
-	CacheControl   *string
-	XCorrelationId *openapi_types.UUID
-	XRequestId     *openapi_types.UUID
-	XTimestamp     *time.Time
-}
-
-type GetStockbackPromoStatusResponse struct {
-	Body         []byte
-	HTTPResponse *http.Response
-	// JSON200 the response for an HTTP 200 `application/json` response
-	JSON200 *StockbackPromoStatus
-	// JSON401 the response for an HTTP 401 `application/json` response
-	JSON401 *DataApiError
-	// JSON404 the response for an HTTP 404 `application/json` response
-	JSON404 *DataApiError
-	// JSON500 the response for an HTTP 500 `application/json` response
-	JSON500 *DataApiError
-	// JSON503 the response for an HTTP 503 `application/json` response
-	JSON503 *DataApiError
-	// Headers200 the parsed response headers for an HTTP 200 response
-	Headers200 *GetStockbackPromoStatusResponse200Headers
-	// Headers401 the parsed response headers for an HTTP 401 response
-	Headers401 *GetStockbackPromoStatusResponse401Headers
-	// Headers404 the parsed response headers for an HTTP 404 response
-	Headers404 *GetStockbackPromoStatusResponse404Headers
-	// Headers429 the parsed response headers for an HTTP 429 response
-	Headers429 *GetStockbackPromoStatusResponse429Headers
-	// Headers500 the parsed response headers for an HTTP 500 response
-	Headers500 *GetStockbackPromoStatusResponse500Headers
-	// Headers503 the parsed response headers for an HTTP 503 response
-	Headers503 *GetStockbackPromoStatusResponse503Headers
-}
-
-// GetJSON200 returns the response for an HTTP 200 `application/json` response
-func (r GetStockbackPromoStatusResponse) GetJSON200() *StockbackPromoStatus {
-	return r.JSON200
-}
-
-// GetJSON401 returns the response for an HTTP 401 `application/json` response
-func (r GetStockbackPromoStatusResponse) GetJSON401() *DataApiError {
-	return r.JSON401
-}
-
-// GetJSON404 returns the response for an HTTP 404 `application/json` response
-func (r GetStockbackPromoStatusResponse) GetJSON404() *DataApiError {
-	return r.JSON404
-}
-
-// GetJSON500 returns the response for an HTTP 500 `application/json` response
-func (r GetStockbackPromoStatusResponse) GetJSON500() *DataApiError {
-	return r.JSON500
-}
-
-// GetJSON503 returns the response for an HTTP 503 `application/json` response
-func (r GetStockbackPromoStatusResponse) GetJSON503() *DataApiError {
-	return r.JSON503
-}
-
-// GetBody returns the raw response body bytes
-func (r GetStockbackPromoStatusResponse) GetBody() []byte {
-	return r.Body
-}
-
-// Status returns HTTPResponse.Status
-func (r GetStockbackPromoStatusResponse) Status() string {
-	if r.HTTPResponse != nil {
-		return r.HTTPResponse.Status
-	}
-	return http.StatusText(0)
-}
-
-// StatusCode returns HTTPResponse.StatusCode
-func (r GetStockbackPromoStatusResponse) StatusCode() int {
-	if r.HTTPResponse != nil {
-		return r.HTTPResponse.StatusCode
-	}
-	return 0
-}
-
-// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
-func (r GetStockbackPromoStatusResponse) ContentType() string {
-	if r.HTTPResponse != nil {
-		return r.HTTPResponse.Header.Get("Content-Type")
-	}
-	return ""
-}
-
-// ListStrategyPromptsResponse200Headers the declared response headers of an HTTP 200 response for ListStrategyPrompts
-type ListStrategyPromptsResponse200Headers struct {
-	CacheControl       *string
-	RateLimitLimit     *int
-	RateLimitPolicy    *string
-	RateLimitRemaining *int
-	RateLimitReset     *int
-}
-
-// ListStrategyPromptsResponse429Headers the declared response headers of an HTTP 429 response for ListStrategyPrompts
-type ListStrategyPromptsResponse429Headers struct {
-	RateLimitLimit     *int
-	RateLimitPolicy    *string
-	RateLimitRemaining *int
-	RateLimitReset     *int
-	RetryAfter         *int
-}
-
-// ListStrategyPromptsResponse503Headers the declared response headers of an HTTP 503 response for ListStrategyPrompts
-type ListStrategyPromptsResponse503Headers struct {
-	CacheControl *string
-}
-
-type ListStrategyPromptsResponse struct {
-	Body         []byte
-	HTTPResponse *http.Response
-	// JSON200 the response for an HTTP 200 `application/json` response
-	JSON200 *StrategyPromptCatalog
-	// JSON503 the response for an HTTP 503 `application/json` response
-	JSON503 *DataApiError
-	// Headers200 the parsed response headers for an HTTP 200 response
-	Headers200 *ListStrategyPromptsResponse200Headers
-	// Headers429 the parsed response headers for an HTTP 429 response
-	Headers429 *ListStrategyPromptsResponse429Headers
-	// Headers503 the parsed response headers for an HTTP 503 response
-	Headers503 *ListStrategyPromptsResponse503Headers
-}
-
-// GetJSON200 returns the response for an HTTP 200 `application/json` response
-func (r ListStrategyPromptsResponse) GetJSON200() *StrategyPromptCatalog {
-	return r.JSON200
-}
-
-// GetJSON503 returns the response for an HTTP 503 `application/json` response
-func (r ListStrategyPromptsResponse) GetJSON503() *DataApiError {
-	return r.JSON503
-}
-
-// GetBody returns the raw response body bytes
-func (r ListStrategyPromptsResponse) GetBody() []byte {
-	return r.Body
-}
-
-// Status returns HTTPResponse.Status
-func (r ListStrategyPromptsResponse) Status() string {
-	if r.HTTPResponse != nil {
-		return r.HTTPResponse.Status
-	}
-	return http.StatusText(0)
-}
-
-// StatusCode returns HTTPResponse.StatusCode
-func (r ListStrategyPromptsResponse) StatusCode() int {
-	if r.HTTPResponse != nil {
-		return r.HTTPResponse.StatusCode
-	}
-	return 0
-}
-
-// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
-func (r ListStrategyPromptsResponse) ContentType() string {
-	if r.HTTPResponse != nil {
-		return r.HTTPResponse.Header.Get("Content-Type")
-	}
-	return ""
-}
-
-// GetStrategyPromptResponse200Headers the declared response headers of an HTTP 200 response for GetStrategyPrompt
-type GetStrategyPromptResponse200Headers struct {
-	CacheControl       *string
-	RateLimitLimit     *int
-	RateLimitPolicy    *string
-	RateLimitRemaining *int
-	RateLimitReset     *int
-}
-
-// GetStrategyPromptResponse429Headers the declared response headers of an HTTP 429 response for GetStrategyPrompt
-type GetStrategyPromptResponse429Headers struct {
-	RateLimitLimit     *int
-	RateLimitPolicy    *string
-	RateLimitRemaining *int
-	RateLimitReset     *int
-	RetryAfter         *int
-}
-
-type GetStrategyPromptResponse struct {
-	Body         []byte
-	HTTPResponse *http.Response
-	// JSON200 the response for an HTTP 200 `application/json` response
-	JSON200 *StrategyPrompt
-	// JSON400 the response for an HTTP 400 `application/json` response
-	JSON400 *DataApiError
-	// JSON404 the response for an HTTP 404 `application/json` response
-	JSON404 *DataApiError
-	// JSON500 the response for an HTTP 500 `application/json` response
-	JSON500 *DataApiError
-	// JSON503 the response for an HTTP 503 `application/json` response
-	JSON503 *DataApiError
-	// Headers200 the parsed response headers for an HTTP 200 response
-	Headers200 *GetStrategyPromptResponse200Headers
-	// Headers429 the parsed response headers for an HTTP 429 response
-	Headers429 *GetStrategyPromptResponse429Headers
-}
-
-// GetJSON200 returns the response for an HTTP 200 `application/json` response
-func (r GetStrategyPromptResponse) GetJSON200() *StrategyPrompt {
-	return r.JSON200
-}
-
-// GetJSON400 returns the response for an HTTP 400 `application/json` response
-func (r GetStrategyPromptResponse) GetJSON400() *DataApiError {
-	return r.JSON400
-}
-
-// GetJSON404 returns the response for an HTTP 404 `application/json` response
-func (r GetStrategyPromptResponse) GetJSON404() *DataApiError {
-	return r.JSON404
-}
-
-// GetJSON500 returns the response for an HTTP 500 `application/json` response
-func (r GetStrategyPromptResponse) GetJSON500() *DataApiError {
-	return r.JSON500
-}
-
-// GetJSON503 returns the response for an HTTP 503 `application/json` response
-func (r GetStrategyPromptResponse) GetJSON503() *DataApiError {
-	return r.JSON503
-}
-
-// GetBody returns the raw response body bytes
-func (r GetStrategyPromptResponse) GetBody() []byte {
-	return r.Body
-}
-
-// Status returns HTTPResponse.Status
-func (r GetStrategyPromptResponse) Status() string {
-	if r.HTTPResponse != nil {
-		return r.HTTPResponse.Status
-	}
-	return http.StatusText(0)
-}
-
-// StatusCode returns HTTPResponse.StatusCode
-func (r GetStrategyPromptResponse) StatusCode() int {
-	if r.HTTPResponse != nil {
-		return r.HTTPResponse.StatusCode
-	}
-	return 0
-}
-
-// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
-func (r GetStrategyPromptResponse) ContentType() string {
-	if r.HTTPResponse != nil {
-		return r.HTTPResponse.Header.Get("Content-Type")
-	}
-	return ""
-}
-
 // GetImpressionsTopassetsUserByGcidResponse200Headers the declared response headers of an HTTP 200 response for GetImpressionsTopassetsUserByGcid
 type GetImpressionsTopassetsUserByGcidResponse200Headers struct {
 	RateLimitLimit     *int
@@ -34017,68 +31937,6 @@ func (r GetImpressionsTopassetsUserByGcidResponse) StatusCode() int {
 
 // ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
 func (r GetImpressionsTopassetsUserByGcidResponse) ContentType() string {
-	if r.HTTPResponse != nil {
-		return r.HTTPResponse.Header.Get("Content-Type")
-	}
-	return ""
-}
-
-// GetKeydataByApplicationResponse200Headers the declared response headers of an HTTP 200 response for GetKeydataByApplication
-type GetKeydataByApplicationResponse200Headers struct {
-	RateLimitLimit     *int
-	RateLimitPolicy    *string
-	RateLimitRemaining *int
-	RateLimitReset     *int
-}
-
-// GetKeydataByApplicationResponse429Headers the declared response headers of an HTTP 429 response for GetKeydataByApplication
-type GetKeydataByApplicationResponse429Headers struct {
-	RateLimitLimit     *int
-	RateLimitPolicy    *string
-	RateLimitRemaining *int
-	RateLimitReset     *int
-	RetryAfter         *int
-}
-
-type GetKeydataByApplicationResponse struct {
-	Body         []byte
-	HTTPResponse *http.Response
-	// JSON200 the response for an HTTP 200 `application/json` response
-	JSON200 *BetaTestKeydataResponse
-	// Headers200 the parsed response headers for an HTTP 200 response
-	Headers200 *GetKeydataByApplicationResponse200Headers
-	// Headers429 the parsed response headers for an HTTP 429 response
-	Headers429 *GetKeydataByApplicationResponse429Headers
-}
-
-// GetJSON200 returns the response for an HTTP 200 `application/json` response
-func (r GetKeydataByApplicationResponse) GetJSON200() *BetaTestKeydataResponse {
-	return r.JSON200
-}
-
-// GetBody returns the raw response body bytes
-func (r GetKeydataByApplicationResponse) GetBody() []byte {
-	return r.Body
-}
-
-// Status returns HTTPResponse.Status
-func (r GetKeydataByApplicationResponse) Status() string {
-	if r.HTTPResponse != nil {
-		return r.HTTPResponse.Status
-	}
-	return http.StatusText(0)
-}
-
-// StatusCode returns HTTPResponse.StatusCode
-func (r GetKeydataByApplicationResponse) StatusCode() int {
-	if r.HTTPResponse != nil {
-		return r.HTTPResponse.StatusCode
-	}
-	return 0
-}
-
-// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
-func (r GetKeydataByApplicationResponse) ContentType() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Header.Get("Content-Type")
 	}
@@ -44611,147 +42469,6 @@ func (c *ClientWithResponses) GetCuratedListsWithResponse(ctx context.Context, p
 	return ParseGetCuratedListsResponse(rsp)
 }
 
-// GetPriceCandlesWithResponse Get price candles for an instrument
-//
-// **Rate limit:** 120 requests per 60 seconds. This is a **shared quota** — the same budget is consumed by a group of related endpoints, so calling any of them reduces what is left for the others (you cannot call each at the full rate independently). Endpoints sharing this quota:
-// - `GET /api/v1/data/instruments/{instrumentId}/candles/coverage`
-//
-// ---
-//
-// Full-history OHLC candles for one instrument and interval, from a public view built and kept current by a DataPlatform job. Not user-scoped: identical for every caller for the same instrument and parameters. A range without `from` returns the most recent slice; a slice covers at most 10,080 periods of the interval (7 days of 1m, up to all history for 1d/1w), and a longer range is paged with the keyset `cursor` in `pagination.nextCursor`. An instrument with no data for the interval, or one etoro shows internally only, returns 200 with an empty `results` array, not 404. Call the coverage endpoint first to find a range that has data.
-//
-// Returns a wrapper object for the known response body format(s).
-//
-// Corresponds with GET /api/v1/data/instruments/{instrumentId}/candles (the `GetPriceCandles` operationId).
-func (c *ClientWithResponses) GetPriceCandlesWithResponse(ctx context.Context, instrumentId int32, params *GetPriceCandlesParams, reqEditors ...RequestEditorFn) (*GetPriceCandlesResponse, error) {
-	rsp, err := c.GetPriceCandles(ctx, instrumentId, params, reqEditors...)
-	if err != nil {
-		return nil, err
-	}
-	return ParseGetPriceCandlesResponse(rsp)
-}
-
-// GetPriceCandleCoverageWithResponse Get where price candles exist for an instrument
-//
-// **Rate limit:** 120 requests per 60 seconds. This is a **shared quota** — the same budget is consumed by a group of related endpoints, so calling any of them reduces what is left for the others (you cannot call each at the full rate independently). Endpoints sharing this quota:
-// - `GET /api/v1/data/instruments/{instrumentId}/candles`
-//
-// ---
-//
-// Returns, per interval, the oldest and newest candle, how many exist, and when the daily load last refreshed them. Call it before requesting candles to pick an interval and a range that has data: history can span more than 15 years, and ranges outside it return empty pages. Not user-scoped. An instrument with no data, or one etoro shows internally only, returns an empty `intervals` list, not a 404.
-//
-// Returns a wrapper object for the known response body format(s).
-//
-// Corresponds with GET /api/v1/data/instruments/{instrumentId}/candles/coverage (the `GetPriceCandleCoverage` operationId).
-func (c *ClientWithResponses) GetPriceCandleCoverageWithResponse(ctx context.Context, instrumentId int32, params *GetPriceCandleCoverageParams, reqEditors ...RequestEditorFn) (*GetPriceCandleCoverageResponse, error) {
-	rsp, err := c.GetPriceCandleCoverage(ctx, instrumentId, params, reqEditors...)
-	if err != nil {
-		return nil, err
-	}
-	return ParseGetPriceCandleCoverageResponse(rsp)
-}
-
-// GetClosedPositionEventsHistoryWithResponse Get the caller's closed position event history counts
-//
-// **Rate limit:** 60 requests per 60 seconds. This is the **default shared quota** — it is shared with every other endpoint that has no dedicated limit, so requests across those endpoints all draw from the same budget.
-//
-// ---
-//
-// Returns the calling customer's historical count of closed position events, broken down by close year and asset type, one entry per (closeYear, assetType) combination sorted ascending by year then asset type. This is user-scoped: the caller is identified by their own gateway-issued GCID, not a path or query parameter, so it always answers for 'me'. Results are returned under `results` with a `pagination` block; a customer with no closed-position history returns 200 with an empty `results` array, not 404 - there is no distinguishable 'not found' state for this endpoint.
-//
-// Returns a wrapper object for the known response body format(s).
-//
-// Corresponds with GET /api/v1/data/positions/closed-events/history (the `GetClosedPositionEventsHistory` operationId).
-func (c *ClientWithResponses) GetClosedPositionEventsHistoryWithResponse(ctx context.Context, params *GetClosedPositionEventsHistoryParams, reqEditors ...RequestEditorFn) (*GetClosedPositionEventsHistoryResponse, error) {
-	rsp, err := c.GetClosedPositionEventsHistory(ctx, params, reqEditors...)
-	if err != nil {
-		return nil, err
-	}
-	return ParseGetClosedPositionEventsHistoryResponse(rsp)
-}
-
-// GetStockbackPaymentsWithResponse Get Stockback Payments
-//
-// **Rate limit:** 60 requests per 60 seconds. This is the **default shared quota** — it is shared with every other endpoint that has no dedicated limit, so requests across those endpoints all draw from the same budget.
-//
-// ---
-//
-// Retrieves information about the rewards given to the calling user as part of the 4% Card Promo stock-back promotion. The data is returned as a list of individual reward events, each with the date the reward was given, the stock name, and the amount in USD.
-//
-// Rewards fall into two types:
-// - **Stock reward (airdrop)** — stock deposited directly into the user's account
-// - **Cash reward** — paid when the user is unable to receive a stock airdrop, or in case the user is a Popular Investor (PI)
-//
-// This is user-scoped: the caller is identified by their own gateway-issued GCID, not a path or query parameter, so it always answers for 'me'. Results are returned under `results` with a `pagination` block; a customer with no payments returns 200 with an empty `results` array, not 404.
-//
-// Returns a wrapper object for the known response body format(s).
-//
-// Corresponds with GET /api/v1/data/stockback/payments (the `GetStockbackPayments` operationId).
-func (c *ClientWithResponses) GetStockbackPaymentsWithResponse(ctx context.Context, params *GetStockbackPaymentsParams, reqEditors ...RequestEditorFn) (*GetStockbackPaymentsResponse, error) {
-	rsp, err := c.GetStockbackPayments(ctx, params, reqEditors...)
-	if err != nil {
-		return nil, err
-	}
-	return ParseGetStockbackPaymentsResponse(rsp)
-}
-
-// GetStockbackPromoStatusWithResponse Get the caller's StockBack/Cashback promo status
-//
-// **Rate limit:** 60 requests per 60 seconds. This is the **default shared quota** — it is shared with every other endpoint that has no dedicated limit, so requests across those endpoints all draw from the same budget.
-//
-// ---
-//
-// Returns the calling customer's current StockBack/Cashback promo enrollment and lifetime USD reward figures - opted-in status, selected stock, professional-investor status, reward channel, club tier, country, this month's expected reward, and lifetime StockBack/Cashback/total USD earned. This is user-scoped: the caller is identified by their own gateway-issued GCID, not a path or query parameter, so it always answers for 'me'. A customer who is not (or not yet) enrolled in the promo still returns 200, with every value field null, rather than 404 - a 404 means no row exists for this GCID at all, which is a data-completeness gap, not simply 'not enrolled'.
-//
-// Returns a wrapper object for the known response body format(s).
-//
-// Corresponds with GET /api/v1/data/stockback/promo-status (the `GetStockbackPromoStatus` operationId).
-func (c *ClientWithResponses) GetStockbackPromoStatusWithResponse(ctx context.Context, params *GetStockbackPromoStatusParams, reqEditors ...RequestEditorFn) (*GetStockbackPromoStatusResponse, error) {
-	rsp, err := c.GetStockbackPromoStatus(ctx, params, reqEditors...)
-	if err != nil {
-		return nil, err
-	}
-	return ParseGetStockbackPromoStatusResponse(rsp)
-}
-
-// ListStrategyPromptsWithResponse List published strategy prompts
-//
-// **Rate limit:** 60 requests per 60 seconds. This is the **default shared quota** — it is shared with every other endpoint that has no dedicated limit, so requests across those endpoints all draw from the same budget.
-//
-// ---
-//
-// Returns every strategy prompt approved for publication, as an integer id and a one-line description, ordered by id. Call this first, then fetch one id to get the XML prompt another AI should run. Draft and in-review strategies are omitted. An empty results array means nothing is published yet, not an error. These are hypothetical research templates, not live trading instructions or investment advice. Not user-scoped: the same catalog for every caller.
-//
-// Returns a wrapper object for the known response body format(s).
-//
-// Corresponds with GET /api/v1/data/strategy-prompts (the `ListStrategyPrompts` operationId).
-func (c *ClientWithResponses) ListStrategyPromptsWithResponse(ctx context.Context, params *ListStrategyPromptsParams, reqEditors ...RequestEditorFn) (*ListStrategyPromptsResponse, error) {
-	rsp, err := c.ListStrategyPrompts(ctx, params, reqEditors...)
-	if err != nil {
-		return nil, err
-	}
-	return ParseListStrategyPromptsResponse(rsp)
-}
-
-// GetStrategyPromptWithResponse Get one published strategy prompt
-//
-// **Rate limit:** 60 requests per 60 seconds. This is the **default shared quota** — it is shared with every other endpoint that has no dedicated limit, so requests across those endpoints all draw from the same budget.
-//
-// ---
-//
-// Returns the XML research prompt for one published strategy, for another AI to run as a hypothetical backtest template. It is not a live trading instruction and not investment advice. Take the id from the catalog. An unknown id, or a strategy that is not published, returns 404. Not user-scoped.
-//
-// Returns a wrapper object for the known response body format(s).
-//
-// Corresponds with GET /api/v1/data/strategy-prompts/{id} (the `GetStrategyPrompt` operationId).
-func (c *ClientWithResponses) GetStrategyPromptWithResponse(ctx context.Context, id int32, params *GetStrategyPromptParams, reqEditors ...RequestEditorFn) (*GetStrategyPromptResponse, error) {
-	rsp, err := c.GetStrategyPrompt(ctx, id, params, reqEditors...)
-	if err != nil {
-		return nil, err
-	}
-	return ParseGetStrategyPromptResponse(rsp)
-}
-
 // GetImpressionsTopassetsUserByGcidWithResponse Get top assets for a user
 //
 // **Rate limit:** 60 requests per 60 seconds. This is the **default shared quota** — it is shared with every other endpoint that has no dedicated limit, so requests across those endpoints all draw from the same budget.
@@ -44769,25 +42486,6 @@ func (c *ClientWithResponses) GetImpressionsTopassetsUserByGcidWithResponse(ctx 
 		return nil, err
 	}
 	return ParseGetImpressionsTopassetsUserByGcidResponse(rsp)
-}
-
-// GetKeydataByApplicationWithResponse Get application key data
-//
-// **Rate limit:** 60 requests per 60 seconds. This is the **default shared quota** — it is shared with every other endpoint that has no dedicated limit, so requests across those endpoints all draw from the same budget.
-//
-// ---
-//
-// Returns the key/value data configured for the given application.
-//
-// Returns a wrapper object for the known response body format(s).
-//
-// Corresponds with GET /api/v1/keydata/{application} (the `GetKeydataByApplication` operationId).
-func (c *ClientWithResponses) GetKeydataByApplicationWithResponse(ctx context.Context, application string, params *GetKeydataByApplicationParams, reqEditors ...RequestEditorFn) (*GetKeydataByApplicationResponse, error) {
-	rsp, err := c.GetKeydataByApplication(ctx, application, params, reqEditors...)
-	if err != nil {
-		return nil, err
-	}
-	return ParseGetKeydataByApplicationResponse(rsp)
 }
 
 // GetMarketDataExchangesWithResponse List supported exchanges
@@ -45791,6 +43489,8 @@ func (c *ClientWithResponses) CreateMySubAccountWithResponse(ctx context.Context
 // - `POST /api/v2/trading/execution/demo/orders`
 // - `POST /api/v3/trading/execution/demo/orders`
 //
+// **Higher limits for etoro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the etoro Club of the user the request is made for.
+//
 // ---
 //
 // This endpoint allows traders to close an entire position or a portion of it at the current market rate. If `UnitsToDeduct` is provided, only the specified portion will be closed. If `UnitsToDeduct` is omitted or set to null, the full position will be closed. A 200 response means the close order was submitted, not that the position was closed. Confirm the outcome with GET /api/v1/trading/info/demo/close-orders/{orderId}, using the orderID returned under orderForClose.
@@ -45819,6 +43519,8 @@ func (c *ClientWithResponses) CreateTradingExecutionDemoMarketCloseOrdersPositio
 // - `POST /api/v1/trading/execution/demo/market-open-orders/by-units`
 // - `POST /api/v2/trading/execution/demo/orders`
 // - `POST /api/v3/trading/execution/demo/orders`
+//
+// **Higher limits for etoro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the etoro Club of the user the request is made for.
 //
 // ---
 //
@@ -45849,6 +43551,8 @@ func (c *ClientWithResponses) CreateTradingExecutionDemoMarketCloseOrdersPositio
 // - `POST /api/v2/trading/execution/demo/orders`
 // - `POST /api/v3/trading/execution/demo/orders`
 //
+// **Higher limits for etoro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the etoro Club of the user the request is made for.
+//
 // ---
 //
 // This endpoint allows traders to cancel a previously placed market order for close before execution. If the order has already been processed, cancellation will not be possible. A 200 response confirms the cancellation request was received, not that the order was cancelled. Confirm with GET /api/v1/trading/info/demo/close-orders/{orderId}, using the orderId of the close order you tried to cancel. If the DELETE response is lost (timeout or network error), do not resend the cancel - poll that GET endpoint with the same orderId. Units reported as executed in its positions[] array were closed before the cancel took effect; the remainder was not closed. No executed entries in positions[] means nothing was closed. Poll until statusID is terminal: 7 (CANCELED) = cancelled with nothing executed, 9 (CANCELED_PARTIALLY_FILLED) = cancelled after a partial fill (executed units in positions[]), 3 (FILLED) = fully executed before the cancel; 1, 2, 5, 6 and 11 are still pending.
@@ -45877,6 +43581,8 @@ func (c *ClientWithResponses) DeleteTradingExecutionDemoMarketCloseOrdersByOrder
 // - `POST /api/v1/trading/execution/market-open-orders/by-units`
 // - `POST /api/v2/trading/execution/orders`
 // - `POST /api/v3/trading/execution/orders`
+//
+// **Higher limits for etoro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the etoro Club of the user the request is made for.
 //
 // ---
 //
@@ -45907,6 +43613,8 @@ func (c *ClientWithResponses) CreateTradingExecutionMarketCloseOrdersPositionsBy
 // - `POST /api/v2/trading/execution/orders`
 // - `POST /api/v3/trading/execution/orders`
 //
+// **Higher limits for etoro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the etoro Club of the user the request is made for.
+//
 // ---
 //
 // This endpoint allows traders to close an entire position or a portion of it at the current market rate. If `UnitsToDeduct` is provided, only the specified portion will be closed. If `UnitsToDeduct` is omitted or set to null, the full position will be closed. A 200 response means the close order was submitted, not that the position was closed. Confirm the outcome with GET /api/v1/trading/info/real/close-orders/{orderId}, using the orderID returned under orderForClose.
@@ -45935,6 +43643,8 @@ func (c *ClientWithResponses) CreateTradingExecutionMarketCloseOrdersPositionsBy
 // - `POST /api/v1/trading/execution/market-open-orders/by-units`
 // - `POST /api/v2/trading/execution/orders`
 // - `POST /api/v3/trading/execution/orders`
+//
+// **Higher limits for etoro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the etoro Club of the user the request is made for.
 //
 // ---
 //
@@ -47668,6 +45378,8 @@ func (c *ClientWithResponses) UpdateDemoPositionWithResponse(ctx context.Context
 // - `POST /api/v1/trading/execution/demo/market-open-orders/by-units`
 // - `POST /api/v3/trading/execution/demo/orders`
 //
+// **Higher limits for etoro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the etoro Club of the user the request is made for.
+//
 // ---
 //
 // This endpoint allows traders to place an order. Leverage, stop-loss, and take-profit settings can be applied. Order size must use exactly one of amount, units, or contracts. For open orders the instrument must be identified by exactly one of symbol or instrumentId - providing both is rejected. A stopLossRate is required when leverage is greater than 1, when transaction is sellShort, when settlementType is realFutures, or when stopLossType is trailing. Only the buy and sellShort transactions are currently supported. A unique X-Request-Id header (GUID) is required for idempotency. Currently only orders to open a position are supported. On this v2 create path, settlementType remains optional (stricter settlementType rules apply only on v3). A 200 response means the order was accepted for processing, not that it was executed. Confirm the outcome with GET /api/v2/trading/info/demo/orders:lookup, passing the returned orderId - or referenceId, which echoes your X-Request-Id and is the only handle you have if this response is lost. In that response, status.id 3 (Filled) and 5 (PartiallyFilled) mean the order executed; 4 (Rejected) and 10 (RejectedPartiallyFilled) carry the reason in status.errorCode and status.errorMessage; 1 (Received), 2 (Placed), 11 (WaitingForMarket) and 12 (PendingTriggeredRate) are still in flight and should be polled again. positionExecutions lists the positionId values the order produced.
@@ -47696,6 +45408,8 @@ func (c *ClientWithResponses) CreateTradingExecutionDemoOrdersWithBodyWithRespon
 // - `POST /api/v1/trading/execution/demo/market-open-orders/by-amount`
 // - `POST /api/v1/trading/execution/demo/market-open-orders/by-units`
 // - `POST /api/v3/trading/execution/demo/orders`
+//
+// **Higher limits for etoro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the etoro Club of the user the request is made for.
 //
 // ---
 //
@@ -47726,6 +45440,8 @@ func (c *ClientWithResponses) CreateTradingExecutionDemoOrdersWithResponse(ctx c
 // - `POST /api/v2/trading/execution/demo/orders`
 // - `POST /api/v3/trading/execution/demo/orders`
 //
+// **Higher limits for etoro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the etoro Club of the user the request is made for.
+//
 // ---
 //
 // This endpoint sends a cancellation request to cancel an order before execution. An order can be cancelled if it is waiting for the market to open, or for the trigger rate to be published (MIT orders). The cancellation request may be successful, and the order is cancelled, or unsuccessful, and the order is not cancelled. This operation is idempotent when the order is already closed or cancelled. A 200 response confirms the cancellation request was accepted, not that the order was cancelled - it may already have executed. Confirm with GET /api/v2/trading/info/demo/orders:lookup: status.id 7 (Canceled) or 9 (CanceledPartiallyFilled) means the cancellation took effect, while 6 (PendingCancel) means it is still being processed.
@@ -47754,6 +45470,8 @@ func (c *ClientWithResponses) DeleteTradingExecutionDemoOrdersByOrderIdWithRespo
 // - `POST /api/v1/trading/execution/market-open-orders/by-amount`
 // - `POST /api/v1/trading/execution/market-open-orders/by-units`
 // - `POST /api/v3/trading/execution/orders`
+//
+// **Higher limits for etoro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the etoro Club of the user the request is made for.
 //
 // ---
 //
@@ -47784,6 +45502,8 @@ func (c *ClientWithResponses) CreateTradingExecutionOrdersWithBodyWithResponse(c
 // - `POST /api/v1/trading/execution/market-open-orders/by-units`
 // - `POST /api/v3/trading/execution/orders`
 //
+// **Higher limits for etoro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the etoro Club of the user the request is made for.
+//
 // ---
 //
 // This endpoint allows traders to place an order. Leverage, stop-loss, and take-profit settings can be applied. Order size must use exactly one of amount, units, or contracts. For open orders the instrument must be identified by exactly one of symbol or instrumentId - providing both is rejected. A stopLossRate is required when leverage is greater than 1, when transaction is sellShort, when settlementType is realFutures, or when stopLossType is trailing. Only the buy and sellShort transactions are currently supported. A unique X-Request-Id header (GUID) is required for idempotency. Currently only orders to open a position are supported. On this v2 create path, settlementType remains optional (stricter settlementType rules apply only on v3). A 200 response means the order was accepted for processing, not that it was executed. Confirm the outcome with GET /api/v2/trading/info/orders:lookup, passing the returned orderId - or referenceId, which echoes your X-Request-Id and is the only handle you have if this response is lost. In that response, status.id 3 (Filled) and 5 (PartiallyFilled) mean the order executed; 4 (Rejected) and 10 (RejectedPartiallyFilled) carry the reason in status.errorCode and status.errorMessage; 1 (Received), 2 (Placed), 11 (WaitingForMarket) and 12 (PendingTriggeredRate) are still in flight and should be polled again. positionExecutions lists the positionId values the order produced.
@@ -47812,6 +45532,8 @@ func (c *ClientWithResponses) CreateTradingExecutionOrdersWithResponse(ctx conte
 // - `POST /api/v1/trading/execution/market-open-orders/by-units`
 // - `POST /api/v2/trading/execution/orders`
 // - `POST /api/v3/trading/execution/orders`
+//
+// **Higher limits for etoro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the etoro Club of the user the request is made for.
 //
 // ---
 //
@@ -47908,6 +45630,8 @@ func (c *ClientWithResponses) GetCostDemoWithResponse(ctx context.Context, param
 //
 // **Rate limit:** 20 requests per 60 seconds. This is a **dedicated** limit for this endpoint — it is **not shared** with (pooled across) any other endpoint, so the full rate is available to this endpoint alone.
 //
+// **Higher limits for etoro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the etoro Club of the user the request is made for.
+//
 // ---
 //
 // Returns per-instrument trading configuration for the authenticated account - position limits, permitted order types, stop-loss and take-profit boundaries, and available leverage by settlement type and direction. Instruments not found are listed in notFoundInstrumentIds and notFoundSymbols. At least one of instrumentIds or symbols must be supplied; the combined length must not exceed 100 instruments. This configuration changes rarely for a given instrument and account, so call it once and reuse the result for the rest of the session instead of re-querying before every order.
@@ -47926,6 +45650,8 @@ func (c *ClientWithResponses) GetInstrumentEligibilityDemoWithBodyWithResponse(c
 // GetInstrumentEligibilityDemoWithResponse Check instrument trading eligibility
 //
 // **Rate limit:** 20 requests per 60 seconds. This is a **dedicated** limit for this endpoint — it is **not shared** with (pooled across) any other endpoint, so the full rate is available to this endpoint alone.
+//
+// **Higher limits for etoro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the etoro Club of the user the request is made for.
 //
 // ---
 //
@@ -47988,6 +45714,8 @@ func (c *ClientWithResponses) GetTradingInfoDemoOrdersLookupWithResponse(ctx con
 //
 // **Rate limit:** 20 requests per 60 seconds. This is a **dedicated** limit for this endpoint — it is **not shared** with (pooled across) any other endpoint, so the full rate is available to this endpoint alone.
 //
+// **Higher limits for etoro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the etoro Club of the user the request is made for.
+//
 // ---
 //
 // Returns per-instrument trading configuration for the authenticated account - position limits, permitted order types, stop-loss and take-profit boundaries, and available leverage by settlement type and direction. Instruments not found are listed in notFoundInstrumentIds and notFoundSymbols. At least one of instrumentIds or symbols must be supplied; the combined length must not exceed 100 instruments. This configuration changes rarely for a given instrument and account, so call it once and reuse the result for the rest of the session instead of re-querying before every order.
@@ -48006,6 +45734,8 @@ func (c *ClientWithResponses) GetInstrumentEligibilityWithBodyWithResponse(ctx c
 // GetInstrumentEligibilityWithResponse Check instrument trading eligibility
 //
 // **Rate limit:** 20 requests per 60 seconds. This is a **dedicated** limit for this endpoint — it is **not shared** with (pooled across) any other endpoint, so the full rate is available to this endpoint alone.
+//
+// **Higher limits for etoro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the etoro Club of the user the request is made for.
 //
 // ---
 //
@@ -48154,6 +45884,8 @@ func (c *ClientWithResponses) GetWatchlistsV2WithResponse(ctx context.Context, p
 // - `POST /api/v1/trading/execution/demo/market-open-orders/by-units`
 // - `POST /api/v2/trading/execution/demo/orders`
 //
+// **Higher limits for etoro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the etoro Club of the user the request is made for.
+//
 // ---
 //
 // This endpoint allows traders to place an order. Leverage, stop-loss, and take-profit settings can be applied. Order size must use exactly one of amount, units, or contracts. For open orders the instrument must be identified by exactly one of symbol or instrumentId - providing both is rejected. A stopLossRate is required when leverage is greater than 1, when transaction is sellShort, when settlementType is realFutures, or when stopLossType is trailing. Only the buy and sellShort transactions are currently supported. A unique X-Request-Id header (GUID) is required for idempotency. Currently only orders to open a position are supported. On this v3 create path, settlementType is mandatory for non-MIT orders and must be omitted for MIT orders. A 202 response means the order was accepted for processing, not that it was executed. Confirm the outcome with GET /api/v2/trading/info/demo/orders:lookup, passing the returned orderId - or referenceId, which echoes your X-Request-Id and is the only handle you have if this response is lost. In that response, status.id 3 (Filled) and 5 (PartiallyFilled) mean the order executed; 4 (Rejected) and 10 (RejectedPartiallyFilled) carry the reason in status.errorCode and status.errorMessage; 1 (Received), 2 (Placed), 11 (WaitingForMarket) and 12 (PendingTriggeredRate) are still in flight and should be polled again. positionExecutions lists the positionId values the order produced.
@@ -48182,6 +45914,8 @@ func (c *ClientWithResponses) CreateTradingExecutionDemoOrdersV3WithBodyWithResp
 // - `POST /api/v1/trading/execution/demo/market-open-orders/by-amount`
 // - `POST /api/v1/trading/execution/demo/market-open-orders/by-units`
 // - `POST /api/v2/trading/execution/demo/orders`
+//
+// **Higher limits for etoro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the etoro Club of the user the request is made for.
 //
 // ---
 //
@@ -48212,6 +45946,8 @@ func (c *ClientWithResponses) CreateTradingExecutionDemoOrdersV3WithResponse(ctx
 // - `POST /api/v2/trading/execution/demo/orders`
 // - `POST /api/v3/trading/execution/demo/orders`
 //
+// **Higher limits for etoro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the etoro Club of the user the request is made for.
+//
 // ---
 //
 // This endpoint sends a cancellation request to cancel an order before execution. An order can be cancelled if it is waiting for the market to open, or for the trigger rate to be published (MIT orders). The cancellation request may be successful, and the order is cancelled, or unsuccessful, and the order is not cancelled. This operation is idempotent when the order is already closed or cancelled. A 202 response confirms the cancellation request was accepted, not that the order was cancelled - it may already have executed. Confirm with GET /api/v2/trading/info/demo/orders:lookup: status.id 7 (Canceled) or 9 (CanceledPartiallyFilled) means the cancellation took effect, while 6 (PendingCancel) means it is still being processed.
@@ -48240,6 +45976,8 @@ func (c *ClientWithResponses) DeleteTradingExecutionDemoOrdersByOrderIdV3WithRes
 // - `POST /api/v1/trading/execution/market-open-orders/by-amount`
 // - `POST /api/v1/trading/execution/market-open-orders/by-units`
 // - `POST /api/v2/trading/execution/orders`
+//
+// **Higher limits for etoro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the etoro Club of the user the request is made for.
 //
 // ---
 //
@@ -48270,6 +46008,8 @@ func (c *ClientWithResponses) CreateTradingExecutionOrdersV3WithBodyWithResponse
 // - `POST /api/v1/trading/execution/market-open-orders/by-units`
 // - `POST /api/v2/trading/execution/orders`
 //
+// **Higher limits for etoro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the etoro Club of the user the request is made for.
+//
 // ---
 //
 // This endpoint allows traders to place an order. Leverage, stop-loss, and take-profit settings can be applied. Order size must use exactly one of amount, units, or contracts. For open orders the instrument must be identified by exactly one of symbol or instrumentId - providing both is rejected. A stopLossRate is required when leverage is greater than 1, when transaction is sellShort, when settlementType is realFutures, or when stopLossType is trailing. Only the buy and sellShort transactions are currently supported. A unique X-Request-Id header (GUID) is required for idempotency. Currently only orders to open a position are supported. On this v3 create path, settlementType is mandatory for non-MIT orders and must be omitted for MIT orders. A 202 response means the order was accepted for processing, not that it was executed. Confirm the outcome with GET /api/v2/trading/info/orders:lookup, passing the returned orderId - or referenceId, which echoes your X-Request-Id and is the only handle you have if this response is lost. In that response, status.id 3 (Filled) and 5 (PartiallyFilled) mean the order executed; 4 (Rejected) and 10 (RejectedPartiallyFilled) carry the reason in status.errorCode and status.errorMessage; 1 (Received), 2 (Placed), 11 (WaitingForMarket) and 12 (PendingTriggeredRate) are still in flight and should be polled again. positionExecutions lists the positionId values the order produced.
@@ -48298,6 +46038,8 @@ func (c *ClientWithResponses) CreateTradingExecutionOrdersV3WithResponse(ctx con
 // - `POST /api/v1/trading/execution/market-open-orders/by-units`
 // - `POST /api/v2/trading/execution/orders`
 // - `POST /api/v3/trading/execution/orders`
+//
+// **Higher limits for etoro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the etoro Club of the user the request is made for.
 //
 // ---
 //
@@ -49762,1444 +47504,6 @@ func ParseGetCuratedListsResponse(rsp *http.Response) (*GetCuratedListsResponse,
 	return response, nil
 }
 
-// ParseGetPriceCandlesResponse parses an HTTP response from a GetPriceCandlesWithResponse call
-func ParseGetPriceCandlesResponse(rsp *http.Response) (*GetPriceCandlesResponse, error) {
-	bodyBytes, err := io.ReadAll(rsp.Body)
-	defer func() { _ = rsp.Body.Close() }()
-	if err != nil {
-		return nil, err
-	}
-
-	response := &GetPriceCandlesResponse{
-		Body:         bodyBytes,
-		HTTPResponse: rsp,
-	}
-
-	switch {
-	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
-		var dest PriceCandlesPage
-		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
-			return nil, err
-		}
-		response.JSON200 = &dest
-
-	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
-		var dest DataApiError
-		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
-			return nil, err
-		}
-		response.JSON400 = &dest
-
-	case rsp.StatusCode == 429:
-		break // No content-type
-
-	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 503:
-		var dest DataApiError
-		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
-			return nil, err
-		}
-		response.JSON503 = &dest
-
-	}
-
-	switch {
-	case rsp.StatusCode == 200:
-		var headers GetPriceCandlesResponse200Headers
-		if values := rsp.Header.Values("Cache-Control"); len(values) > 0 {
-			var value string
-			if err := runtime.BindStyledParameterWithOptions("simple", "Cache-Control", values[0], &value, runtime.BindStyledParameterOptions{ParamLocation: runtime.ParamLocationHeader, Explode: false, Required: false, Type: "string", Format: ""}); err != nil {
-				return nil, err
-			}
-			headers.CacheControl = &value
-		}
-		if values := rsp.Header.Values("RateLimit-Limit"); len(values) > 0 {
-			var value int
-			if err := runtime.BindStyledParameterWithOptions("simple", "RateLimit-Limit", values[0], &value, runtime.BindStyledParameterOptions{ParamLocation: runtime.ParamLocationHeader, Explode: false, Required: false, Type: "integer", Format: ""}); err != nil {
-				return nil, err
-			}
-			headers.RateLimitLimit = &value
-		}
-		if values := rsp.Header.Values("RateLimit-Policy"); len(values) > 0 {
-			var value string
-			if err := runtime.BindStyledParameterWithOptions("simple", "RateLimit-Policy", values[0], &value, runtime.BindStyledParameterOptions{ParamLocation: runtime.ParamLocationHeader, Explode: false, Required: false, Type: "string", Format: ""}); err != nil {
-				return nil, err
-			}
-			headers.RateLimitPolicy = &value
-		}
-		if values := rsp.Header.Values("RateLimit-Remaining"); len(values) > 0 {
-			var value int
-			if err := runtime.BindStyledParameterWithOptions("simple", "RateLimit-Remaining", values[0], &value, runtime.BindStyledParameterOptions{ParamLocation: runtime.ParamLocationHeader, Explode: false, Required: false, Type: "integer", Format: ""}); err != nil {
-				return nil, err
-			}
-			headers.RateLimitRemaining = &value
-		}
-		if values := rsp.Header.Values("RateLimit-Reset"); len(values) > 0 {
-			var value int
-			if err := runtime.BindStyledParameterWithOptions("simple", "RateLimit-Reset", values[0], &value, runtime.BindStyledParameterOptions{ParamLocation: runtime.ParamLocationHeader, Explode: false, Required: false, Type: "integer", Format: ""}); err != nil {
-				return nil, err
-			}
-			headers.RateLimitReset = &value
-		}
-		if values := rsp.Header.Values("X-Correlation-Id"); len(values) > 0 {
-			var value openapi_types.UUID
-			if err := runtime.BindStyledParameterWithOptions("simple", "X-Correlation-Id", values[0], &value, runtime.BindStyledParameterOptions{ParamLocation: runtime.ParamLocationHeader, Explode: false, Required: false, Type: "string", Format: "uuid"}); err != nil {
-				return nil, err
-			}
-			headers.XCorrelationId = &value
-		}
-		if values := rsp.Header.Values("X-Request-Id"); len(values) > 0 {
-			var value openapi_types.UUID
-			if err := runtime.BindStyledParameterWithOptions("simple", "X-Request-Id", values[0], &value, runtime.BindStyledParameterOptions{ParamLocation: runtime.ParamLocationHeader, Explode: false, Required: false, Type: "string", Format: "uuid"}); err != nil {
-				return nil, err
-			}
-			headers.XRequestId = &value
-		}
-		if values := rsp.Header.Values("X-Timestamp"); len(values) > 0 {
-			var value time.Time
-			if err := runtime.BindStyledParameterWithOptions("simple", "X-Timestamp", values[0], &value, runtime.BindStyledParameterOptions{ParamLocation: runtime.ParamLocationHeader, Explode: false, Required: false, Type: "string", Format: "date-time"}); err != nil {
-				return nil, err
-			}
-			headers.XTimestamp = &value
-		}
-		response.Headers200 = &headers
-	case rsp.StatusCode == 400:
-		var headers GetPriceCandlesResponse400Headers
-		if values := rsp.Header.Values("Cache-Control"); len(values) > 0 {
-			var value string
-			if err := runtime.BindStyledParameterWithOptions("simple", "Cache-Control", values[0], &value, runtime.BindStyledParameterOptions{ParamLocation: runtime.ParamLocationHeader, Explode: false, Required: false, Type: "string", Format: ""}); err != nil {
-				return nil, err
-			}
-			headers.CacheControl = &value
-		}
-		if values := rsp.Header.Values("X-Correlation-Id"); len(values) > 0 {
-			var value openapi_types.UUID
-			if err := runtime.BindStyledParameterWithOptions("simple", "X-Correlation-Id", values[0], &value, runtime.BindStyledParameterOptions{ParamLocation: runtime.ParamLocationHeader, Explode: false, Required: false, Type: "string", Format: "uuid"}); err != nil {
-				return nil, err
-			}
-			headers.XCorrelationId = &value
-		}
-		if values := rsp.Header.Values("X-Request-Id"); len(values) > 0 {
-			var value openapi_types.UUID
-			if err := runtime.BindStyledParameterWithOptions("simple", "X-Request-Id", values[0], &value, runtime.BindStyledParameterOptions{ParamLocation: runtime.ParamLocationHeader, Explode: false, Required: false, Type: "string", Format: "uuid"}); err != nil {
-				return nil, err
-			}
-			headers.XRequestId = &value
-		}
-		if values := rsp.Header.Values("X-Timestamp"); len(values) > 0 {
-			var value time.Time
-			if err := runtime.BindStyledParameterWithOptions("simple", "X-Timestamp", values[0], &value, runtime.BindStyledParameterOptions{ParamLocation: runtime.ParamLocationHeader, Explode: false, Required: false, Type: "string", Format: "date-time"}); err != nil {
-				return nil, err
-			}
-			headers.XTimestamp = &value
-		}
-		response.Headers400 = &headers
-	case rsp.StatusCode == 429:
-		var headers GetPriceCandlesResponse429Headers
-		if values := rsp.Header.Values("RateLimit-Limit"); len(values) > 0 {
-			var value int
-			if err := runtime.BindStyledParameterWithOptions("simple", "RateLimit-Limit", values[0], &value, runtime.BindStyledParameterOptions{ParamLocation: runtime.ParamLocationHeader, Explode: false, Required: false, Type: "integer", Format: ""}); err != nil {
-				return nil, err
-			}
-			headers.RateLimitLimit = &value
-		}
-		if values := rsp.Header.Values("RateLimit-Policy"); len(values) > 0 {
-			var value string
-			if err := runtime.BindStyledParameterWithOptions("simple", "RateLimit-Policy", values[0], &value, runtime.BindStyledParameterOptions{ParamLocation: runtime.ParamLocationHeader, Explode: false, Required: false, Type: "string", Format: ""}); err != nil {
-				return nil, err
-			}
-			headers.RateLimitPolicy = &value
-		}
-		if values := rsp.Header.Values("RateLimit-Remaining"); len(values) > 0 {
-			var value int
-			if err := runtime.BindStyledParameterWithOptions("simple", "RateLimit-Remaining", values[0], &value, runtime.BindStyledParameterOptions{ParamLocation: runtime.ParamLocationHeader, Explode: false, Required: false, Type: "integer", Format: ""}); err != nil {
-				return nil, err
-			}
-			headers.RateLimitRemaining = &value
-		}
-		if values := rsp.Header.Values("RateLimit-Reset"); len(values) > 0 {
-			var value int
-			if err := runtime.BindStyledParameterWithOptions("simple", "RateLimit-Reset", values[0], &value, runtime.BindStyledParameterOptions{ParamLocation: runtime.ParamLocationHeader, Explode: false, Required: false, Type: "integer", Format: ""}); err != nil {
-				return nil, err
-			}
-			headers.RateLimitReset = &value
-		}
-		if values := rsp.Header.Values("Retry-After"); len(values) > 0 {
-			var value int
-			if err := runtime.BindStyledParameterWithOptions("simple", "Retry-After", values[0], &value, runtime.BindStyledParameterOptions{ParamLocation: runtime.ParamLocationHeader, Explode: false, Required: false, Type: "integer", Format: ""}); err != nil {
-				return nil, err
-			}
-			headers.RetryAfter = &value
-		}
-		response.Headers429 = &headers
-	case rsp.StatusCode == 503:
-		var headers GetPriceCandlesResponse503Headers
-		if values := rsp.Header.Values("Cache-Control"); len(values) > 0 {
-			var value string
-			if err := runtime.BindStyledParameterWithOptions("simple", "Cache-Control", values[0], &value, runtime.BindStyledParameterOptions{ParamLocation: runtime.ParamLocationHeader, Explode: false, Required: false, Type: "string", Format: ""}); err != nil {
-				return nil, err
-			}
-			headers.CacheControl = &value
-		}
-		if values := rsp.Header.Values("X-Correlation-Id"); len(values) > 0 {
-			var value openapi_types.UUID
-			if err := runtime.BindStyledParameterWithOptions("simple", "X-Correlation-Id", values[0], &value, runtime.BindStyledParameterOptions{ParamLocation: runtime.ParamLocationHeader, Explode: false, Required: false, Type: "string", Format: "uuid"}); err != nil {
-				return nil, err
-			}
-			headers.XCorrelationId = &value
-		}
-		if values := rsp.Header.Values("X-Request-Id"); len(values) > 0 {
-			var value openapi_types.UUID
-			if err := runtime.BindStyledParameterWithOptions("simple", "X-Request-Id", values[0], &value, runtime.BindStyledParameterOptions{ParamLocation: runtime.ParamLocationHeader, Explode: false, Required: false, Type: "string", Format: "uuid"}); err != nil {
-				return nil, err
-			}
-			headers.XRequestId = &value
-		}
-		if values := rsp.Header.Values("X-Timestamp"); len(values) > 0 {
-			var value time.Time
-			if err := runtime.BindStyledParameterWithOptions("simple", "X-Timestamp", values[0], &value, runtime.BindStyledParameterOptions{ParamLocation: runtime.ParamLocationHeader, Explode: false, Required: false, Type: "string", Format: "date-time"}); err != nil {
-				return nil, err
-			}
-			headers.XTimestamp = &value
-		}
-		response.Headers503 = &headers
-	}
-
-	return response, nil
-}
-
-// ParseGetPriceCandleCoverageResponse parses an HTTP response from a GetPriceCandleCoverageWithResponse call
-func ParseGetPriceCandleCoverageResponse(rsp *http.Response) (*GetPriceCandleCoverageResponse, error) {
-	bodyBytes, err := io.ReadAll(rsp.Body)
-	defer func() { _ = rsp.Body.Close() }()
-	if err != nil {
-		return nil, err
-	}
-
-	response := &GetPriceCandleCoverageResponse{
-		Body:         bodyBytes,
-		HTTPResponse: rsp,
-	}
-
-	switch {
-	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
-		var dest PriceCandleCoverage
-		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
-			return nil, err
-		}
-		response.JSON200 = &dest
-
-	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
-		var dest DataApiError
-		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
-			return nil, err
-		}
-		response.JSON400 = &dest
-
-	case rsp.StatusCode == 429:
-		break // No content-type
-
-	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 503:
-		var dest DataApiError
-		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
-			return nil, err
-		}
-		response.JSON503 = &dest
-
-	}
-
-	switch {
-	case rsp.StatusCode == 200:
-		var headers GetPriceCandleCoverageResponse200Headers
-		if values := rsp.Header.Values("Cache-Control"); len(values) > 0 {
-			var value string
-			if err := runtime.BindStyledParameterWithOptions("simple", "Cache-Control", values[0], &value, runtime.BindStyledParameterOptions{ParamLocation: runtime.ParamLocationHeader, Explode: false, Required: false, Type: "string", Format: ""}); err != nil {
-				return nil, err
-			}
-			headers.CacheControl = &value
-		}
-		if values := rsp.Header.Values("RateLimit-Limit"); len(values) > 0 {
-			var value int
-			if err := runtime.BindStyledParameterWithOptions("simple", "RateLimit-Limit", values[0], &value, runtime.BindStyledParameterOptions{ParamLocation: runtime.ParamLocationHeader, Explode: false, Required: false, Type: "integer", Format: ""}); err != nil {
-				return nil, err
-			}
-			headers.RateLimitLimit = &value
-		}
-		if values := rsp.Header.Values("RateLimit-Policy"); len(values) > 0 {
-			var value string
-			if err := runtime.BindStyledParameterWithOptions("simple", "RateLimit-Policy", values[0], &value, runtime.BindStyledParameterOptions{ParamLocation: runtime.ParamLocationHeader, Explode: false, Required: false, Type: "string", Format: ""}); err != nil {
-				return nil, err
-			}
-			headers.RateLimitPolicy = &value
-		}
-		if values := rsp.Header.Values("RateLimit-Remaining"); len(values) > 0 {
-			var value int
-			if err := runtime.BindStyledParameterWithOptions("simple", "RateLimit-Remaining", values[0], &value, runtime.BindStyledParameterOptions{ParamLocation: runtime.ParamLocationHeader, Explode: false, Required: false, Type: "integer", Format: ""}); err != nil {
-				return nil, err
-			}
-			headers.RateLimitRemaining = &value
-		}
-		if values := rsp.Header.Values("RateLimit-Reset"); len(values) > 0 {
-			var value int
-			if err := runtime.BindStyledParameterWithOptions("simple", "RateLimit-Reset", values[0], &value, runtime.BindStyledParameterOptions{ParamLocation: runtime.ParamLocationHeader, Explode: false, Required: false, Type: "integer", Format: ""}); err != nil {
-				return nil, err
-			}
-			headers.RateLimitReset = &value
-		}
-		if values := rsp.Header.Values("X-Correlation-Id"); len(values) > 0 {
-			var value openapi_types.UUID
-			if err := runtime.BindStyledParameterWithOptions("simple", "X-Correlation-Id", values[0], &value, runtime.BindStyledParameterOptions{ParamLocation: runtime.ParamLocationHeader, Explode: false, Required: false, Type: "string", Format: "uuid"}); err != nil {
-				return nil, err
-			}
-			headers.XCorrelationId = &value
-		}
-		if values := rsp.Header.Values("X-Request-Id"); len(values) > 0 {
-			var value openapi_types.UUID
-			if err := runtime.BindStyledParameterWithOptions("simple", "X-Request-Id", values[0], &value, runtime.BindStyledParameterOptions{ParamLocation: runtime.ParamLocationHeader, Explode: false, Required: false, Type: "string", Format: "uuid"}); err != nil {
-				return nil, err
-			}
-			headers.XRequestId = &value
-		}
-		if values := rsp.Header.Values("X-Timestamp"); len(values) > 0 {
-			var value time.Time
-			if err := runtime.BindStyledParameterWithOptions("simple", "X-Timestamp", values[0], &value, runtime.BindStyledParameterOptions{ParamLocation: runtime.ParamLocationHeader, Explode: false, Required: false, Type: "string", Format: "date-time"}); err != nil {
-				return nil, err
-			}
-			headers.XTimestamp = &value
-		}
-		response.Headers200 = &headers
-	case rsp.StatusCode == 400:
-		var headers GetPriceCandleCoverageResponse400Headers
-		if values := rsp.Header.Values("Cache-Control"); len(values) > 0 {
-			var value string
-			if err := runtime.BindStyledParameterWithOptions("simple", "Cache-Control", values[0], &value, runtime.BindStyledParameterOptions{ParamLocation: runtime.ParamLocationHeader, Explode: false, Required: false, Type: "string", Format: ""}); err != nil {
-				return nil, err
-			}
-			headers.CacheControl = &value
-		}
-		if values := rsp.Header.Values("X-Correlation-Id"); len(values) > 0 {
-			var value openapi_types.UUID
-			if err := runtime.BindStyledParameterWithOptions("simple", "X-Correlation-Id", values[0], &value, runtime.BindStyledParameterOptions{ParamLocation: runtime.ParamLocationHeader, Explode: false, Required: false, Type: "string", Format: "uuid"}); err != nil {
-				return nil, err
-			}
-			headers.XCorrelationId = &value
-		}
-		if values := rsp.Header.Values("X-Request-Id"); len(values) > 0 {
-			var value openapi_types.UUID
-			if err := runtime.BindStyledParameterWithOptions("simple", "X-Request-Id", values[0], &value, runtime.BindStyledParameterOptions{ParamLocation: runtime.ParamLocationHeader, Explode: false, Required: false, Type: "string", Format: "uuid"}); err != nil {
-				return nil, err
-			}
-			headers.XRequestId = &value
-		}
-		if values := rsp.Header.Values("X-Timestamp"); len(values) > 0 {
-			var value time.Time
-			if err := runtime.BindStyledParameterWithOptions("simple", "X-Timestamp", values[0], &value, runtime.BindStyledParameterOptions{ParamLocation: runtime.ParamLocationHeader, Explode: false, Required: false, Type: "string", Format: "date-time"}); err != nil {
-				return nil, err
-			}
-			headers.XTimestamp = &value
-		}
-		response.Headers400 = &headers
-	case rsp.StatusCode == 429:
-		var headers GetPriceCandleCoverageResponse429Headers
-		if values := rsp.Header.Values("RateLimit-Limit"); len(values) > 0 {
-			var value int
-			if err := runtime.BindStyledParameterWithOptions("simple", "RateLimit-Limit", values[0], &value, runtime.BindStyledParameterOptions{ParamLocation: runtime.ParamLocationHeader, Explode: false, Required: false, Type: "integer", Format: ""}); err != nil {
-				return nil, err
-			}
-			headers.RateLimitLimit = &value
-		}
-		if values := rsp.Header.Values("RateLimit-Policy"); len(values) > 0 {
-			var value string
-			if err := runtime.BindStyledParameterWithOptions("simple", "RateLimit-Policy", values[0], &value, runtime.BindStyledParameterOptions{ParamLocation: runtime.ParamLocationHeader, Explode: false, Required: false, Type: "string", Format: ""}); err != nil {
-				return nil, err
-			}
-			headers.RateLimitPolicy = &value
-		}
-		if values := rsp.Header.Values("RateLimit-Remaining"); len(values) > 0 {
-			var value int
-			if err := runtime.BindStyledParameterWithOptions("simple", "RateLimit-Remaining", values[0], &value, runtime.BindStyledParameterOptions{ParamLocation: runtime.ParamLocationHeader, Explode: false, Required: false, Type: "integer", Format: ""}); err != nil {
-				return nil, err
-			}
-			headers.RateLimitRemaining = &value
-		}
-		if values := rsp.Header.Values("RateLimit-Reset"); len(values) > 0 {
-			var value int
-			if err := runtime.BindStyledParameterWithOptions("simple", "RateLimit-Reset", values[0], &value, runtime.BindStyledParameterOptions{ParamLocation: runtime.ParamLocationHeader, Explode: false, Required: false, Type: "integer", Format: ""}); err != nil {
-				return nil, err
-			}
-			headers.RateLimitReset = &value
-		}
-		if values := rsp.Header.Values("Retry-After"); len(values) > 0 {
-			var value int
-			if err := runtime.BindStyledParameterWithOptions("simple", "Retry-After", values[0], &value, runtime.BindStyledParameterOptions{ParamLocation: runtime.ParamLocationHeader, Explode: false, Required: false, Type: "integer", Format: ""}); err != nil {
-				return nil, err
-			}
-			headers.RetryAfter = &value
-		}
-		response.Headers429 = &headers
-	case rsp.StatusCode == 503:
-		var headers GetPriceCandleCoverageResponse503Headers
-		if values := rsp.Header.Values("Cache-Control"); len(values) > 0 {
-			var value string
-			if err := runtime.BindStyledParameterWithOptions("simple", "Cache-Control", values[0], &value, runtime.BindStyledParameterOptions{ParamLocation: runtime.ParamLocationHeader, Explode: false, Required: false, Type: "string", Format: ""}); err != nil {
-				return nil, err
-			}
-			headers.CacheControl = &value
-		}
-		if values := rsp.Header.Values("X-Correlation-Id"); len(values) > 0 {
-			var value openapi_types.UUID
-			if err := runtime.BindStyledParameterWithOptions("simple", "X-Correlation-Id", values[0], &value, runtime.BindStyledParameterOptions{ParamLocation: runtime.ParamLocationHeader, Explode: false, Required: false, Type: "string", Format: "uuid"}); err != nil {
-				return nil, err
-			}
-			headers.XCorrelationId = &value
-		}
-		if values := rsp.Header.Values("X-Request-Id"); len(values) > 0 {
-			var value openapi_types.UUID
-			if err := runtime.BindStyledParameterWithOptions("simple", "X-Request-Id", values[0], &value, runtime.BindStyledParameterOptions{ParamLocation: runtime.ParamLocationHeader, Explode: false, Required: false, Type: "string", Format: "uuid"}); err != nil {
-				return nil, err
-			}
-			headers.XRequestId = &value
-		}
-		if values := rsp.Header.Values("X-Timestamp"); len(values) > 0 {
-			var value time.Time
-			if err := runtime.BindStyledParameterWithOptions("simple", "X-Timestamp", values[0], &value, runtime.BindStyledParameterOptions{ParamLocation: runtime.ParamLocationHeader, Explode: false, Required: false, Type: "string", Format: "date-time"}); err != nil {
-				return nil, err
-			}
-			headers.XTimestamp = &value
-		}
-		response.Headers503 = &headers
-	}
-
-	return response, nil
-}
-
-// ParseGetClosedPositionEventsHistoryResponse parses an HTTP response from a GetClosedPositionEventsHistoryWithResponse call
-func ParseGetClosedPositionEventsHistoryResponse(rsp *http.Response) (*GetClosedPositionEventsHistoryResponse, error) {
-	bodyBytes, err := io.ReadAll(rsp.Body)
-	defer func() { _ = rsp.Body.Close() }()
-	if err != nil {
-		return nil, err
-	}
-
-	response := &GetClosedPositionEventsHistoryResponse{
-		Body:         bodyBytes,
-		HTTPResponse: rsp,
-	}
-
-	switch {
-	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
-		var dest ClosedPositionEventsHistoryPage
-		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
-			return nil, err
-		}
-		response.JSON200 = &dest
-
-	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
-		var dest DataApiError
-		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
-			return nil, err
-		}
-		response.JSON400 = &dest
-
-	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
-		var dest DataApiError
-		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
-			return nil, err
-		}
-		response.JSON401 = &dest
-
-	case rsp.StatusCode == 429:
-		break // No content-type
-
-	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 503:
-		var dest DataApiError
-		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
-			return nil, err
-		}
-		response.JSON503 = &dest
-
-	}
-
-	switch {
-	case rsp.StatusCode == 200:
-		var headers GetClosedPositionEventsHistoryResponse200Headers
-		if values := rsp.Header.Values("Cache-Control"); len(values) > 0 {
-			var value string
-			if err := runtime.BindStyledParameterWithOptions("simple", "Cache-Control", values[0], &value, runtime.BindStyledParameterOptions{ParamLocation: runtime.ParamLocationHeader, Explode: false, Required: false, Type: "string", Format: ""}); err != nil {
-				return nil, err
-			}
-			headers.CacheControl = &value
-		}
-		if values := rsp.Header.Values("RateLimit-Limit"); len(values) > 0 {
-			var value int
-			if err := runtime.BindStyledParameterWithOptions("simple", "RateLimit-Limit", values[0], &value, runtime.BindStyledParameterOptions{ParamLocation: runtime.ParamLocationHeader, Explode: false, Required: false, Type: "integer", Format: ""}); err != nil {
-				return nil, err
-			}
-			headers.RateLimitLimit = &value
-		}
-		if values := rsp.Header.Values("RateLimit-Policy"); len(values) > 0 {
-			var value string
-			if err := runtime.BindStyledParameterWithOptions("simple", "RateLimit-Policy", values[0], &value, runtime.BindStyledParameterOptions{ParamLocation: runtime.ParamLocationHeader, Explode: false, Required: false, Type: "string", Format: ""}); err != nil {
-				return nil, err
-			}
-			headers.RateLimitPolicy = &value
-		}
-		if values := rsp.Header.Values("RateLimit-Remaining"); len(values) > 0 {
-			var value int
-			if err := runtime.BindStyledParameterWithOptions("simple", "RateLimit-Remaining", values[0], &value, runtime.BindStyledParameterOptions{ParamLocation: runtime.ParamLocationHeader, Explode: false, Required: false, Type: "integer", Format: ""}); err != nil {
-				return nil, err
-			}
-			headers.RateLimitRemaining = &value
-		}
-		if values := rsp.Header.Values("RateLimit-Reset"); len(values) > 0 {
-			var value int
-			if err := runtime.BindStyledParameterWithOptions("simple", "RateLimit-Reset", values[0], &value, runtime.BindStyledParameterOptions{ParamLocation: runtime.ParamLocationHeader, Explode: false, Required: false, Type: "integer", Format: ""}); err != nil {
-				return nil, err
-			}
-			headers.RateLimitReset = &value
-		}
-		if values := rsp.Header.Values("X-Correlation-Id"); len(values) > 0 {
-			var value openapi_types.UUID
-			if err := runtime.BindStyledParameterWithOptions("simple", "X-Correlation-Id", values[0], &value, runtime.BindStyledParameterOptions{ParamLocation: runtime.ParamLocationHeader, Explode: false, Required: false, Type: "string", Format: "uuid"}); err != nil {
-				return nil, err
-			}
-			headers.XCorrelationId = &value
-		}
-		if values := rsp.Header.Values("X-Request-Id"); len(values) > 0 {
-			var value openapi_types.UUID
-			if err := runtime.BindStyledParameterWithOptions("simple", "X-Request-Id", values[0], &value, runtime.BindStyledParameterOptions{ParamLocation: runtime.ParamLocationHeader, Explode: false, Required: false, Type: "string", Format: "uuid"}); err != nil {
-				return nil, err
-			}
-			headers.XRequestId = &value
-		}
-		if values := rsp.Header.Values("X-Timestamp"); len(values) > 0 {
-			var value time.Time
-			if err := runtime.BindStyledParameterWithOptions("simple", "X-Timestamp", values[0], &value, runtime.BindStyledParameterOptions{ParamLocation: runtime.ParamLocationHeader, Explode: false, Required: false, Type: "string", Format: "date-time"}); err != nil {
-				return nil, err
-			}
-			headers.XTimestamp = &value
-		}
-		response.Headers200 = &headers
-	case rsp.StatusCode == 400:
-		var headers GetClosedPositionEventsHistoryResponse400Headers
-		if values := rsp.Header.Values("Cache-Control"); len(values) > 0 {
-			var value string
-			if err := runtime.BindStyledParameterWithOptions("simple", "Cache-Control", values[0], &value, runtime.BindStyledParameterOptions{ParamLocation: runtime.ParamLocationHeader, Explode: false, Required: false, Type: "string", Format: ""}); err != nil {
-				return nil, err
-			}
-			headers.CacheControl = &value
-		}
-		if values := rsp.Header.Values("X-Correlation-Id"); len(values) > 0 {
-			var value openapi_types.UUID
-			if err := runtime.BindStyledParameterWithOptions("simple", "X-Correlation-Id", values[0], &value, runtime.BindStyledParameterOptions{ParamLocation: runtime.ParamLocationHeader, Explode: false, Required: false, Type: "string", Format: "uuid"}); err != nil {
-				return nil, err
-			}
-			headers.XCorrelationId = &value
-		}
-		if values := rsp.Header.Values("X-Request-Id"); len(values) > 0 {
-			var value openapi_types.UUID
-			if err := runtime.BindStyledParameterWithOptions("simple", "X-Request-Id", values[0], &value, runtime.BindStyledParameterOptions{ParamLocation: runtime.ParamLocationHeader, Explode: false, Required: false, Type: "string", Format: "uuid"}); err != nil {
-				return nil, err
-			}
-			headers.XRequestId = &value
-		}
-		if values := rsp.Header.Values("X-Timestamp"); len(values) > 0 {
-			var value time.Time
-			if err := runtime.BindStyledParameterWithOptions("simple", "X-Timestamp", values[0], &value, runtime.BindStyledParameterOptions{ParamLocation: runtime.ParamLocationHeader, Explode: false, Required: false, Type: "string", Format: "date-time"}); err != nil {
-				return nil, err
-			}
-			headers.XTimestamp = &value
-		}
-		response.Headers400 = &headers
-	case rsp.StatusCode == 401:
-		var headers GetClosedPositionEventsHistoryResponse401Headers
-		if values := rsp.Header.Values("Cache-Control"); len(values) > 0 {
-			var value string
-			if err := runtime.BindStyledParameterWithOptions("simple", "Cache-Control", values[0], &value, runtime.BindStyledParameterOptions{ParamLocation: runtime.ParamLocationHeader, Explode: false, Required: false, Type: "string", Format: ""}); err != nil {
-				return nil, err
-			}
-			headers.CacheControl = &value
-		}
-		if values := rsp.Header.Values("X-Correlation-Id"); len(values) > 0 {
-			var value openapi_types.UUID
-			if err := runtime.BindStyledParameterWithOptions("simple", "X-Correlation-Id", values[0], &value, runtime.BindStyledParameterOptions{ParamLocation: runtime.ParamLocationHeader, Explode: false, Required: false, Type: "string", Format: "uuid"}); err != nil {
-				return nil, err
-			}
-			headers.XCorrelationId = &value
-		}
-		if values := rsp.Header.Values("X-Request-Id"); len(values) > 0 {
-			var value openapi_types.UUID
-			if err := runtime.BindStyledParameterWithOptions("simple", "X-Request-Id", values[0], &value, runtime.BindStyledParameterOptions{ParamLocation: runtime.ParamLocationHeader, Explode: false, Required: false, Type: "string", Format: "uuid"}); err != nil {
-				return nil, err
-			}
-			headers.XRequestId = &value
-		}
-		if values := rsp.Header.Values("X-Timestamp"); len(values) > 0 {
-			var value time.Time
-			if err := runtime.BindStyledParameterWithOptions("simple", "X-Timestamp", values[0], &value, runtime.BindStyledParameterOptions{ParamLocation: runtime.ParamLocationHeader, Explode: false, Required: false, Type: "string", Format: "date-time"}); err != nil {
-				return nil, err
-			}
-			headers.XTimestamp = &value
-		}
-		response.Headers401 = &headers
-	case rsp.StatusCode == 429:
-		var headers GetClosedPositionEventsHistoryResponse429Headers
-		if values := rsp.Header.Values("RateLimit-Limit"); len(values) > 0 {
-			var value int
-			if err := runtime.BindStyledParameterWithOptions("simple", "RateLimit-Limit", values[0], &value, runtime.BindStyledParameterOptions{ParamLocation: runtime.ParamLocationHeader, Explode: false, Required: false, Type: "integer", Format: ""}); err != nil {
-				return nil, err
-			}
-			headers.RateLimitLimit = &value
-		}
-		if values := rsp.Header.Values("RateLimit-Policy"); len(values) > 0 {
-			var value string
-			if err := runtime.BindStyledParameterWithOptions("simple", "RateLimit-Policy", values[0], &value, runtime.BindStyledParameterOptions{ParamLocation: runtime.ParamLocationHeader, Explode: false, Required: false, Type: "string", Format: ""}); err != nil {
-				return nil, err
-			}
-			headers.RateLimitPolicy = &value
-		}
-		if values := rsp.Header.Values("RateLimit-Remaining"); len(values) > 0 {
-			var value int
-			if err := runtime.BindStyledParameterWithOptions("simple", "RateLimit-Remaining", values[0], &value, runtime.BindStyledParameterOptions{ParamLocation: runtime.ParamLocationHeader, Explode: false, Required: false, Type: "integer", Format: ""}); err != nil {
-				return nil, err
-			}
-			headers.RateLimitRemaining = &value
-		}
-		if values := rsp.Header.Values("RateLimit-Reset"); len(values) > 0 {
-			var value int
-			if err := runtime.BindStyledParameterWithOptions("simple", "RateLimit-Reset", values[0], &value, runtime.BindStyledParameterOptions{ParamLocation: runtime.ParamLocationHeader, Explode: false, Required: false, Type: "integer", Format: ""}); err != nil {
-				return nil, err
-			}
-			headers.RateLimitReset = &value
-		}
-		if values := rsp.Header.Values("Retry-After"); len(values) > 0 {
-			var value int
-			if err := runtime.BindStyledParameterWithOptions("simple", "Retry-After", values[0], &value, runtime.BindStyledParameterOptions{ParamLocation: runtime.ParamLocationHeader, Explode: false, Required: false, Type: "integer", Format: ""}); err != nil {
-				return nil, err
-			}
-			headers.RetryAfter = &value
-		}
-		response.Headers429 = &headers
-	case rsp.StatusCode == 503:
-		var headers GetClosedPositionEventsHistoryResponse503Headers
-		if values := rsp.Header.Values("Cache-Control"); len(values) > 0 {
-			var value string
-			if err := runtime.BindStyledParameterWithOptions("simple", "Cache-Control", values[0], &value, runtime.BindStyledParameterOptions{ParamLocation: runtime.ParamLocationHeader, Explode: false, Required: false, Type: "string", Format: ""}); err != nil {
-				return nil, err
-			}
-			headers.CacheControl = &value
-		}
-		if values := rsp.Header.Values("X-Correlation-Id"); len(values) > 0 {
-			var value openapi_types.UUID
-			if err := runtime.BindStyledParameterWithOptions("simple", "X-Correlation-Id", values[0], &value, runtime.BindStyledParameterOptions{ParamLocation: runtime.ParamLocationHeader, Explode: false, Required: false, Type: "string", Format: "uuid"}); err != nil {
-				return nil, err
-			}
-			headers.XCorrelationId = &value
-		}
-		if values := rsp.Header.Values("X-Request-Id"); len(values) > 0 {
-			var value openapi_types.UUID
-			if err := runtime.BindStyledParameterWithOptions("simple", "X-Request-Id", values[0], &value, runtime.BindStyledParameterOptions{ParamLocation: runtime.ParamLocationHeader, Explode: false, Required: false, Type: "string", Format: "uuid"}); err != nil {
-				return nil, err
-			}
-			headers.XRequestId = &value
-		}
-		if values := rsp.Header.Values("X-Timestamp"); len(values) > 0 {
-			var value time.Time
-			if err := runtime.BindStyledParameterWithOptions("simple", "X-Timestamp", values[0], &value, runtime.BindStyledParameterOptions{ParamLocation: runtime.ParamLocationHeader, Explode: false, Required: false, Type: "string", Format: "date-time"}); err != nil {
-				return nil, err
-			}
-			headers.XTimestamp = &value
-		}
-		response.Headers503 = &headers
-	}
-
-	return response, nil
-}
-
-// ParseGetStockbackPaymentsResponse parses an HTTP response from a GetStockbackPaymentsWithResponse call
-func ParseGetStockbackPaymentsResponse(rsp *http.Response) (*GetStockbackPaymentsResponse, error) {
-	bodyBytes, err := io.ReadAll(rsp.Body)
-	defer func() { _ = rsp.Body.Close() }()
-	if err != nil {
-		return nil, err
-	}
-
-	response := &GetStockbackPaymentsResponse{
-		Body:         bodyBytes,
-		HTTPResponse: rsp,
-	}
-
-	switch {
-	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
-		var dest StockbackPaymentsPage
-		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
-			return nil, err
-		}
-		response.JSON200 = &dest
-
-	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
-		var dest DataApiError
-		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
-			return nil, err
-		}
-		response.JSON400 = &dest
-
-	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
-		var dest DataApiError
-		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
-			return nil, err
-		}
-		response.JSON401 = &dest
-
-	case rsp.StatusCode == 429:
-		break // No content-type
-
-	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 503:
-		var dest DataApiError
-		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
-			return nil, err
-		}
-		response.JSON503 = &dest
-
-	}
-
-	switch {
-	case rsp.StatusCode == 200:
-		var headers GetStockbackPaymentsResponse200Headers
-		if values := rsp.Header.Values("Cache-Control"); len(values) > 0 {
-			var value string
-			if err := runtime.BindStyledParameterWithOptions("simple", "Cache-Control", values[0], &value, runtime.BindStyledParameterOptions{ParamLocation: runtime.ParamLocationHeader, Explode: false, Required: false, Type: "string", Format: ""}); err != nil {
-				return nil, err
-			}
-			headers.CacheControl = &value
-		}
-		if values := rsp.Header.Values("RateLimit-Limit"); len(values) > 0 {
-			var value int
-			if err := runtime.BindStyledParameterWithOptions("simple", "RateLimit-Limit", values[0], &value, runtime.BindStyledParameterOptions{ParamLocation: runtime.ParamLocationHeader, Explode: false, Required: false, Type: "integer", Format: ""}); err != nil {
-				return nil, err
-			}
-			headers.RateLimitLimit = &value
-		}
-		if values := rsp.Header.Values("RateLimit-Policy"); len(values) > 0 {
-			var value string
-			if err := runtime.BindStyledParameterWithOptions("simple", "RateLimit-Policy", values[0], &value, runtime.BindStyledParameterOptions{ParamLocation: runtime.ParamLocationHeader, Explode: false, Required: false, Type: "string", Format: ""}); err != nil {
-				return nil, err
-			}
-			headers.RateLimitPolicy = &value
-		}
-		if values := rsp.Header.Values("RateLimit-Remaining"); len(values) > 0 {
-			var value int
-			if err := runtime.BindStyledParameterWithOptions("simple", "RateLimit-Remaining", values[0], &value, runtime.BindStyledParameterOptions{ParamLocation: runtime.ParamLocationHeader, Explode: false, Required: false, Type: "integer", Format: ""}); err != nil {
-				return nil, err
-			}
-			headers.RateLimitRemaining = &value
-		}
-		if values := rsp.Header.Values("RateLimit-Reset"); len(values) > 0 {
-			var value int
-			if err := runtime.BindStyledParameterWithOptions("simple", "RateLimit-Reset", values[0], &value, runtime.BindStyledParameterOptions{ParamLocation: runtime.ParamLocationHeader, Explode: false, Required: false, Type: "integer", Format: ""}); err != nil {
-				return nil, err
-			}
-			headers.RateLimitReset = &value
-		}
-		if values := rsp.Header.Values("X-Correlation-Id"); len(values) > 0 {
-			var value openapi_types.UUID
-			if err := runtime.BindStyledParameterWithOptions("simple", "X-Correlation-Id", values[0], &value, runtime.BindStyledParameterOptions{ParamLocation: runtime.ParamLocationHeader, Explode: false, Required: false, Type: "string", Format: "uuid"}); err != nil {
-				return nil, err
-			}
-			headers.XCorrelationId = &value
-		}
-		if values := rsp.Header.Values("X-Request-Id"); len(values) > 0 {
-			var value openapi_types.UUID
-			if err := runtime.BindStyledParameterWithOptions("simple", "X-Request-Id", values[0], &value, runtime.BindStyledParameterOptions{ParamLocation: runtime.ParamLocationHeader, Explode: false, Required: false, Type: "string", Format: "uuid"}); err != nil {
-				return nil, err
-			}
-			headers.XRequestId = &value
-		}
-		if values := rsp.Header.Values("X-Timestamp"); len(values) > 0 {
-			var value time.Time
-			if err := runtime.BindStyledParameterWithOptions("simple", "X-Timestamp", values[0], &value, runtime.BindStyledParameterOptions{ParamLocation: runtime.ParamLocationHeader, Explode: false, Required: false, Type: "string", Format: "date-time"}); err != nil {
-				return nil, err
-			}
-			headers.XTimestamp = &value
-		}
-		response.Headers200 = &headers
-	case rsp.StatusCode == 400:
-		var headers GetStockbackPaymentsResponse400Headers
-		if values := rsp.Header.Values("Cache-Control"); len(values) > 0 {
-			var value string
-			if err := runtime.BindStyledParameterWithOptions("simple", "Cache-Control", values[0], &value, runtime.BindStyledParameterOptions{ParamLocation: runtime.ParamLocationHeader, Explode: false, Required: false, Type: "string", Format: ""}); err != nil {
-				return nil, err
-			}
-			headers.CacheControl = &value
-		}
-		if values := rsp.Header.Values("X-Correlation-Id"); len(values) > 0 {
-			var value openapi_types.UUID
-			if err := runtime.BindStyledParameterWithOptions("simple", "X-Correlation-Id", values[0], &value, runtime.BindStyledParameterOptions{ParamLocation: runtime.ParamLocationHeader, Explode: false, Required: false, Type: "string", Format: "uuid"}); err != nil {
-				return nil, err
-			}
-			headers.XCorrelationId = &value
-		}
-		if values := rsp.Header.Values("X-Request-Id"); len(values) > 0 {
-			var value openapi_types.UUID
-			if err := runtime.BindStyledParameterWithOptions("simple", "X-Request-Id", values[0], &value, runtime.BindStyledParameterOptions{ParamLocation: runtime.ParamLocationHeader, Explode: false, Required: false, Type: "string", Format: "uuid"}); err != nil {
-				return nil, err
-			}
-			headers.XRequestId = &value
-		}
-		if values := rsp.Header.Values("X-Timestamp"); len(values) > 0 {
-			var value time.Time
-			if err := runtime.BindStyledParameterWithOptions("simple", "X-Timestamp", values[0], &value, runtime.BindStyledParameterOptions{ParamLocation: runtime.ParamLocationHeader, Explode: false, Required: false, Type: "string", Format: "date-time"}); err != nil {
-				return nil, err
-			}
-			headers.XTimestamp = &value
-		}
-		response.Headers400 = &headers
-	case rsp.StatusCode == 401:
-		var headers GetStockbackPaymentsResponse401Headers
-		if values := rsp.Header.Values("Cache-Control"); len(values) > 0 {
-			var value string
-			if err := runtime.BindStyledParameterWithOptions("simple", "Cache-Control", values[0], &value, runtime.BindStyledParameterOptions{ParamLocation: runtime.ParamLocationHeader, Explode: false, Required: false, Type: "string", Format: ""}); err != nil {
-				return nil, err
-			}
-			headers.CacheControl = &value
-		}
-		if values := rsp.Header.Values("X-Correlation-Id"); len(values) > 0 {
-			var value openapi_types.UUID
-			if err := runtime.BindStyledParameterWithOptions("simple", "X-Correlation-Id", values[0], &value, runtime.BindStyledParameterOptions{ParamLocation: runtime.ParamLocationHeader, Explode: false, Required: false, Type: "string", Format: "uuid"}); err != nil {
-				return nil, err
-			}
-			headers.XCorrelationId = &value
-		}
-		if values := rsp.Header.Values("X-Request-Id"); len(values) > 0 {
-			var value openapi_types.UUID
-			if err := runtime.BindStyledParameterWithOptions("simple", "X-Request-Id", values[0], &value, runtime.BindStyledParameterOptions{ParamLocation: runtime.ParamLocationHeader, Explode: false, Required: false, Type: "string", Format: "uuid"}); err != nil {
-				return nil, err
-			}
-			headers.XRequestId = &value
-		}
-		if values := rsp.Header.Values("X-Timestamp"); len(values) > 0 {
-			var value time.Time
-			if err := runtime.BindStyledParameterWithOptions("simple", "X-Timestamp", values[0], &value, runtime.BindStyledParameterOptions{ParamLocation: runtime.ParamLocationHeader, Explode: false, Required: false, Type: "string", Format: "date-time"}); err != nil {
-				return nil, err
-			}
-			headers.XTimestamp = &value
-		}
-		response.Headers401 = &headers
-	case rsp.StatusCode == 429:
-		var headers GetStockbackPaymentsResponse429Headers
-		if values := rsp.Header.Values("RateLimit-Limit"); len(values) > 0 {
-			var value int
-			if err := runtime.BindStyledParameterWithOptions("simple", "RateLimit-Limit", values[0], &value, runtime.BindStyledParameterOptions{ParamLocation: runtime.ParamLocationHeader, Explode: false, Required: false, Type: "integer", Format: ""}); err != nil {
-				return nil, err
-			}
-			headers.RateLimitLimit = &value
-		}
-		if values := rsp.Header.Values("RateLimit-Policy"); len(values) > 0 {
-			var value string
-			if err := runtime.BindStyledParameterWithOptions("simple", "RateLimit-Policy", values[0], &value, runtime.BindStyledParameterOptions{ParamLocation: runtime.ParamLocationHeader, Explode: false, Required: false, Type: "string", Format: ""}); err != nil {
-				return nil, err
-			}
-			headers.RateLimitPolicy = &value
-		}
-		if values := rsp.Header.Values("RateLimit-Remaining"); len(values) > 0 {
-			var value int
-			if err := runtime.BindStyledParameterWithOptions("simple", "RateLimit-Remaining", values[0], &value, runtime.BindStyledParameterOptions{ParamLocation: runtime.ParamLocationHeader, Explode: false, Required: false, Type: "integer", Format: ""}); err != nil {
-				return nil, err
-			}
-			headers.RateLimitRemaining = &value
-		}
-		if values := rsp.Header.Values("RateLimit-Reset"); len(values) > 0 {
-			var value int
-			if err := runtime.BindStyledParameterWithOptions("simple", "RateLimit-Reset", values[0], &value, runtime.BindStyledParameterOptions{ParamLocation: runtime.ParamLocationHeader, Explode: false, Required: false, Type: "integer", Format: ""}); err != nil {
-				return nil, err
-			}
-			headers.RateLimitReset = &value
-		}
-		if values := rsp.Header.Values("Retry-After"); len(values) > 0 {
-			var value int
-			if err := runtime.BindStyledParameterWithOptions("simple", "Retry-After", values[0], &value, runtime.BindStyledParameterOptions{ParamLocation: runtime.ParamLocationHeader, Explode: false, Required: false, Type: "integer", Format: ""}); err != nil {
-				return nil, err
-			}
-			headers.RetryAfter = &value
-		}
-		response.Headers429 = &headers
-	case rsp.StatusCode == 503:
-		var headers GetStockbackPaymentsResponse503Headers
-		if values := rsp.Header.Values("Cache-Control"); len(values) > 0 {
-			var value string
-			if err := runtime.BindStyledParameterWithOptions("simple", "Cache-Control", values[0], &value, runtime.BindStyledParameterOptions{ParamLocation: runtime.ParamLocationHeader, Explode: false, Required: false, Type: "string", Format: ""}); err != nil {
-				return nil, err
-			}
-			headers.CacheControl = &value
-		}
-		if values := rsp.Header.Values("X-Correlation-Id"); len(values) > 0 {
-			var value openapi_types.UUID
-			if err := runtime.BindStyledParameterWithOptions("simple", "X-Correlation-Id", values[0], &value, runtime.BindStyledParameterOptions{ParamLocation: runtime.ParamLocationHeader, Explode: false, Required: false, Type: "string", Format: "uuid"}); err != nil {
-				return nil, err
-			}
-			headers.XCorrelationId = &value
-		}
-		if values := rsp.Header.Values("X-Request-Id"); len(values) > 0 {
-			var value openapi_types.UUID
-			if err := runtime.BindStyledParameterWithOptions("simple", "X-Request-Id", values[0], &value, runtime.BindStyledParameterOptions{ParamLocation: runtime.ParamLocationHeader, Explode: false, Required: false, Type: "string", Format: "uuid"}); err != nil {
-				return nil, err
-			}
-			headers.XRequestId = &value
-		}
-		if values := rsp.Header.Values("X-Timestamp"); len(values) > 0 {
-			var value time.Time
-			if err := runtime.BindStyledParameterWithOptions("simple", "X-Timestamp", values[0], &value, runtime.BindStyledParameterOptions{ParamLocation: runtime.ParamLocationHeader, Explode: false, Required: false, Type: "string", Format: "date-time"}); err != nil {
-				return nil, err
-			}
-			headers.XTimestamp = &value
-		}
-		response.Headers503 = &headers
-	}
-
-	return response, nil
-}
-
-// ParseGetStockbackPromoStatusResponse parses an HTTP response from a GetStockbackPromoStatusWithResponse call
-func ParseGetStockbackPromoStatusResponse(rsp *http.Response) (*GetStockbackPromoStatusResponse, error) {
-	bodyBytes, err := io.ReadAll(rsp.Body)
-	defer func() { _ = rsp.Body.Close() }()
-	if err != nil {
-		return nil, err
-	}
-
-	response := &GetStockbackPromoStatusResponse{
-		Body:         bodyBytes,
-		HTTPResponse: rsp,
-	}
-
-	switch {
-	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
-		var dest StockbackPromoStatus
-		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
-			return nil, err
-		}
-		response.JSON200 = &dest
-
-	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
-		var dest DataApiError
-		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
-			return nil, err
-		}
-		response.JSON401 = &dest
-
-	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
-		var dest DataApiError
-		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
-			return nil, err
-		}
-		response.JSON404 = &dest
-
-	case rsp.StatusCode == 429:
-		break // No content-type
-
-	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 500:
-		var dest DataApiError
-		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
-			return nil, err
-		}
-		response.JSON500 = &dest
-
-	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 503:
-		var dest DataApiError
-		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
-			return nil, err
-		}
-		response.JSON503 = &dest
-
-	}
-
-	switch {
-	case rsp.StatusCode == 200:
-		var headers GetStockbackPromoStatusResponse200Headers
-		if values := rsp.Header.Values("Cache-Control"); len(values) > 0 {
-			var value string
-			if err := runtime.BindStyledParameterWithOptions("simple", "Cache-Control", values[0], &value, runtime.BindStyledParameterOptions{ParamLocation: runtime.ParamLocationHeader, Explode: false, Required: false, Type: "string", Format: ""}); err != nil {
-				return nil, err
-			}
-			headers.CacheControl = &value
-		}
-		if values := rsp.Header.Values("RateLimit-Limit"); len(values) > 0 {
-			var value int
-			if err := runtime.BindStyledParameterWithOptions("simple", "RateLimit-Limit", values[0], &value, runtime.BindStyledParameterOptions{ParamLocation: runtime.ParamLocationHeader, Explode: false, Required: false, Type: "integer", Format: ""}); err != nil {
-				return nil, err
-			}
-			headers.RateLimitLimit = &value
-		}
-		if values := rsp.Header.Values("RateLimit-Policy"); len(values) > 0 {
-			var value string
-			if err := runtime.BindStyledParameterWithOptions("simple", "RateLimit-Policy", values[0], &value, runtime.BindStyledParameterOptions{ParamLocation: runtime.ParamLocationHeader, Explode: false, Required: false, Type: "string", Format: ""}); err != nil {
-				return nil, err
-			}
-			headers.RateLimitPolicy = &value
-		}
-		if values := rsp.Header.Values("RateLimit-Remaining"); len(values) > 0 {
-			var value int
-			if err := runtime.BindStyledParameterWithOptions("simple", "RateLimit-Remaining", values[0], &value, runtime.BindStyledParameterOptions{ParamLocation: runtime.ParamLocationHeader, Explode: false, Required: false, Type: "integer", Format: ""}); err != nil {
-				return nil, err
-			}
-			headers.RateLimitRemaining = &value
-		}
-		if values := rsp.Header.Values("RateLimit-Reset"); len(values) > 0 {
-			var value int
-			if err := runtime.BindStyledParameterWithOptions("simple", "RateLimit-Reset", values[0], &value, runtime.BindStyledParameterOptions{ParamLocation: runtime.ParamLocationHeader, Explode: false, Required: false, Type: "integer", Format: ""}); err != nil {
-				return nil, err
-			}
-			headers.RateLimitReset = &value
-		}
-		if values := rsp.Header.Values("X-Correlation-Id"); len(values) > 0 {
-			var value openapi_types.UUID
-			if err := runtime.BindStyledParameterWithOptions("simple", "X-Correlation-Id", values[0], &value, runtime.BindStyledParameterOptions{ParamLocation: runtime.ParamLocationHeader, Explode: false, Required: false, Type: "string", Format: "uuid"}); err != nil {
-				return nil, err
-			}
-			headers.XCorrelationId = &value
-		}
-		if values := rsp.Header.Values("X-Request-Id"); len(values) > 0 {
-			var value openapi_types.UUID
-			if err := runtime.BindStyledParameterWithOptions("simple", "X-Request-Id", values[0], &value, runtime.BindStyledParameterOptions{ParamLocation: runtime.ParamLocationHeader, Explode: false, Required: false, Type: "string", Format: "uuid"}); err != nil {
-				return nil, err
-			}
-			headers.XRequestId = &value
-		}
-		if values := rsp.Header.Values("X-Timestamp"); len(values) > 0 {
-			var value time.Time
-			if err := runtime.BindStyledParameterWithOptions("simple", "X-Timestamp", values[0], &value, runtime.BindStyledParameterOptions{ParamLocation: runtime.ParamLocationHeader, Explode: false, Required: false, Type: "string", Format: "date-time"}); err != nil {
-				return nil, err
-			}
-			headers.XTimestamp = &value
-		}
-		response.Headers200 = &headers
-	case rsp.StatusCode == 401:
-		var headers GetStockbackPromoStatusResponse401Headers
-		if values := rsp.Header.Values("Cache-Control"); len(values) > 0 {
-			var value string
-			if err := runtime.BindStyledParameterWithOptions("simple", "Cache-Control", values[0], &value, runtime.BindStyledParameterOptions{ParamLocation: runtime.ParamLocationHeader, Explode: false, Required: false, Type: "string", Format: ""}); err != nil {
-				return nil, err
-			}
-			headers.CacheControl = &value
-		}
-		if values := rsp.Header.Values("X-Correlation-Id"); len(values) > 0 {
-			var value openapi_types.UUID
-			if err := runtime.BindStyledParameterWithOptions("simple", "X-Correlation-Id", values[0], &value, runtime.BindStyledParameterOptions{ParamLocation: runtime.ParamLocationHeader, Explode: false, Required: false, Type: "string", Format: "uuid"}); err != nil {
-				return nil, err
-			}
-			headers.XCorrelationId = &value
-		}
-		if values := rsp.Header.Values("X-Request-Id"); len(values) > 0 {
-			var value openapi_types.UUID
-			if err := runtime.BindStyledParameterWithOptions("simple", "X-Request-Id", values[0], &value, runtime.BindStyledParameterOptions{ParamLocation: runtime.ParamLocationHeader, Explode: false, Required: false, Type: "string", Format: "uuid"}); err != nil {
-				return nil, err
-			}
-			headers.XRequestId = &value
-		}
-		if values := rsp.Header.Values("X-Timestamp"); len(values) > 0 {
-			var value time.Time
-			if err := runtime.BindStyledParameterWithOptions("simple", "X-Timestamp", values[0], &value, runtime.BindStyledParameterOptions{ParamLocation: runtime.ParamLocationHeader, Explode: false, Required: false, Type: "string", Format: "date-time"}); err != nil {
-				return nil, err
-			}
-			headers.XTimestamp = &value
-		}
-		response.Headers401 = &headers
-	case rsp.StatusCode == 404:
-		var headers GetStockbackPromoStatusResponse404Headers
-		if values := rsp.Header.Values("Cache-Control"); len(values) > 0 {
-			var value string
-			if err := runtime.BindStyledParameterWithOptions("simple", "Cache-Control", values[0], &value, runtime.BindStyledParameterOptions{ParamLocation: runtime.ParamLocationHeader, Explode: false, Required: false, Type: "string", Format: ""}); err != nil {
-				return nil, err
-			}
-			headers.CacheControl = &value
-		}
-		if values := rsp.Header.Values("X-Correlation-Id"); len(values) > 0 {
-			var value openapi_types.UUID
-			if err := runtime.BindStyledParameterWithOptions("simple", "X-Correlation-Id", values[0], &value, runtime.BindStyledParameterOptions{ParamLocation: runtime.ParamLocationHeader, Explode: false, Required: false, Type: "string", Format: "uuid"}); err != nil {
-				return nil, err
-			}
-			headers.XCorrelationId = &value
-		}
-		if values := rsp.Header.Values("X-Request-Id"); len(values) > 0 {
-			var value openapi_types.UUID
-			if err := runtime.BindStyledParameterWithOptions("simple", "X-Request-Id", values[0], &value, runtime.BindStyledParameterOptions{ParamLocation: runtime.ParamLocationHeader, Explode: false, Required: false, Type: "string", Format: "uuid"}); err != nil {
-				return nil, err
-			}
-			headers.XRequestId = &value
-		}
-		if values := rsp.Header.Values("X-Timestamp"); len(values) > 0 {
-			var value time.Time
-			if err := runtime.BindStyledParameterWithOptions("simple", "X-Timestamp", values[0], &value, runtime.BindStyledParameterOptions{ParamLocation: runtime.ParamLocationHeader, Explode: false, Required: false, Type: "string", Format: "date-time"}); err != nil {
-				return nil, err
-			}
-			headers.XTimestamp = &value
-		}
-		response.Headers404 = &headers
-	case rsp.StatusCode == 429:
-		var headers GetStockbackPromoStatusResponse429Headers
-		if values := rsp.Header.Values("RateLimit-Limit"); len(values) > 0 {
-			var value int
-			if err := runtime.BindStyledParameterWithOptions("simple", "RateLimit-Limit", values[0], &value, runtime.BindStyledParameterOptions{ParamLocation: runtime.ParamLocationHeader, Explode: false, Required: false, Type: "integer", Format: ""}); err != nil {
-				return nil, err
-			}
-			headers.RateLimitLimit = &value
-		}
-		if values := rsp.Header.Values("RateLimit-Policy"); len(values) > 0 {
-			var value string
-			if err := runtime.BindStyledParameterWithOptions("simple", "RateLimit-Policy", values[0], &value, runtime.BindStyledParameterOptions{ParamLocation: runtime.ParamLocationHeader, Explode: false, Required: false, Type: "string", Format: ""}); err != nil {
-				return nil, err
-			}
-			headers.RateLimitPolicy = &value
-		}
-		if values := rsp.Header.Values("RateLimit-Remaining"); len(values) > 0 {
-			var value int
-			if err := runtime.BindStyledParameterWithOptions("simple", "RateLimit-Remaining", values[0], &value, runtime.BindStyledParameterOptions{ParamLocation: runtime.ParamLocationHeader, Explode: false, Required: false, Type: "integer", Format: ""}); err != nil {
-				return nil, err
-			}
-			headers.RateLimitRemaining = &value
-		}
-		if values := rsp.Header.Values("RateLimit-Reset"); len(values) > 0 {
-			var value int
-			if err := runtime.BindStyledParameterWithOptions("simple", "RateLimit-Reset", values[0], &value, runtime.BindStyledParameterOptions{ParamLocation: runtime.ParamLocationHeader, Explode: false, Required: false, Type: "integer", Format: ""}); err != nil {
-				return nil, err
-			}
-			headers.RateLimitReset = &value
-		}
-		if values := rsp.Header.Values("Retry-After"); len(values) > 0 {
-			var value int
-			if err := runtime.BindStyledParameterWithOptions("simple", "Retry-After", values[0], &value, runtime.BindStyledParameterOptions{ParamLocation: runtime.ParamLocationHeader, Explode: false, Required: false, Type: "integer", Format: ""}); err != nil {
-				return nil, err
-			}
-			headers.RetryAfter = &value
-		}
-		response.Headers429 = &headers
-	case rsp.StatusCode == 500:
-		var headers GetStockbackPromoStatusResponse500Headers
-		if values := rsp.Header.Values("Cache-Control"); len(values) > 0 {
-			var value string
-			if err := runtime.BindStyledParameterWithOptions("simple", "Cache-Control", values[0], &value, runtime.BindStyledParameterOptions{ParamLocation: runtime.ParamLocationHeader, Explode: false, Required: false, Type: "string", Format: ""}); err != nil {
-				return nil, err
-			}
-			headers.CacheControl = &value
-		}
-		if values := rsp.Header.Values("X-Correlation-Id"); len(values) > 0 {
-			var value openapi_types.UUID
-			if err := runtime.BindStyledParameterWithOptions("simple", "X-Correlation-Id", values[0], &value, runtime.BindStyledParameterOptions{ParamLocation: runtime.ParamLocationHeader, Explode: false, Required: false, Type: "string", Format: "uuid"}); err != nil {
-				return nil, err
-			}
-			headers.XCorrelationId = &value
-		}
-		if values := rsp.Header.Values("X-Request-Id"); len(values) > 0 {
-			var value openapi_types.UUID
-			if err := runtime.BindStyledParameterWithOptions("simple", "X-Request-Id", values[0], &value, runtime.BindStyledParameterOptions{ParamLocation: runtime.ParamLocationHeader, Explode: false, Required: false, Type: "string", Format: "uuid"}); err != nil {
-				return nil, err
-			}
-			headers.XRequestId = &value
-		}
-		if values := rsp.Header.Values("X-Timestamp"); len(values) > 0 {
-			var value time.Time
-			if err := runtime.BindStyledParameterWithOptions("simple", "X-Timestamp", values[0], &value, runtime.BindStyledParameterOptions{ParamLocation: runtime.ParamLocationHeader, Explode: false, Required: false, Type: "string", Format: "date-time"}); err != nil {
-				return nil, err
-			}
-			headers.XTimestamp = &value
-		}
-		response.Headers500 = &headers
-	case rsp.StatusCode == 503:
-		var headers GetStockbackPromoStatusResponse503Headers
-		if values := rsp.Header.Values("Cache-Control"); len(values) > 0 {
-			var value string
-			if err := runtime.BindStyledParameterWithOptions("simple", "Cache-Control", values[0], &value, runtime.BindStyledParameterOptions{ParamLocation: runtime.ParamLocationHeader, Explode: false, Required: false, Type: "string", Format: ""}); err != nil {
-				return nil, err
-			}
-			headers.CacheControl = &value
-		}
-		if values := rsp.Header.Values("X-Correlation-Id"); len(values) > 0 {
-			var value openapi_types.UUID
-			if err := runtime.BindStyledParameterWithOptions("simple", "X-Correlation-Id", values[0], &value, runtime.BindStyledParameterOptions{ParamLocation: runtime.ParamLocationHeader, Explode: false, Required: false, Type: "string", Format: "uuid"}); err != nil {
-				return nil, err
-			}
-			headers.XCorrelationId = &value
-		}
-		if values := rsp.Header.Values("X-Request-Id"); len(values) > 0 {
-			var value openapi_types.UUID
-			if err := runtime.BindStyledParameterWithOptions("simple", "X-Request-Id", values[0], &value, runtime.BindStyledParameterOptions{ParamLocation: runtime.ParamLocationHeader, Explode: false, Required: false, Type: "string", Format: "uuid"}); err != nil {
-				return nil, err
-			}
-			headers.XRequestId = &value
-		}
-		if values := rsp.Header.Values("X-Timestamp"); len(values) > 0 {
-			var value time.Time
-			if err := runtime.BindStyledParameterWithOptions("simple", "X-Timestamp", values[0], &value, runtime.BindStyledParameterOptions{ParamLocation: runtime.ParamLocationHeader, Explode: false, Required: false, Type: "string", Format: "date-time"}); err != nil {
-				return nil, err
-			}
-			headers.XTimestamp = &value
-		}
-		response.Headers503 = &headers
-	}
-
-	return response, nil
-}
-
-// ParseListStrategyPromptsResponse parses an HTTP response from a ListStrategyPromptsWithResponse call
-func ParseListStrategyPromptsResponse(rsp *http.Response) (*ListStrategyPromptsResponse, error) {
-	bodyBytes, err := io.ReadAll(rsp.Body)
-	defer func() { _ = rsp.Body.Close() }()
-	if err != nil {
-		return nil, err
-	}
-
-	response := &ListStrategyPromptsResponse{
-		Body:         bodyBytes,
-		HTTPResponse: rsp,
-	}
-
-	switch {
-	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
-		var dest StrategyPromptCatalog
-		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
-			return nil, err
-		}
-		response.JSON200 = &dest
-
-	case rsp.StatusCode == 429:
-		break // No content-type
-
-	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 503:
-		var dest DataApiError
-		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
-			return nil, err
-		}
-		response.JSON503 = &dest
-
-	}
-
-	switch {
-	case rsp.StatusCode == 200:
-		var headers ListStrategyPromptsResponse200Headers
-		if values := rsp.Header.Values("Cache-Control"); len(values) > 0 {
-			var value string
-			if err := runtime.BindStyledParameterWithOptions("simple", "Cache-Control", values[0], &value, runtime.BindStyledParameterOptions{ParamLocation: runtime.ParamLocationHeader, Explode: false, Required: false, Type: "string", Format: ""}); err != nil {
-				return nil, err
-			}
-			headers.CacheControl = &value
-		}
-		if values := rsp.Header.Values("RateLimit-Limit"); len(values) > 0 {
-			var value int
-			if err := runtime.BindStyledParameterWithOptions("simple", "RateLimit-Limit", values[0], &value, runtime.BindStyledParameterOptions{ParamLocation: runtime.ParamLocationHeader, Explode: false, Required: false, Type: "integer", Format: ""}); err != nil {
-				return nil, err
-			}
-			headers.RateLimitLimit = &value
-		}
-		if values := rsp.Header.Values("RateLimit-Policy"); len(values) > 0 {
-			var value string
-			if err := runtime.BindStyledParameterWithOptions("simple", "RateLimit-Policy", values[0], &value, runtime.BindStyledParameterOptions{ParamLocation: runtime.ParamLocationHeader, Explode: false, Required: false, Type: "string", Format: ""}); err != nil {
-				return nil, err
-			}
-			headers.RateLimitPolicy = &value
-		}
-		if values := rsp.Header.Values("RateLimit-Remaining"); len(values) > 0 {
-			var value int
-			if err := runtime.BindStyledParameterWithOptions("simple", "RateLimit-Remaining", values[0], &value, runtime.BindStyledParameterOptions{ParamLocation: runtime.ParamLocationHeader, Explode: false, Required: false, Type: "integer", Format: ""}); err != nil {
-				return nil, err
-			}
-			headers.RateLimitRemaining = &value
-		}
-		if values := rsp.Header.Values("RateLimit-Reset"); len(values) > 0 {
-			var value int
-			if err := runtime.BindStyledParameterWithOptions("simple", "RateLimit-Reset", values[0], &value, runtime.BindStyledParameterOptions{ParamLocation: runtime.ParamLocationHeader, Explode: false, Required: false, Type: "integer", Format: ""}); err != nil {
-				return nil, err
-			}
-			headers.RateLimitReset = &value
-		}
-		response.Headers200 = &headers
-	case rsp.StatusCode == 429:
-		var headers ListStrategyPromptsResponse429Headers
-		if values := rsp.Header.Values("RateLimit-Limit"); len(values) > 0 {
-			var value int
-			if err := runtime.BindStyledParameterWithOptions("simple", "RateLimit-Limit", values[0], &value, runtime.BindStyledParameterOptions{ParamLocation: runtime.ParamLocationHeader, Explode: false, Required: false, Type: "integer", Format: ""}); err != nil {
-				return nil, err
-			}
-			headers.RateLimitLimit = &value
-		}
-		if values := rsp.Header.Values("RateLimit-Policy"); len(values) > 0 {
-			var value string
-			if err := runtime.BindStyledParameterWithOptions("simple", "RateLimit-Policy", values[0], &value, runtime.BindStyledParameterOptions{ParamLocation: runtime.ParamLocationHeader, Explode: false, Required: false, Type: "string", Format: ""}); err != nil {
-				return nil, err
-			}
-			headers.RateLimitPolicy = &value
-		}
-		if values := rsp.Header.Values("RateLimit-Remaining"); len(values) > 0 {
-			var value int
-			if err := runtime.BindStyledParameterWithOptions("simple", "RateLimit-Remaining", values[0], &value, runtime.BindStyledParameterOptions{ParamLocation: runtime.ParamLocationHeader, Explode: false, Required: false, Type: "integer", Format: ""}); err != nil {
-				return nil, err
-			}
-			headers.RateLimitRemaining = &value
-		}
-		if values := rsp.Header.Values("RateLimit-Reset"); len(values) > 0 {
-			var value int
-			if err := runtime.BindStyledParameterWithOptions("simple", "RateLimit-Reset", values[0], &value, runtime.BindStyledParameterOptions{ParamLocation: runtime.ParamLocationHeader, Explode: false, Required: false, Type: "integer", Format: ""}); err != nil {
-				return nil, err
-			}
-			headers.RateLimitReset = &value
-		}
-		if values := rsp.Header.Values("Retry-After"); len(values) > 0 {
-			var value int
-			if err := runtime.BindStyledParameterWithOptions("simple", "Retry-After", values[0], &value, runtime.BindStyledParameterOptions{ParamLocation: runtime.ParamLocationHeader, Explode: false, Required: false, Type: "integer", Format: ""}); err != nil {
-				return nil, err
-			}
-			headers.RetryAfter = &value
-		}
-		response.Headers429 = &headers
-	case rsp.StatusCode == 503:
-		var headers ListStrategyPromptsResponse503Headers
-		if values := rsp.Header.Values("Cache-Control"); len(values) > 0 {
-			var value string
-			if err := runtime.BindStyledParameterWithOptions("simple", "Cache-Control", values[0], &value, runtime.BindStyledParameterOptions{ParamLocation: runtime.ParamLocationHeader, Explode: false, Required: false, Type: "string", Format: ""}); err != nil {
-				return nil, err
-			}
-			headers.CacheControl = &value
-		}
-		response.Headers503 = &headers
-	}
-
-	return response, nil
-}
-
-// ParseGetStrategyPromptResponse parses an HTTP response from a GetStrategyPromptWithResponse call
-func ParseGetStrategyPromptResponse(rsp *http.Response) (*GetStrategyPromptResponse, error) {
-	bodyBytes, err := io.ReadAll(rsp.Body)
-	defer func() { _ = rsp.Body.Close() }()
-	if err != nil {
-		return nil, err
-	}
-
-	response := &GetStrategyPromptResponse{
-		Body:         bodyBytes,
-		HTTPResponse: rsp,
-	}
-
-	switch {
-	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
-		var dest StrategyPrompt
-		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
-			return nil, err
-		}
-		response.JSON200 = &dest
-
-	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
-		var dest DataApiError
-		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
-			return nil, err
-		}
-		response.JSON400 = &dest
-
-	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
-		var dest DataApiError
-		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
-			return nil, err
-		}
-		response.JSON404 = &dest
-
-	case rsp.StatusCode == 429:
-		break // No content-type
-
-	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 500:
-		var dest DataApiError
-		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
-			return nil, err
-		}
-		response.JSON500 = &dest
-
-	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 503:
-		var dest DataApiError
-		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
-			return nil, err
-		}
-		response.JSON503 = &dest
-
-	}
-
-	switch {
-	case rsp.StatusCode == 200:
-		var headers GetStrategyPromptResponse200Headers
-		if values := rsp.Header.Values("Cache-Control"); len(values) > 0 {
-			var value string
-			if err := runtime.BindStyledParameterWithOptions("simple", "Cache-Control", values[0], &value, runtime.BindStyledParameterOptions{ParamLocation: runtime.ParamLocationHeader, Explode: false, Required: false, Type: "string", Format: ""}); err != nil {
-				return nil, err
-			}
-			headers.CacheControl = &value
-		}
-		if values := rsp.Header.Values("RateLimit-Limit"); len(values) > 0 {
-			var value int
-			if err := runtime.BindStyledParameterWithOptions("simple", "RateLimit-Limit", values[0], &value, runtime.BindStyledParameterOptions{ParamLocation: runtime.ParamLocationHeader, Explode: false, Required: false, Type: "integer", Format: ""}); err != nil {
-				return nil, err
-			}
-			headers.RateLimitLimit = &value
-		}
-		if values := rsp.Header.Values("RateLimit-Policy"); len(values) > 0 {
-			var value string
-			if err := runtime.BindStyledParameterWithOptions("simple", "RateLimit-Policy", values[0], &value, runtime.BindStyledParameterOptions{ParamLocation: runtime.ParamLocationHeader, Explode: false, Required: false, Type: "string", Format: ""}); err != nil {
-				return nil, err
-			}
-			headers.RateLimitPolicy = &value
-		}
-		if values := rsp.Header.Values("RateLimit-Remaining"); len(values) > 0 {
-			var value int
-			if err := runtime.BindStyledParameterWithOptions("simple", "RateLimit-Remaining", values[0], &value, runtime.BindStyledParameterOptions{ParamLocation: runtime.ParamLocationHeader, Explode: false, Required: false, Type: "integer", Format: ""}); err != nil {
-				return nil, err
-			}
-			headers.RateLimitRemaining = &value
-		}
-		if values := rsp.Header.Values("RateLimit-Reset"); len(values) > 0 {
-			var value int
-			if err := runtime.BindStyledParameterWithOptions("simple", "RateLimit-Reset", values[0], &value, runtime.BindStyledParameterOptions{ParamLocation: runtime.ParamLocationHeader, Explode: false, Required: false, Type: "integer", Format: ""}); err != nil {
-				return nil, err
-			}
-			headers.RateLimitReset = &value
-		}
-		response.Headers200 = &headers
-	case rsp.StatusCode == 429:
-		var headers GetStrategyPromptResponse429Headers
-		if values := rsp.Header.Values("RateLimit-Limit"); len(values) > 0 {
-			var value int
-			if err := runtime.BindStyledParameterWithOptions("simple", "RateLimit-Limit", values[0], &value, runtime.BindStyledParameterOptions{ParamLocation: runtime.ParamLocationHeader, Explode: false, Required: false, Type: "integer", Format: ""}); err != nil {
-				return nil, err
-			}
-			headers.RateLimitLimit = &value
-		}
-		if values := rsp.Header.Values("RateLimit-Policy"); len(values) > 0 {
-			var value string
-			if err := runtime.BindStyledParameterWithOptions("simple", "RateLimit-Policy", values[0], &value, runtime.BindStyledParameterOptions{ParamLocation: runtime.ParamLocationHeader, Explode: false, Required: false, Type: "string", Format: ""}); err != nil {
-				return nil, err
-			}
-			headers.RateLimitPolicy = &value
-		}
-		if values := rsp.Header.Values("RateLimit-Remaining"); len(values) > 0 {
-			var value int
-			if err := runtime.BindStyledParameterWithOptions("simple", "RateLimit-Remaining", values[0], &value, runtime.BindStyledParameterOptions{ParamLocation: runtime.ParamLocationHeader, Explode: false, Required: false, Type: "integer", Format: ""}); err != nil {
-				return nil, err
-			}
-			headers.RateLimitRemaining = &value
-		}
-		if values := rsp.Header.Values("RateLimit-Reset"); len(values) > 0 {
-			var value int
-			if err := runtime.BindStyledParameterWithOptions("simple", "RateLimit-Reset", values[0], &value, runtime.BindStyledParameterOptions{ParamLocation: runtime.ParamLocationHeader, Explode: false, Required: false, Type: "integer", Format: ""}); err != nil {
-				return nil, err
-			}
-			headers.RateLimitReset = &value
-		}
-		if values := rsp.Header.Values("Retry-After"); len(values) > 0 {
-			var value int
-			if err := runtime.BindStyledParameterWithOptions("simple", "Retry-After", values[0], &value, runtime.BindStyledParameterOptions{ParamLocation: runtime.ParamLocationHeader, Explode: false, Required: false, Type: "integer", Format: ""}); err != nil {
-				return nil, err
-			}
-			headers.RetryAfter = &value
-		}
-		response.Headers429 = &headers
-	}
-
-	return response, nil
-}
-
 // ParseGetImpressionsTopassetsUserByGcidResponse parses an HTTP response from a GetImpressionsTopassetsUserByGcidWithResponse call
 func ParseGetImpressionsTopassetsUserByGcidResponse(rsp *http.Response) (*GetImpressionsTopassetsUserByGcidResponse, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
@@ -51266,110 +47570,6 @@ func ParseGetImpressionsTopassetsUserByGcidResponse(rsp *http.Response) (*GetImp
 		response.Headers200 = &headers
 	case rsp.StatusCode == 429:
 		var headers GetImpressionsTopassetsUserByGcidResponse429Headers
-		if values := rsp.Header.Values("RateLimit-Limit"); len(values) > 0 {
-			var value int
-			if err := runtime.BindStyledParameterWithOptions("simple", "RateLimit-Limit", values[0], &value, runtime.BindStyledParameterOptions{ParamLocation: runtime.ParamLocationHeader, Explode: false, Required: false, Type: "integer", Format: ""}); err != nil {
-				return nil, err
-			}
-			headers.RateLimitLimit = &value
-		}
-		if values := rsp.Header.Values("RateLimit-Policy"); len(values) > 0 {
-			var value string
-			if err := runtime.BindStyledParameterWithOptions("simple", "RateLimit-Policy", values[0], &value, runtime.BindStyledParameterOptions{ParamLocation: runtime.ParamLocationHeader, Explode: false, Required: false, Type: "string", Format: ""}); err != nil {
-				return nil, err
-			}
-			headers.RateLimitPolicy = &value
-		}
-		if values := rsp.Header.Values("RateLimit-Remaining"); len(values) > 0 {
-			var value int
-			if err := runtime.BindStyledParameterWithOptions("simple", "RateLimit-Remaining", values[0], &value, runtime.BindStyledParameterOptions{ParamLocation: runtime.ParamLocationHeader, Explode: false, Required: false, Type: "integer", Format: ""}); err != nil {
-				return nil, err
-			}
-			headers.RateLimitRemaining = &value
-		}
-		if values := rsp.Header.Values("RateLimit-Reset"); len(values) > 0 {
-			var value int
-			if err := runtime.BindStyledParameterWithOptions("simple", "RateLimit-Reset", values[0], &value, runtime.BindStyledParameterOptions{ParamLocation: runtime.ParamLocationHeader, Explode: false, Required: false, Type: "integer", Format: ""}); err != nil {
-				return nil, err
-			}
-			headers.RateLimitReset = &value
-		}
-		if values := rsp.Header.Values("Retry-After"); len(values) > 0 {
-			var value int
-			if err := runtime.BindStyledParameterWithOptions("simple", "Retry-After", values[0], &value, runtime.BindStyledParameterOptions{ParamLocation: runtime.ParamLocationHeader, Explode: false, Required: false, Type: "integer", Format: ""}); err != nil {
-				return nil, err
-			}
-			headers.RetryAfter = &value
-		}
-		response.Headers429 = &headers
-	}
-
-	return response, nil
-}
-
-// ParseGetKeydataByApplicationResponse parses an HTTP response from a GetKeydataByApplicationWithResponse call
-func ParseGetKeydataByApplicationResponse(rsp *http.Response) (*GetKeydataByApplicationResponse, error) {
-	bodyBytes, err := io.ReadAll(rsp.Body)
-	defer func() { _ = rsp.Body.Close() }()
-	if err != nil {
-		return nil, err
-	}
-
-	response := &GetKeydataByApplicationResponse{
-		Body:         bodyBytes,
-		HTTPResponse: rsp,
-	}
-
-	switch {
-	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
-		var dest BetaTestKeydataResponse
-		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
-			return nil, err
-		}
-		response.JSON200 = &dest
-
-	case rsp.StatusCode == 404:
-		break // No content-type
-
-	case rsp.StatusCode == 429:
-		break // No content-type
-
-	}
-
-	switch {
-	case rsp.StatusCode == 200:
-		var headers GetKeydataByApplicationResponse200Headers
-		if values := rsp.Header.Values("RateLimit-Limit"); len(values) > 0 {
-			var value int
-			if err := runtime.BindStyledParameterWithOptions("simple", "RateLimit-Limit", values[0], &value, runtime.BindStyledParameterOptions{ParamLocation: runtime.ParamLocationHeader, Explode: false, Required: false, Type: "integer", Format: ""}); err != nil {
-				return nil, err
-			}
-			headers.RateLimitLimit = &value
-		}
-		if values := rsp.Header.Values("RateLimit-Policy"); len(values) > 0 {
-			var value string
-			if err := runtime.BindStyledParameterWithOptions("simple", "RateLimit-Policy", values[0], &value, runtime.BindStyledParameterOptions{ParamLocation: runtime.ParamLocationHeader, Explode: false, Required: false, Type: "string", Format: ""}); err != nil {
-				return nil, err
-			}
-			headers.RateLimitPolicy = &value
-		}
-		if values := rsp.Header.Values("RateLimit-Remaining"); len(values) > 0 {
-			var value int
-			if err := runtime.BindStyledParameterWithOptions("simple", "RateLimit-Remaining", values[0], &value, runtime.BindStyledParameterOptions{ParamLocation: runtime.ParamLocationHeader, Explode: false, Required: false, Type: "integer", Format: ""}); err != nil {
-				return nil, err
-			}
-			headers.RateLimitRemaining = &value
-		}
-		if values := rsp.Header.Values("RateLimit-Reset"); len(values) > 0 {
-			var value int
-			if err := runtime.BindStyledParameterWithOptions("simple", "RateLimit-Reset", values[0], &value, runtime.BindStyledParameterOptions{ParamLocation: runtime.ParamLocationHeader, Explode: false, Required: false, Type: "integer", Format: ""}); err != nil {
-				return nil, err
-			}
-			headers.RateLimitReset = &value
-		}
-		response.Headers200 = &headers
-	case rsp.StatusCode == 429:
-		var headers GetKeydataByApplicationResponse429Headers
 		if values := rsp.Header.Values("RateLimit-Limit"); len(values) > 0 {
 			var value int
 			if err := runtime.BindStyledParameterWithOptions("simple", "RateLimit-Limit", values[0], &value, runtime.BindStyledParameterOptions{ParamLocation: runtime.ParamLocationHeader, Explode: false, Required: false, Type: "integer", Format: ""}); err != nil {
