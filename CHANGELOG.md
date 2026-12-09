@@ -2,6 +2,12 @@
 
 All notable changes per release. Versions follow [semver](https://semver.org).
 
+## v0.12.0, 2026-12-09
+
+- Regenerated from eToro spec version v1.459.0.
+- REST: `TradingRealApiPosition` is removed. The `Positions` fields in `PortfolioResponse` now use the new `TradingDemoApiPosition` type, which has the same fields, so code that names the old type must switch.
+- WebSocket: `ws/etorows.gen.go` changes by one line, the source header, which now names v1.459.0. No exported API changes.
+
 ## v0.11.2, 2026-12-08
 
 - Regenerated from eToro spec version v1.456.0.
