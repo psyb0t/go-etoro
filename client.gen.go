@@ -7670,12 +7670,12 @@ type PriceAlertsApiPublicErrorResponse struct {
 
 // ProblemDetails defines model for ProblemDetails.
 type ProblemDetails struct {
-	Detail               *string                `json:"detail,omitempty"`
-	Instance             *string                `json:"instance,omitempty"`
-	Status               *int32                 `json:"status,omitempty"`
-	Title                *string                `json:"title,omitempty"`
-	Type                 *string                `json:"type,omitempty"`
-	AdditionalProperties map[string]interface{} `json:"-"`
+	Detail               *string                    `json:"detail,omitempty"`
+	Instance             *string                    `json:"instance,omitempty"`
+	Status               *int32                     `json:"status,omitempty"`
+	Title                *string                    `json:"title,omitempty"`
+	Type                 *string                    `json:"type,omitempty"`
+	AdditionalProperties map[string]json.RawMessage `json:"-"`
 }
 
 // PublicAggregatedInfoAccountStatus defines model for PublicAggregatedInfoAccountStatus.
@@ -11704,7 +11704,7 @@ type CreateTradingExecutionOrdersV3JSONRequestBody = TradingRealAdminApiUnifiedO
 
 // Getter for additional properties for ProblemDetails. Returns the specified
 // element and whether it was found
-func (a ProblemDetails) Get(fieldName string) (value interface{}, found bool) {
+func (a ProblemDetails) Get(fieldName string) (value json.RawMessage, found bool) {
 	if a.AdditionalProperties != nil {
 		value, found = a.AdditionalProperties[fieldName]
 	}
@@ -11712,9 +11712,9 @@ func (a ProblemDetails) Get(fieldName string) (value interface{}, found bool) {
 }
 
 // Setter for additional properties for ProblemDetails
-func (a *ProblemDetails) Set(fieldName string, value interface{}) {
+func (a *ProblemDetails) Set(fieldName string, value json.RawMessage) {
 	if a.AdditionalProperties == nil {
-		a.AdditionalProperties = make(map[string]interface{})
+		a.AdditionalProperties = make(map[string]json.RawMessage)
 	}
 	a.AdditionalProperties[fieldName] = value
 }
@@ -11768,9 +11768,9 @@ func (a *ProblemDetails) UnmarshalJSON(b []byte) error {
 	}
 
 	if len(object) != 0 {
-		a.AdditionalProperties = make(map[string]interface{})
+		a.AdditionalProperties = make(map[string]json.RawMessage)
 		for fieldName, fieldBuf := range object {
-			var fieldVal interface{}
+			var fieldVal json.RawMessage
 			err := json.Unmarshal(fieldBuf, &fieldVal)
 			if err != nil {
 				return fmt.Errorf("error unmarshaling field %s: %w", fieldName, err)

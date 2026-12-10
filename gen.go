@@ -4,4 +4,5 @@
 package etoro
 
 //go:generate bash scripts/fetch-spec.sh openapi.json
+//go:generate bash scripts/type-open-properties.sh
 //go:generate go tool oapi-codegen --config=config.yaml api/openapi.json

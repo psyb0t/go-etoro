@@ -2,6 +2,11 @@
 
 All notable changes per release. Versions follow [semver](https://semver.org).
 
+## v0.13.0, 2026-12-10
+
+- REST: `ProblemDetails.AdditionalProperties` is now `map[string]json.RawMessage` instead of `map[string]interface{}`. `ProblemDetails.Get` now returns `json.RawMessage` and `ProblemDetails.Set` now takes `json.RawMessage` as the value. Callers that read or write extra properties must decode or encode the raw JSON themselves.
+- Generation: new `scripts/type-open-properties.sh` runs from `gen.go` after the spec download. It sets `json.RawMessage` as the value type for every schema with `additionalProperties: {}`. Only `ProblemDetails` matches today. This clears the semgrep rule `go-unsafe-deserialization-interface`.
+
 ## v0.12.0, 2026-12-09
 
 - Regenerated from eToro spec version v1.459.0.
