@@ -2,6 +2,12 @@
 
 All notable changes per release. Versions follow [semver](https://semver.org).
 
+## v0.13.1, 2026-12-11
+
+- Regenerated from eToro spec version v1.461.0.
+- WebSocket: `ws/etorows.gen.go` changes by one line, the source header, which now names v1.461.0. No exported API changes.
+- Go toolchain: `go.mod` now requires Go 1.26.12 instead of 1.26.11. The bump clears govulncheck findings in the standard library `net/http` package. `Dockerfile.dev` pins the `golang:1.26.12-trixie` image and the setup reference in the agent skill names the new version.
+
 ## v0.13.0, 2026-12-10
 
 - REST: `ProblemDetails.AdditionalProperties` is now `map[string]json.RawMessage` instead of `map[string]interface{}`. `ProblemDetails.Get` now returns `json.RawMessage` and `ProblemDetails.Set` now takes `json.RawMessage` as the value. Callers that read or write extra properties must decode or encode the raw JSON themselves.
