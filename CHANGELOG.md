@@ -2,6 +2,11 @@
 
 All notable changes per release. Versions follow [semver](https://semver.org).
 
+## v0.13.3, 2026-12-16
+
+- Regenerated from eToro spec version v1.466.0.
+- WebSocket: `ws/etorows.gen.go` changes by one line, the source header, which now names v1.466.0. No exported API changes.
+
 ## v0.13.2, 2026-12-15
 
 - Regenerated from eToro spec version v1.465.1.
