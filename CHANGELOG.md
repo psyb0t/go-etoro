@@ -2,6 +2,12 @@
 
 All notable changes per release. Versions follow [semver](https://semver.org).
 
+## v0.13.4, 2026-12-17
+
+- Regenerated the generated code (2 files changed, 111 insertions(+), 111 deletions(-)).
+- `TradingDemoApiPosition`: removed.
+- `TradingRealApiPosition`: added.
+
 ## v0.13.3, 2026-12-16
 
 - Regenerated from eToro spec version v1.466.0.
